@@ -20,16 +20,16 @@ msgstr ""
 "Project-Id-Version: zypp.fi\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-14 11:35+0200\n"
-"PO-Revision-Date: 2025-07-22 15:01+0000\n"
-"Last-Translator: Julia Faltenbacher <julia.faltenbacher@suse.com>\n"
-"Language-Team: Finnish <https://l10n.opensuse.org/projects/libzypp/master/fi/"
-">\n"
+"PO-Revision-Date: 2026-12-21 11:14+0000\n"
+"Last-Translator: Pasi Rikama <bhasic@gmail.com>\n"
+"Language-Team: Finnish <https://l10n.opensuse.org/projects/libzypp/master/"
+"fi/>\n"
 "Language: fi\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.12.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. translators: an annotation to a gpg keys expiry date
 #: zypp-logic/zypp-common/PublicKey.cc:65
@@ -354,19 +354,19 @@ msgstr ""
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:254
 msgid "No error"
-msgstr ""
+msgstr "Ei virhettä"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:256
 msgid "Internal Error"
-msgstr ""
+msgstr "Sisäinen virhe"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:258
 msgid "The request was cancelled"
-msgstr ""
+msgstr "Pyyntö peruutettiin"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:260
 msgid "The request exceeded the maximum download size"
-msgstr ""
+msgstr "Pyyntö ylitti suurimman sallitun latauskoon"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:262
 msgid "The downloaded data did not result in a valid checksum"
@@ -378,7 +378,7 @@ msgstr ""
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:266
 msgid "Connection failed"
-msgstr ""
+msgstr "Yhteyden muodostaminen epäonnistui"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:268
 msgid "Unsupported protocol"
@@ -386,7 +386,7 @@ msgstr ""
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:270
 msgid "Bad URL"
-msgstr ""
+msgstr "Virheellinen URL-osoite"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:272
 msgid "Requested location is temporarily unaccessible."
@@ -402,7 +402,7 @@ msgstr ""
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:278
 msgid "File not found"
-msgstr ""
+msgstr "Tiedostoa ei löydy"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:280
 msgid "Authentication required but not provided."
@@ -410,7 +410,7 @@ msgstr ""
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:282
 msgid "Login failed."
-msgstr ""
+msgstr "Kirjautuminen epäonnistui."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:284
 msgid "Server returned an error for the given request."
@@ -457,7 +457,7 @@ msgstr "Tietolähdettä ei avattu suoritettaessa \"%s\"."
 #: zypp-logic/zypp-media/mediaexception.cc:59
 #, c-format, boost-format
 msgid "File '%s' not found"
-msgstr ""
+msgstr "Tiedostoa '%s' ei löydy"
 
 #: zypp-logic/zypp-media/mediaexception.cc:66
 #, c-format, boost-format
@@ -5564,7 +5564,7 @@ msgstr ""
 
 #: zypp/zypp/target/commitpackagepreloader.cc:111
 msgid "could not create target file"
-msgstr ""
+msgstr "kohdetiedostoa ei voitu luoda"
 
 #: zypp/zypp/target/commitpackagepreloader.cc:123
 #, boost-format
@@ -5579,7 +5579,7 @@ msgstr ""
 #. error
 #: zypp/zypp/target/commitpackagepreloader.cc:287
 msgid "failed to rename temporary file."
-msgstr ""
+msgstr "väliaikaisen tiedoston nimeäminen epäonnistui."
 
 #: zypp/zypp/target/commitpackagepreloader.cc:315
 #, boost-format
@@ -5588,7 +5588,7 @@ msgstr ""
 
 #: zypp/zypp/target/commitpackagepreloader.cc:652
 msgid "Cancelled by user."
-msgstr ""
+msgstr "Käyttäjän peruuttama."
 
 #. TranslatorExplanation after semicolon is error message
 #. TranslatorExplanation the colon is followed by an error message
