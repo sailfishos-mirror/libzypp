@@ -8,308 +8,315 @@ msgstr ""
 "Project-Id-Version: zypp\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-14 11:35+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 18:48+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/libzypp/master/"
+"lv/>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #. translators: an annotation to a gpg keys expiry date
 #: zypp-logic/zypp-common/PublicKey.cc:65
 msgid "does not expire"
-msgstr ""
+msgstr "derīguma termiņš nebeidzas"
 
 #. translators: an annotation to a gpg keys expiry date: "expired: 1999-04-12"
 #: zypp-logic/zypp-common/PublicKey.cc:70
 #, boost-format
 msgid "expired: %1%"
-msgstr ""
+msgstr "derīguma termiņš beidzies: %1%"
 
 #. translators: an annotation to a gpg keys expiry date: "expires: 2111-04-12"
 #: zypp-logic/zypp-common/PublicKey.cc:75
 #, boost-format
 msgid "expires: %1%"
-msgstr ""
+msgstr "derīguma termiņš beidzas: %1%"
 
 #. translators: an annotation to a gpg keys expiry date
 #: zypp-logic/zypp-common/PublicKey.cc:84
 msgid "(does not expire)"
-msgstr ""
+msgstr "(derīguma termiņš nebeidzas)"
 
 #. translators: an annotation to a gpg keys expiry date
 #: zypp-logic/zypp-common/PublicKey.cc:93
 msgid "(EXPIRED)"
-msgstr ""
+msgstr "(DERĪGUMA TERMIŅŠ BEIDZIES)"
 
 #. translators: an annotation to a gpg keys expiry date
 #: zypp-logic/zypp-common/PublicKey.cc:97
 msgid "(expires within 24h)"
-msgstr ""
+msgstr "(derīguma termiņš beidzas 24 h laikā)"
 
 #. translators: an annotation to a gpg keys expiry date
 #: zypp-logic/zypp-common/PublicKey.cc:101
 #, c-format, boost-format
 msgid "(expires in %d day)"
 msgid_plural "(expires in %d days)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(derīguma termiņš beidzas pēc %d dienām)"
+msgstr[1] "(derīguma termiņš beidzas pēc %d dienas)"
+msgstr[2] "(derīguma termiņš beidzas pēc %d dienām)"
 
 #: zypp-logic/zypp-common/private/keyring_p.cc:125
 msgid "Failed to export key."
-msgstr ""
+msgstr "Neizdevās eksportēt atslēgu."
 
 #: zypp-logic/zypp-common/private/keyring_p.cc:128
 #: zypp-logic/zypp-common/private/keyring_p.cc:257
 msgid "Failed to import key."
-msgstr ""
+msgstr "Neizdevās importēt atslēgu."
 
 #. TranslatorExplanation first %s is key name, second is keyring name
 #: zypp-logic/zypp-common/private/keyring_p.cc:251
 #, c-format, boost-format
 msgid "Tried to import not existent key %s into keyring %s"
-msgstr ""
+msgstr "Mēģināja importēt neesošu atslēgu %s atslēgu saišķī %s"
 
 #: zypp-logic/zypp-common/private/keyring_p.cc:281
 msgid "Failed to delete key."
-msgstr ""
+msgstr "Neizdevās dzēst atslēgu."
 
 #: zypp-logic/zypp-common/private/keyring_p.cc:334
 #, c-format, boost-format
 msgid "Signature file %s not found"
-msgstr ""
+msgstr "Paraksta datne %s nav atrasta"
 
 #. dubious: Throw on malformed known types, otherwise log a warning.
 #: zypp-logic/zypp-core/CheckSum.cc:136
 #, c-format, boost-format
 msgid "Dubious type '%s' for %u byte checksum '%s'"
-msgstr ""
+msgstr "Aizdomīgs tips „%s” %u baitu kontrolsummai „%s”"
 
 #: zypp-logic/zypp-core/ExternalProgram.cc:245
 #, c-format, boost-format
 msgid "Can't open pty (%s)."
-msgstr ""
+msgstr "Nevar atvērt pty (%s)."
 
 #: zypp-logic/zypp-core/ExternalProgram.cc:264
 #: zypp-logic/zypp-core/ExternalProgram.cc:281
 #, c-format, boost-format
 msgid "Can't open pipe (%s)."
-msgstr ""
+msgstr "Nevar atvērt konveijeru (%s)."
 
 #: zypp-logic/zypp-core/Url.cc:118
 msgid "Invalid LDAP URL query string"
-msgstr ""
+msgstr "Nederīga LDAP URL vaicājuma virkne"
 
 #: zypp-logic/zypp-core/Url.cc:159
 #, c-format, boost-format
 msgid "Invalid LDAP URL query parameter '%s'"
-msgstr ""
+msgstr "Nederīgs LDAP URL vaicājuma parametrs „%s”"
 
 #: zypp-logic/zypp-core/Url.cc:319
 msgid "Unable to clone Url object"
-msgstr ""
+msgstr "Nevar klonēt Url objektu"
 
 #: zypp-logic/zypp-core/Url.cc:332
 msgid "Invalid empty Url object reference"
-msgstr ""
+msgstr "Nederīga tukša Url objekta atsauce"
 
 #: zypp-logic/zypp-core/Url.cc:345 zypp-logic/zypp-core/Url.cc:359
 msgid "Unable to parse Url components"
-msgstr ""
+msgstr "Nevar parsēt Url komponentus"
 
 #: zypp-logic/zypp-core/base/Exception.cc:199
 msgid "History:"
-msgstr ""
+msgstr "Vēsture:"
 
 #: zypp-logic/zypp-core/ng/io/abstractspawnengine.cc:183
 #, c-format, boost-format
 msgid "Command exited with status %d."
-msgstr ""
+msgstr "Komanda beidzās ar statusu %d."
 
 #: zypp-logic/zypp-core/ng/io/abstractspawnengine.cc:207
 #, c-format, boost-format
 msgid "Command was killed by signal %d (%s)."
-msgstr ""
+msgstr "Komandu nobeidza signāls %d (%s)."
 
 #: zypp-logic/zypp-core/ng/io/abstractspawnengine.cc:212
 msgid "Command exited with unknown error."
-msgstr ""
+msgstr "Komanda beidzās ar nezināmu kļūdu."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:243
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:487
 msgid "Invalid spawn arguments given."
-msgstr ""
+msgstr "Norādīti nederīgi procesa palaišanas argumenti."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:299
 msgid "Unable to create control pipe."
-msgstr ""
+msgstr "Nevar izveidot vadības konveijeru."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:366
 #, c-format, boost-format
 msgid "Can't chroot to '%s' (%s)."
-msgstr ""
+msgstr "Nevar izpildīt chroot uz „%s” (%s)."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:376
 #, c-format, boost-format
 msgid "Can't chdir to '%s' (%s)."
-msgstr ""
+msgstr "Nevar izpildīt chdir uz „%s” (%s)."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:377
 #, c-format, boost-format
 msgid "Can't chdir to '%s' inside chroot '%s' (%s)."
-msgstr ""
+msgstr "Nevar izpildīt chdir uz „%s” chroot vidē „%s” (%s)."
 
 #. don't want to get here
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:406
 #, c-format, boost-format
 msgid "Can't exec '%s' (%s)."
-msgstr ""
+msgstr "Nevar izpildīt „%s” (%s)."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:413
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:568
 #, c-format, boost-format
 msgid "Can't fork (%s)."
-msgstr ""
+msgstr "Nevar sazarot procesu (%s)."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:432
 #, c-format, boost-format
 msgid "Can't exec '%s', chdir failed (%s)."
-msgstr ""
+msgstr "Nevar izpildīt „%s”, chdir neizdevās (%s)."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:435
 #, c-format, boost-format
 msgid "Can't exec '%s', chroot failed (%s)."
-msgstr ""
+msgstr "Nevar izpildīt „%s”, chroot neizdevās (%s)."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:438
 #, c-format, boost-format
 msgid "Can't exec '%s', exec failed (%s)."
-msgstr ""
+msgstr "Nevar izpildīt „%s”, exec neizdevās (%s)."
 
 #: zypp-logic/zypp-core/ng/io/forkspawnengine.cc:442
 #, c-format, boost-format
 msgid "Can't exec '%s', unexpected error."
-msgstr ""
+msgstr "Nevar izpildīt „%s”, negaidīta kļūda."
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:221
 #, c-format, boost-format
 msgid "Url scheme does not allow a %s"
-msgstr ""
+msgstr "Url shēma neatļauj komponentu %s"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:240
 #, c-format, boost-format
 msgid "Invalid %s component '%s'"
-msgstr ""
+msgstr "Nederīgs komponents %s „%s”"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:247
 #, c-format, boost-format
 msgid "Invalid %s component"
-msgstr ""
+msgstr "Nederīgs komponents %s"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:864
 #: zypp-logic/zypp-core/url/UrlBase.cc:1308
 msgid "Query string parsing not supported for this URL"
-msgstr ""
+msgstr "Šim URL vaicājuma virknes parsēšana netiek atbalstīta"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:902
 msgid "Url scheme is a required component"
-msgstr ""
+msgstr "Url shēma ir obligāts komponents"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:908
 #, c-format, boost-format
 msgid "Invalid Url scheme '%s'"
-msgstr ""
+msgstr "Nederīga Url shēma „%s”"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1025
 msgid "Url scheme does not allow a username"
-msgstr ""
+msgstr "Url shēma neatļauj lietotājvārdu"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1059
 msgid "Url scheme does not allow a password"
-msgstr ""
+msgstr "Url shēma neatļauj paroli"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1088
 msgid "Url scheme requires a host component"
-msgstr ""
+msgstr "Url shēmai ir nepieciešams resursdatora komponents"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1098
 msgid "Url scheme does not allow a host component"
-msgstr ""
+msgstr "Url shēma neatļauj resursdatora komponentu"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1125
 #, c-format, boost-format
 msgid "Invalid host component '%s'"
-msgstr ""
+msgstr "Nederīgs resursdatora komponents „%s”"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1146
 msgid "Url scheme does not allow a port"
-msgstr ""
+msgstr "Url shēma neatļauj portu"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1157
 #, c-format, boost-format
 msgid "Invalid port component '%s'"
-msgstr ""
+msgstr "Nederīgs porta komponents „%s”"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1174
 msgid "Url scheme requires path name"
-msgstr ""
+msgstr "Url shēmai ir nepieciešams ceļa nosaukums"
 
 #: zypp-logic/zypp-core/url/UrlBase.cc:1195
 #: zypp-logic/zypp-core/url/UrlBase.cc:1209
 msgid "Relative path not allowed if authority exists"
-msgstr ""
+msgstr "Relatīvs ceļš nav atļauts, ja norādīts resursdators"
 
 #: zypp-logic/zypp-core/url/UrlUtils.cc:111
 msgid "Encoded string contains a NUL byte"
-msgstr ""
+msgstr "Kodētajā virknē ir NUL baits"
 
 #: zypp-logic/zypp-core/url/UrlUtils.cc:172
 msgid "Invalid parameter array split separator character"
-msgstr ""
+msgstr "Nederīga parametru masīva dalīšanas atdalītājrakstzīme"
 
 #: zypp-logic/zypp-core/url/UrlUtils.cc:211
 msgid "Invalid parameter map split separator character"
-msgstr ""
+msgstr "Nederīga parametru kartes dalīšanas atdalītājrakstzīme"
 
 #: zypp-logic/zypp-core/url/UrlUtils.cc:282
 msgid "Invalid parameter array join separator character"
-msgstr ""
+msgstr "Nederīga parametru masīva apvienošanas atdalītājrakstzīme"
 
 #: zypp-logic/zypp-curl/auth/curlauthdata.cc:97
 #, c-format, boost-format
 msgid "Unsupported HTTP authentication method '%s'"
-msgstr ""
+msgstr "Neatbalstīta HTTP autentifikācijas metode „%s”"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:115
 #: zypp-logic/zypp-media/mediaexception.cc:208
 #, c-format, boost-format
 msgid "Location '%s' is temporarily unaccessible."
-msgstr ""
+msgstr "Atrašanās vieta „%s” īslaicīgi nav pieejama."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:119
 #: zypp-logic/zypp-media/mediaexception.cc:192
 #, c-format, boost-format
 msgid "Timeout exceeded when accessing '%s'."
-msgstr ""
+msgstr "Piekļūstot „%s”, iestājās noildze."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:124
 #: zypp/zypp/media/MediaCurl.cc:943
 msgid "Visit the SUSE Customer Center to check whether your registration is valid and has not expired."
 msgstr ""
+"Apmeklējiet SUSE Customer Center un pārbaudiet, vai reģistrācija ir derīga "
+"un tās termiņš nav beidzies."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:126
 #: zypp/zypp/media/MediaCurl.cc:945
 msgid "Visit the Novell Customer Center to check whether your registration is valid and has not expired."
 msgstr ""
+"Apmeklējiet Novell Customer Center un pārbaudiet, vai reģistrācija ir derīga "
+"un tās termiņš nav beidzies."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:135
 #: zypp-logic/zypp-media/mediaexception.cc:61
 #, c-format, boost-format
 msgid "File '%s' not found on medium '%s'"
-msgstr ""
+msgstr "Datne „%s” datu nesējā „%s” nav atrasta"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:140
 #, c-format, boost-format
@@ -317,6 +324,8 @@ msgid ""
 "Download (curl) error for '%s':\n"
 "Error code: %s\n"
 msgstr ""
+"Lejupielādes (curl) kļūda „%s”:\n"
+"Kļūdas kods: %s\n"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:146
 #, c-format, boost-format
@@ -324,170 +333,174 @@ msgid ""
 "Download (curl) error for '%s':\n"
 "Unable to retrieve HTTP response\n"
 msgstr ""
+"Lejupielādes (curl) kļūda „%s”:\n"
+"Nevar saņemt HTTP atbildi\n"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:254
 msgid "No error"
-msgstr ""
+msgstr "Kļūdu nav"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:256
 msgid "Internal Error"
-msgstr ""
+msgstr "Iekšēja kļūda"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:258
 msgid "The request was cancelled"
-msgstr ""
+msgstr "Pieprasījums tika atcelts"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:260
 msgid "The request exceeded the maximum download size"
-msgstr ""
+msgstr "Pieprasījums pārsniedza maksimālo lejupielādes izmēru"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:262
 msgid "The downloaded data did not result in a valid checksum"
-msgstr ""
+msgstr "Lejupielādētajiem datiem nav derīgas kontrolsummas"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:264
 msgid "The peer certificate could not be verified"
-msgstr ""
+msgstr "Partnera sertifikātu nevarēja pārbaudīt"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:266
 msgid "Connection failed"
-msgstr ""
+msgstr "Savienojums neizdevās"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:268
 msgid "Unsupported protocol"
-msgstr ""
+msgstr "Neatbalstīts protokols"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:270
 msgid "Bad URL"
-msgstr ""
+msgstr "Nepareizs URL"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:272
 msgid "Requested location is temporarily unaccessible."
-msgstr ""
+msgstr "Pieprasītā atrašanās vieta īslaicīgi nav pieejama."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:274
 msgid "Timeout reached"
-msgstr ""
+msgstr "Iestājās noildze"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:276
 msgid "Access to requested URL is forbidden."
-msgstr ""
+msgstr "Piekļuve pieprasītajam URL ir aizliegta."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:278
 msgid "File not found"
-msgstr ""
+msgstr "Datne nav atrasta"
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:280
 msgid "Authentication required but not provided."
-msgstr ""
+msgstr "Nepieciešama autentifikācija, bet tā nav norādīta."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:282
 msgid "Login failed."
-msgstr ""
+msgstr "Pierakstīšanās neizdevās."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:284
 msgid "Server returned an error for the given request."
-msgstr ""
+msgstr "Serveris atbildēja uz pieprasījumu ar kļūdu."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:286
 msgid "Server did not send all requested ranges."
-msgstr ""
+msgstr "Serveris nenosūtīja visus pieprasītos diapazonus."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:288
 msgid "Invalid data from server, multipart was requested but there was no range status code."
 msgstr ""
+"Nederīgi dati no servera: tika pieprasītas vairākas daļas, bet nebija "
+"diapazona statusa koda."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:290
 msgid "Server returned a HTTP/2 error."
-msgstr ""
+msgstr "Serveris atgrieza HTTP/2 kļūdu."
 
 #: zypp-logic/zypp-curl/ng/network/networkrequesterror.cc:292
 msgid "Server returned a HTTP/2 stream error."
-msgstr ""
+msgstr "Serveris atgrieza HTTP/2 straumes kļūdu."
 
 #: zypp-logic/zypp-media/mediaexception.cc:33
 #, c-format, boost-format
 msgid "Failed to mount %s on %s"
-msgstr ""
+msgstr "Neizdevās uzmontēt %s vietā %s"
 
 #: zypp-logic/zypp-media/mediaexception.cc:43
 #, c-format, boost-format
 msgid "Failed to unmount %s"
-msgstr ""
+msgstr "Neizdevās atmontēt %s"
 
 #: zypp-logic/zypp-media/mediaexception.cc:48
 #, c-format, boost-format
 msgid "Bad file name: %s"
-msgstr ""
+msgstr "Nepareizs datnes nosaukums: %s"
 
 #: zypp-logic/zypp-media/mediaexception.cc:53
 #, c-format, boost-format
 msgid "Medium not opened when trying to perform action '%s'."
-msgstr ""
+msgstr "Mēģinot veikt darbību „%s”, datu nesējs nebija atvērts."
 
 #: zypp-logic/zypp-media/mediaexception.cc:59
 #, c-format, boost-format
 msgid "File '%s' not found"
-msgstr ""
+msgstr "Datne „%s” nav atrasta"
 
 #: zypp-logic/zypp-media/mediaexception.cc:66
 #, c-format, boost-format
 msgid "Cannot write file '%s'."
-msgstr ""
+msgstr "Nevar rakstīt datnē „%s”."
 
 #: zypp-logic/zypp-media/mediaexception.cc:71
 msgid "Medium not attached"
-msgstr ""
+msgstr "Datu nesējs nav pievienots"
 
 #: zypp-logic/zypp-media/mediaexception.cc:76
 msgid "Bad media attach point"
-msgstr ""
+msgstr "Nepareizs datu nesēja pievienošanas punkts"
 
 #. TranslatorExplanation: curl is the name of a library, don't translate
 #: zypp-logic/zypp-media/mediaexception.cc:82
 #, c-format, boost-format
 msgid "Download (curl) initialization failed for '%s'"
-msgstr ""
+msgstr "Lejupielādes (curl) inicializācija neizdevās: „%s”"
 
 #: zypp-logic/zypp-media/mediaexception.cc:87
 #, c-format, boost-format
 msgid "System exception '%s' on medium '%s'."
-msgstr ""
+msgstr "Sistēmas izņēmums „%s” datu nesējā „%s”."
 
 #: zypp-logic/zypp-media/mediaexception.cc:92
 #, c-format, boost-format
 msgid "Path '%s' on medium '%s' is not a file."
-msgstr ""
+msgstr "Ceļš „%s” datu nesējā „%s” nav datne."
 
 #: zypp-logic/zypp-media/mediaexception.cc:97
 #, c-format, boost-format
 msgid "Path '%s' on medium '%s' is not a directory."
-msgstr ""
+msgstr "Ceļš „%s” datu nesējā „%s” nav direktorija."
 
 #: zypp-logic/zypp-media/mediaexception.cc:104
 msgid "Malformed URI"
-msgstr ""
+msgstr "Nepareizi veidots URI"
 
 #: zypp-logic/zypp-media/mediaexception.cc:114
 msgid "Empty host name in URI"
-msgstr ""
+msgstr "URI ir tukšs resursdatora nosaukums"
 
 #: zypp-logic/zypp-media/mediaexception.cc:119
 msgid "Empty filesystem in URI"
-msgstr ""
+msgstr "URI ir tukša datņu sistēma"
 
 #: zypp-logic/zypp-media/mediaexception.cc:124
 msgid "Empty destination in URI"
-msgstr ""
+msgstr "URI ir tukšs galamērķis"
 
 #: zypp-logic/zypp-media/mediaexception.cc:129
 #, c-format, boost-format
 msgid "Unsupported URI scheme in '%s'."
-msgstr ""
+msgstr "Neatbalstīta URI shēma „%s”."
 
 #: zypp-logic/zypp-media/mediaexception.cc:134
 msgid "Operation not supported by medium"
-msgstr ""
+msgstr "Datu nesējs neatbalsta šo darbību"
 
 #: zypp-logic/zypp-media/mediaexception.cc:141
 #, c-format, boost-format
@@ -496,3724 +509,3729 @@ msgid ""
 "Error code: %s\n"
 "Error message: %s\n"
 msgstr ""
+"Lejupielādes (curl) kļūda „%s”:\n"
+"Kļūdas kods: %s\n"
+"Kļūdas ziņojums: %s\n"
 
 #. TranslatorExplanation: curl is the name of a library, don't translate
 #: zypp-logic/zypp-media/mediaexception.cc:149
 #, c-format, boost-format
 msgid "Error occurred while setting download (curl) options for '%s':"
-msgstr ""
+msgstr "Iestatot lejupielādes (curl) opcijas, radās kļūda „%s”:"
 
 #: zypp-logic/zypp-media/mediaexception.cc:156
 #, c-format, boost-format
 msgid "Media source '%s' does not contain the desired medium"
-msgstr ""
+msgstr "Datu nesēja avotā „%s” nav vajadzīgā datu nesēja"
 
 #: zypp-logic/zypp-media/mediaexception.cc:161
 #, c-format, boost-format
 msgid "Medium '%s' is in use by another instance"
-msgstr ""
+msgstr "Datu nesēju „%s” lieto cita instance"
 
 #: zypp-logic/zypp-media/mediaexception.cc:167
 msgid "Cannot eject any media"
-msgstr ""
+msgstr "Nevar izstumt nevienu datu nesēju"
 
 #: zypp-logic/zypp-media/mediaexception.cc:169
 #, c-format, boost-format
 msgid "Cannot eject media '%s'"
-msgstr ""
+msgstr "Nevar izstumt datu nesēju „%s”"
 
 #: zypp-logic/zypp-media/mediaexception.cc:184
 #, c-format, boost-format
 msgid "Permission to access '%s' denied."
-msgstr ""
+msgstr "Piekļuve „%s” ir liegta."
 
 #: zypp-logic/zypp-media/mediaexception.cc:200
 #, c-format, boost-format
 msgid "Downloaded data exceeded the expected filesize '%s' of '%s'."
 msgstr ""
+"Lejupielādētie dati pārsniedza paredzēto datnes izmēru „%s” (kopā „%s”)."
 
 #: zypp-logic/zypp-media/mediaexception.cc:216
 #, c-format, boost-format
 msgid " SSL certificate problem, verify that the CA cert is OK for '%s'."
 msgstr ""
+" SSL sertifikāta problēma; pārbaudiet, vai CA sertifikāts ir pareizs: „%s”."
 
 #: zypp-logic/zypp-media/mediaexception.cc:223
 msgid "No free ressources available to attach medium."
-msgstr ""
+msgstr "Nav brīvu resursu datu nesēja pievienošanai."
 
 #: zypp-logic/zypp/CountryCode.cc:51
 msgid "Unknown country: "
-msgstr ""
+msgstr "Nezināma valsts: "
 
 #. Defined CountryCode constants
 #. Defined LanguageCode constants
 #: zypp-logic/zypp/CountryCode.cc:150 zypp-logic/zypp/LanguageCode.cc:149
 msgid "No Code"
-msgstr ""
+msgstr "Nav koda"
 
 #: zypp-logic/zypp/CountryCode.cc:159
 msgid "Andorra"
-msgstr ""
+msgstr "Andora"
 
 #. :AND:020:
 #: zypp-logic/zypp/CountryCode.cc:160
 msgid "United Arab Emirates"
-msgstr ""
+msgstr "Apvienotie Arābu Emirāti"
 
 #. :ARE:784:
 #: zypp-logic/zypp/CountryCode.cc:161
 msgid "Afghanistan"
-msgstr ""
+msgstr "Afganistāna"
 
 #. :AFG:004:
 #: zypp-logic/zypp/CountryCode.cc:162
 msgid "Antigua and Barbuda"
-msgstr ""
+msgstr "Antigva un Barbuda"
 
 #. :ATG:028:
 #: zypp-logic/zypp/CountryCode.cc:163
 msgid "Anguilla"
-msgstr ""
+msgstr "Angilja"
 
 #. :AIA:660:
 #: zypp-logic/zypp/CountryCode.cc:164
 msgid "Albania"
-msgstr ""
+msgstr "Albānija"
 
 #. :ALB:008:
 #: zypp-logic/zypp/CountryCode.cc:165
 msgid "Armenia"
-msgstr ""
+msgstr "Armēnija"
 
 #. :ARM:051:
 #: zypp-logic/zypp/CountryCode.cc:166
 msgid "Netherlands Antilles"
-msgstr ""
+msgstr "Nīderlandes Antiļas"
 
 #. :ANT:530:
 #: zypp-logic/zypp/CountryCode.cc:167
 msgid "Angola"
-msgstr ""
+msgstr "Angola"
 
 #. :AGO:024:
 #: zypp-logic/zypp/CountryCode.cc:168
 msgid "Antarctica"
-msgstr ""
+msgstr "Antarktika"
 
 #. :ATA:010:
 #: zypp-logic/zypp/CountryCode.cc:169
 msgid "Argentina"
-msgstr ""
+msgstr "Argentīna"
 
 #. :ARG:032:
 #: zypp-logic/zypp/CountryCode.cc:170
 msgid "American Samoa"
-msgstr ""
+msgstr "Amerikāņu Samoa"
 
 #. :ASM:016:
 #: zypp-logic/zypp/CountryCode.cc:171
 msgid "Austria"
-msgstr ""
+msgstr "Austrija"
 
 #. :AUT:040:
 #: zypp-logic/zypp/CountryCode.cc:172
 msgid "Australia"
-msgstr ""
+msgstr "Austrālija"
 
 #. :AUS:036:
 #: zypp-logic/zypp/CountryCode.cc:173
 msgid "Aruba"
-msgstr ""
+msgstr "Aruba"
 
 #. :ABW:533:
 #: zypp-logic/zypp/CountryCode.cc:174
 msgid "Aland Islands"
-msgstr ""
+msgstr "Olande"
 
 #. :ALA:248:
 #: zypp-logic/zypp/CountryCode.cc:175
 msgid "Azerbaijan"
-msgstr ""
+msgstr "Azerbaidžāna"
 
 #. :AZE:031:
 #: zypp-logic/zypp/CountryCode.cc:176
 msgid "Bosnia and Herzegovina"
-msgstr ""
+msgstr "Bosnija un Hercegovina"
 
 #. :BIH:070:
 #: zypp-logic/zypp/CountryCode.cc:177
 msgid "Barbados"
-msgstr ""
+msgstr "Barbadosa"
 
 #. :BRB:052:
 #: zypp-logic/zypp/CountryCode.cc:178
 msgid "Bangladesh"
-msgstr ""
+msgstr "Bangladeša"
 
 #. :BGD:050:
 #: zypp-logic/zypp/CountryCode.cc:179
 msgid "Belgium"
-msgstr ""
+msgstr "Beļģija"
 
 #. :BEL:056:
 #: zypp-logic/zypp/CountryCode.cc:180
 msgid "Burkina Faso"
-msgstr ""
+msgstr "Burkinafaso"
 
 #. :BFA:854:
 #: zypp-logic/zypp/CountryCode.cc:181
 msgid "Bulgaria"
-msgstr ""
+msgstr "Bulgārija"
 
 #. :BGR:100:
 #: zypp-logic/zypp/CountryCode.cc:182
 msgid "Bahrain"
-msgstr ""
+msgstr "Bahreina"
 
 #. :BHR:048:
 #: zypp-logic/zypp/CountryCode.cc:183
 msgid "Burundi"
-msgstr ""
+msgstr "Burundi"
 
 #. :BDI:108:
 #: zypp-logic/zypp/CountryCode.cc:184
 msgid "Benin"
-msgstr ""
+msgstr "Benina"
 
 #. :BEN:204:
 #: zypp-logic/zypp/CountryCode.cc:185
 msgid "Bermuda"
-msgstr ""
+msgstr "Bermudu salas"
 
 #. :BMU:060:
 #: zypp-logic/zypp/CountryCode.cc:186
 msgid "Brunei Darussalam"
-msgstr ""
+msgstr "Bruneja Darusalama"
 
 #. :BRN:096:
 #: zypp-logic/zypp/CountryCode.cc:187
 msgid "Bolivia"
-msgstr ""
+msgstr "Bolīvija"
 
 #. :BOL:068:
 #: zypp-logic/zypp/CountryCode.cc:188
 msgid "Brazil"
-msgstr ""
+msgstr "Brazīlija"
 
 #. :BRA:076:
 #: zypp-logic/zypp/CountryCode.cc:189
 msgid "Bahamas"
-msgstr ""
+msgstr "Bahamas"
 
 #. :BHS:044:
 #: zypp-logic/zypp/CountryCode.cc:190
 msgid "Bhutan"
-msgstr ""
+msgstr "Butāna"
 
 #. :BTN:064:
 #: zypp-logic/zypp/CountryCode.cc:191
 msgid "Bouvet Island"
-msgstr ""
+msgstr "Buvē sala"
 
 #. :BVT:074:
 #: zypp-logic/zypp/CountryCode.cc:192
 msgid "Botswana"
-msgstr ""
+msgstr "Botsvana"
 
 #. :BWA:072:
 #: zypp-logic/zypp/CountryCode.cc:193
 msgid "Belarus"
-msgstr ""
+msgstr "Baltkrievija"
 
 #. :BLR:112:
 #: zypp-logic/zypp/CountryCode.cc:194
 msgid "Belize"
-msgstr ""
+msgstr "Beliza"
 
 #. :BLZ:084:
 #: zypp-logic/zypp/CountryCode.cc:195
 msgid "Canada"
-msgstr ""
+msgstr "Kanāda"
 
 #. :CAN:124:
 #: zypp-logic/zypp/CountryCode.cc:196
 msgid "Cocos (Keeling) Islands"
-msgstr ""
+msgstr "Kokosu (Kīlinga) salas"
 
 #. :CCK:166:
 #. :CAF:140:
 #: zypp-logic/zypp/CountryCode.cc:197 zypp-logic/zypp/CountryCode.cc:199
 msgid "Congo"
-msgstr ""
+msgstr "Kongo"
 
 #. :COD:180:
 #: zypp-logic/zypp/CountryCode.cc:198
 msgid "Central African Republic"
-msgstr ""
+msgstr "Centrālāfrikas Republika"
 
 #. :COG:178:
 #: zypp-logic/zypp/CountryCode.cc:200
 msgid "Switzerland"
-msgstr ""
+msgstr "Šveice"
 
 #. :CHE:756:
 #: zypp-logic/zypp/CountryCode.cc:201
 msgid "Cote D'Ivoire"
-msgstr ""
+msgstr "Kotdivuāra"
 
 #. :CIV:384:
 #: zypp-logic/zypp/CountryCode.cc:202
 msgid "Cook Islands"
-msgstr ""
+msgstr "Kuka salas"
 
 #. :COK:184:
 #: zypp-logic/zypp/CountryCode.cc:203
 msgid "Chile"
-msgstr ""
+msgstr "Čīle"
 
 #. :CHL:152:
 #: zypp-logic/zypp/CountryCode.cc:204
 msgid "Cameroon"
-msgstr ""
+msgstr "Kamerūna"
 
 #. :CMR:120:
 #: zypp-logic/zypp/CountryCode.cc:205
 msgid "China"
-msgstr ""
+msgstr "Ķīna"
 
 #. :CHN:156:
 #: zypp-logic/zypp/CountryCode.cc:206
 msgid "Colombia"
-msgstr ""
+msgstr "Kolumbija"
 
 #. :COL:170:
 #: zypp-logic/zypp/CountryCode.cc:207
 msgid "Costa Rica"
-msgstr ""
+msgstr "Kostarika"
 
 #. :CRI:188:
 #: zypp-logic/zypp/CountryCode.cc:208
 msgid "Cuba"
-msgstr ""
+msgstr "Kuba"
 
 #. :CUB:192:
 #: zypp-logic/zypp/CountryCode.cc:209
 msgid "Cape Verde"
-msgstr ""
+msgstr "Kaboverde"
 
 #. :CPV:132:
 #: zypp-logic/zypp/CountryCode.cc:210
 msgid "Christmas Island"
-msgstr ""
+msgstr "Ziemsvētku sala"
 
 #. :CXR:162:
 #: zypp-logic/zypp/CountryCode.cc:211
 msgid "Cyprus"
-msgstr ""
+msgstr "Kipra"
 
 #. :CYP:196:
 #: zypp-logic/zypp/CountryCode.cc:212
 msgid "Czech Republic"
-msgstr ""
+msgstr "Čehijas Republika"
 
 #. :CZE:203:
 #: zypp-logic/zypp/CountryCode.cc:213
 msgid "Germany"
-msgstr ""
+msgstr "Vācija"
 
 #. :DEU:276:
 #: zypp-logic/zypp/CountryCode.cc:214
 msgid "Djibouti"
-msgstr ""
+msgstr "Džibutija"
 
 #. :DJI:262:
 #: zypp-logic/zypp/CountryCode.cc:215
 msgid "Denmark"
-msgstr ""
+msgstr "Dānija"
 
 #. :DNK:208:
 #: zypp-logic/zypp/CountryCode.cc:216
 msgid "Dominica"
-msgstr ""
+msgstr "Dominika"
 
 #. :DMA:212:
 #: zypp-logic/zypp/CountryCode.cc:217
 msgid "Dominican Republic"
-msgstr ""
+msgstr "Dominikānas Republika"
 
 #. :DOM:214:
 #: zypp-logic/zypp/CountryCode.cc:218
 msgid "Algeria"
-msgstr ""
+msgstr "Alžīrija"
 
 #. :DZA:012:
 #: zypp-logic/zypp/CountryCode.cc:219
 msgid "Ecuador"
-msgstr ""
+msgstr "Ekvadora"
 
 #. :ECU:218:
 #: zypp-logic/zypp/CountryCode.cc:220
 msgid "Estonia"
-msgstr ""
+msgstr "Igaunija"
 
 #. :EST:233:
 #: zypp-logic/zypp/CountryCode.cc:221
 msgid "Egypt"
-msgstr ""
+msgstr "Ēģipte"
 
 #. :EGY:818:
 #: zypp-logic/zypp/CountryCode.cc:222
 msgid "Western Sahara"
-msgstr ""
+msgstr "Rietumsahāra"
 
 #. :ESH:732:
 #: zypp-logic/zypp/CountryCode.cc:223
 msgid "Eritrea"
-msgstr ""
+msgstr "Eritreja"
 
 #. :ERI:232:
 #: zypp-logic/zypp/CountryCode.cc:224
 msgid "Spain"
-msgstr ""
+msgstr "Spānija"
 
 #. :ESP:724:
 #: zypp-logic/zypp/CountryCode.cc:225
 msgid "Ethiopia"
-msgstr ""
+msgstr "Etiopija"
 
 #. :ETH:231:
 #: zypp-logic/zypp/CountryCode.cc:226
 msgid "Finland"
-msgstr ""
+msgstr "Somija"
 
 #. :FIN:246:
 #: zypp-logic/zypp/CountryCode.cc:227
 msgid "Fiji"
-msgstr ""
+msgstr "Fidži"
 
 #. :FJI:242:
 #: zypp-logic/zypp/CountryCode.cc:228
 msgid "Falkland Islands (Malvinas)"
-msgstr ""
+msgstr "Folklenda (Malvinu) salas"
 
 #. :FLK:238:
 #: zypp-logic/zypp/CountryCode.cc:229
 msgid "Federated States of Micronesia"
-msgstr ""
+msgstr "Mikronēzijas Federatīvās Valstis"
 
 #. :FSM:583:
 #: zypp-logic/zypp/CountryCode.cc:230
 msgid "Faroe Islands"
-msgstr ""
+msgstr "Fēru salas"
 
 #. :FRO:234:
 #: zypp-logic/zypp/CountryCode.cc:231
 msgid "France"
-msgstr ""
+msgstr "Francija"
 
 #. :FRA:250:
 #: zypp-logic/zypp/CountryCode.cc:232
 msgid "Metropolitan France"
-msgstr ""
+msgstr "Francijas metropole"
 
 #. :FXX:249:
 #: zypp-logic/zypp/CountryCode.cc:233
 msgid "Gabon"
-msgstr ""
+msgstr "Gabona"
 
 #. :GAB:266:
 #: zypp-logic/zypp/CountryCode.cc:234
 msgid "United Kingdom"
-msgstr ""
+msgstr "Lielbritānija"
 
 #. :GBR:826:
 #: zypp-logic/zypp/CountryCode.cc:235
 msgid "Grenada"
-msgstr ""
+msgstr "Grenāda"
 
 #. :GRD:308:
 #: zypp-logic/zypp/CountryCode.cc:236
 msgid "Georgia"
-msgstr ""
+msgstr "Gruzija"
 
 #. :GEO:268:
 #: zypp-logic/zypp/CountryCode.cc:237
 msgid "French Guiana"
-msgstr ""
+msgstr "Francijas Gviāna"
 
 #. :GUF:254:
 #: zypp-logic/zypp/CountryCode.cc:238
 msgid "Guernsey"
-msgstr ""
+msgstr "Gērnsija"
 
 #: zypp-logic/zypp/CountryCode.cc:239
 msgid "Ghana"
-msgstr ""
+msgstr "Gana"
 
 #. :GHA:288:
 #: zypp-logic/zypp/CountryCode.cc:240
 msgid "Gibraltar"
-msgstr ""
+msgstr "Gibraltārs"
 
 #. :GIB:292:
 #: zypp-logic/zypp/CountryCode.cc:241
 msgid "Greenland"
-msgstr ""
+msgstr "Grenlande"
 
 #. :GRL:304:
 #: zypp-logic/zypp/CountryCode.cc:242
 msgid "Gambia"
-msgstr ""
+msgstr "Gambija"
 
 #. :GMB:270:
 #: zypp-logic/zypp/CountryCode.cc:243
 msgid "Guinea"
-msgstr ""
+msgstr "Gvineja"
 
 #. :GIN:324:
 #: zypp-logic/zypp/CountryCode.cc:244
 msgid "Guadeloupe"
-msgstr ""
+msgstr "Gvadelupa"
 
 #. :GLP:312:
 #: zypp-logic/zypp/CountryCode.cc:245
 msgid "Equatorial Guinea"
-msgstr ""
+msgstr "Ekvatoriālā Gvineja"
 
 #. :GNQ:226:
 #: zypp-logic/zypp/CountryCode.cc:246
 msgid "Greece"
-msgstr ""
+msgstr "Grieķija"
 
 #. :GRC:300:
 #: zypp-logic/zypp/CountryCode.cc:247
 msgid "South Georgia and the South Sandwich Islands"
-msgstr ""
+msgstr "Dienviddžordžija un Dienvidsendviču Salas"
 
 #. :SGS:239:
 #: zypp-logic/zypp/CountryCode.cc:248
 msgid "Guatemala"
-msgstr ""
+msgstr "Gvatemala"
 
 #. :GTM:320:
 #: zypp-logic/zypp/CountryCode.cc:249
 msgid "Guam"
-msgstr ""
+msgstr "Guama"
 
 #. :GUM:316:
 #: zypp-logic/zypp/CountryCode.cc:250
 msgid "Guinea-Bissau"
-msgstr ""
+msgstr "Gvineja-Bisava"
 
 #. :GNB:624:
 #: zypp-logic/zypp/CountryCode.cc:251
 msgid "Guyana"
-msgstr ""
+msgstr "Gajāna"
 
 #. :GUY:328:
 #: zypp-logic/zypp/CountryCode.cc:252
 msgid "Hong Kong"
-msgstr ""
+msgstr "Honkonga"
 
 #. :HKG:344:
 #: zypp-logic/zypp/CountryCode.cc:253
 msgid "Heard Island and McDonald Islands"
-msgstr ""
+msgstr "Hērda sala un Makdonalda salas"
 
 #. :HMD:334:
 #: zypp-logic/zypp/CountryCode.cc:254
 msgid "Honduras"
-msgstr ""
+msgstr "Hondurasa"
 
 #. :HND:340:
 #: zypp-logic/zypp/CountryCode.cc:255
 msgid "Croatia"
-msgstr ""
+msgstr "Horvātija"
 
 #. :HRV:191:
 #: zypp-logic/zypp/CountryCode.cc:256
 msgid "Haiti"
-msgstr ""
+msgstr "Haiti"
 
 #. :HTI:332:
 #: zypp-logic/zypp/CountryCode.cc:257
 msgid "Hungary"
-msgstr ""
+msgstr "Ungārija"
 
 #. :HUN:348:
 #: zypp-logic/zypp/CountryCode.cc:258
 msgid "Indonesia"
-msgstr ""
+msgstr "Indonēzija"
 
 #. :IDN:360:
 #: zypp-logic/zypp/CountryCode.cc:259
 msgid "Ireland"
-msgstr ""
+msgstr "Īrija"
 
 #. :IRL:372:
 #: zypp-logic/zypp/CountryCode.cc:260
 msgid "Israel"
-msgstr ""
+msgstr "Izraēla"
 
 #. :ISR:376:
 #: zypp-logic/zypp/CountryCode.cc:261
 msgid "Isle of Man"
-msgstr ""
+msgstr "Menas sala"
 
 #: zypp-logic/zypp/CountryCode.cc:262
 msgid "India"
-msgstr ""
+msgstr "Indija"
 
 #. :IND:356:
 #: zypp-logic/zypp/CountryCode.cc:263
 msgid "British Indian Ocean Territory"
-msgstr ""
+msgstr "Britu Indijas okeāna teritorija"
 
 #. :IOT:086:
 #: zypp-logic/zypp/CountryCode.cc:264
 msgid "Iraq"
-msgstr ""
+msgstr "Irāka"
 
 #. :IRQ:368:
 #: zypp-logic/zypp/CountryCode.cc:265
 msgid "Iran"
-msgstr ""
+msgstr "Irāna"
 
 #. :IRN:364:
 #: zypp-logic/zypp/CountryCode.cc:266
 msgid "Iceland"
-msgstr ""
+msgstr "Islande"
 
 #. :ISL:352:
 #: zypp-logic/zypp/CountryCode.cc:267
 msgid "Italy"
-msgstr ""
+msgstr "Itālija"
 
 #. :ITA:380:
 #: zypp-logic/zypp/CountryCode.cc:268
 msgid "Jersey"
-msgstr ""
+msgstr "Džersija"
 
 #: zypp-logic/zypp/CountryCode.cc:269
 msgid "Jamaica"
-msgstr ""
+msgstr "Jamaika"
 
 #. :JAM:388:
 #: zypp-logic/zypp/CountryCode.cc:270
 msgid "Jordan"
-msgstr ""
+msgstr "Jordānija"
 
 #. :JOR:400:
 #: zypp-logic/zypp/CountryCode.cc:271
 msgid "Japan"
-msgstr ""
+msgstr "Japāna"
 
 #. :JPN:392:
 #: zypp-logic/zypp/CountryCode.cc:272
 msgid "Kenya"
-msgstr ""
+msgstr "Kenija"
 
 #. :KEN:404:
 #: zypp-logic/zypp/CountryCode.cc:273
 msgid "Kyrgyzstan"
-msgstr ""
+msgstr "Kirgizstāna"
 
 #. :KGZ:417:
 #: zypp-logic/zypp/CountryCode.cc:274
 msgid "Cambodia"
-msgstr ""
+msgstr "Kambodža"
 
 #. :KHM:116:
 #: zypp-logic/zypp/CountryCode.cc:275
 msgid "Kiribati"
-msgstr ""
+msgstr "Kiribati"
 
 #. :KIR:296:
 #: zypp-logic/zypp/CountryCode.cc:276
 msgid "Comoros"
-msgstr ""
+msgstr "Komoras"
 
 #. :COM:174:
 #: zypp-logic/zypp/CountryCode.cc:277
 msgid "Saint Kitts and Nevis"
-msgstr ""
+msgstr "Sentkitsa un Nevisa"
 
 #. :KNA:659:
 #: zypp-logic/zypp/CountryCode.cc:278
 msgid "North Korea"
-msgstr ""
+msgstr "Ziemeļkoreja"
 
 #. :PRK:408:
 #: zypp-logic/zypp/CountryCode.cc:279
 msgid "South Korea"
-msgstr ""
+msgstr "Dienvidkoreja"
 
 #. :KOR:410:
 #: zypp-logic/zypp/CountryCode.cc:280
 msgid "Kuwait"
-msgstr ""
+msgstr "Kuveita"
 
 #. :KWT:414:
 #: zypp-logic/zypp/CountryCode.cc:281
 msgid "Cayman Islands"
-msgstr ""
+msgstr "Kaimanu salas"
 
 #. :CYM:136:
 #: zypp-logic/zypp/CountryCode.cc:282
 msgid "Kazakhstan"
-msgstr ""
+msgstr "Kazahstāna"
 
 #. :KAZ:398:
 #: zypp-logic/zypp/CountryCode.cc:283
 msgid "Lao People's Democratic Republic"
-msgstr ""
+msgstr "Laosa"
 
 #. :LAO:418:
 #: zypp-logic/zypp/CountryCode.cc:284
 msgid "Lebanon"
-msgstr ""
+msgstr "Libāna"
 
 #. :LBN:422:
 #: zypp-logic/zypp/CountryCode.cc:285
 msgid "Saint Lucia"
-msgstr ""
+msgstr "Sentlūsija"
 
 #. :LCA:662:
 #: zypp-logic/zypp/CountryCode.cc:286
 msgid "Liechtenstein"
-msgstr ""
+msgstr "Lihtenšteina"
 
 #. :LIE:438:
 #: zypp-logic/zypp/CountryCode.cc:287
 msgid "Sri Lanka"
-msgstr ""
+msgstr "Šrilanka"
 
 #. :LKA:144:
 #: zypp-logic/zypp/CountryCode.cc:288
 msgid "Liberia"
-msgstr ""
+msgstr "Libērija"
 
 #. :LBR:430:
 #: zypp-logic/zypp/CountryCode.cc:289
 msgid "Lesotho"
-msgstr ""
+msgstr "Lesoto"
 
 #. :LSO:426:
 #: zypp-logic/zypp/CountryCode.cc:290
 msgid "Lithuania"
-msgstr ""
+msgstr "Lietuva"
 
 #. :LTU:440:
 #: zypp-logic/zypp/CountryCode.cc:291
 msgid "Luxembourg"
-msgstr ""
+msgstr "Luksemburga"
 
 #. :LUX:442:
 #: zypp-logic/zypp/CountryCode.cc:292
 msgid "Latvia"
-msgstr ""
+msgstr "Latvija"
 
 #. :LVA:428:
 #: zypp-logic/zypp/CountryCode.cc:293
 msgid "Libya"
-msgstr ""
+msgstr "Lībija"
 
 #. :LBY:434:
 #: zypp-logic/zypp/CountryCode.cc:294
 msgid "Morocco"
-msgstr ""
+msgstr "Maroka"
 
 #. :MAR:504:
 #: zypp-logic/zypp/CountryCode.cc:295
 msgid "Monaco"
-msgstr ""
+msgstr "Monako"
 
 #. :MCO:492:
 #: zypp-logic/zypp/CountryCode.cc:296
 msgid "Moldova"
-msgstr ""
+msgstr "Moldova"
 
 #. :MDA:498:
 #: zypp-logic/zypp/CountryCode.cc:297
 msgid "Montenegro"
-msgstr ""
+msgstr "Melnkalne"
 
 #: zypp-logic/zypp/CountryCode.cc:298
 msgid "Saint Martin"
-msgstr ""
+msgstr "Senmartēna"
 
 #: zypp-logic/zypp/CountryCode.cc:299
 msgid "Madagascar"
-msgstr ""
+msgstr "Madagaskara"
 
 #. :MDG:450:
 #: zypp-logic/zypp/CountryCode.cc:300
 msgid "Marshall Islands"
-msgstr ""
+msgstr "Māršala salas"
 
 #. :MHL:584:
 #: zypp-logic/zypp/CountryCode.cc:301
 msgid "Macedonia"
-msgstr ""
+msgstr "Maķedonija"
 
 #. :MKD:807:
 #: zypp-logic/zypp/CountryCode.cc:302
 msgid "Mali"
-msgstr ""
+msgstr "Mali"
 
 #. :MLI:466:
 #: zypp-logic/zypp/CountryCode.cc:303
 msgid "Myanmar"
-msgstr ""
+msgstr "Mjanma"
 
 #. :MMR:104:
 #: zypp-logic/zypp/CountryCode.cc:304
 msgid "Mongolia"
-msgstr ""
+msgstr "Mongolija"
 
 #. :MNG:496:
 #: zypp-logic/zypp/CountryCode.cc:305
 msgid "Macao"
-msgstr ""
+msgstr "Makao"
 
 #. :MAC:446:
 #: zypp-logic/zypp/CountryCode.cc:306
 msgid "Northern Mariana Islands"
-msgstr ""
+msgstr "Ziemeļu Marianas Salas"
 
 #. :MNP:580:
 #: zypp-logic/zypp/CountryCode.cc:307
 msgid "Martinique"
-msgstr ""
+msgstr "Martinika"
 
 #. :MTQ:474:
 #: zypp-logic/zypp/CountryCode.cc:308
 msgid "Mauritania"
-msgstr ""
+msgstr "Mauritānija"
 
 #. :MRT:478:
 #: zypp-logic/zypp/CountryCode.cc:309
 msgid "Montserrat"
-msgstr ""
+msgstr "Montserrata"
 
 #. :MSR:500:
 #: zypp-logic/zypp/CountryCode.cc:310
 msgid "Malta"
-msgstr ""
+msgstr "Malta"
 
 #. :MLT:470:
 #: zypp-logic/zypp/CountryCode.cc:311
 msgid "Mauritius"
-msgstr ""
+msgstr "Maurīcija"
 
 #. :MUS:480:
 #: zypp-logic/zypp/CountryCode.cc:312
 msgid "Maldives"
-msgstr ""
+msgstr "Maldīvija"
 
 #. :MDV:462:
 #: zypp-logic/zypp/CountryCode.cc:313
 msgid "Malawi"
-msgstr ""
+msgstr "Malāvija"
 
 #. :MWI:454:
 #: zypp-logic/zypp/CountryCode.cc:314
 msgid "Mexico"
-msgstr ""
+msgstr "Meksika"
 
 #. :MEX:484:
 #: zypp-logic/zypp/CountryCode.cc:315
 msgid "Malaysia"
-msgstr ""
+msgstr "Malaizija"
 
 #. :MYS:458:
 #: zypp-logic/zypp/CountryCode.cc:316
 msgid "Mozambique"
-msgstr ""
+msgstr "Mozambika"
 
 #. :MOZ:508:
 #: zypp-logic/zypp/CountryCode.cc:317
 msgid "Namibia"
-msgstr ""
+msgstr "Namībija"
 
 #. :NAM:516:
 #: zypp-logic/zypp/CountryCode.cc:318
 msgid "New Caledonia"
-msgstr ""
+msgstr "Jaunkaledonija"
 
 #. :NCL:540:
 #: zypp-logic/zypp/CountryCode.cc:319
 msgid "Niger"
-msgstr ""
+msgstr "Nigēra"
 
 #. :NER:562:
 #: zypp-logic/zypp/CountryCode.cc:320
 msgid "Norfolk Island"
-msgstr ""
+msgstr "Norfolkas sala"
 
 #. :NFK:574:
 #: zypp-logic/zypp/CountryCode.cc:321
 msgid "Nigeria"
-msgstr ""
+msgstr "Nigērija"
 
 #. :NGA:566:
 #: zypp-logic/zypp/CountryCode.cc:322
 msgid "Nicaragua"
-msgstr ""
+msgstr "Nikaragva"
 
 #. :NIC:558:
 #: zypp-logic/zypp/CountryCode.cc:323
 msgid "Netherlands"
-msgstr ""
+msgstr "Nīderlande"
 
 #. :NLD:528:
 #: zypp-logic/zypp/CountryCode.cc:324
 msgid "Norway"
-msgstr ""
+msgstr "Norvēģija"
 
 #. :NOR:578:
 #: zypp-logic/zypp/CountryCode.cc:325
 msgid "Nepal"
-msgstr ""
+msgstr "Nepāla"
 
 #. :NPL:524:
 #. language code: nau na
 #: zypp-logic/zypp/CountryCode.cc:326 zypp-logic/zypp/LanguageCode.cc:782
 msgid "Nauru"
-msgstr ""
+msgstr "Nauru"
 
 #. :NRU:520:
 #: zypp-logic/zypp/CountryCode.cc:327
 msgid "Niue"
-msgstr ""
+msgstr "Niue"
 
 #. :NIU:570:
 #: zypp-logic/zypp/CountryCode.cc:328
 msgid "New Zealand"
-msgstr ""
+msgstr "Jaunzēlande"
 
 #. :NZL:554:
 #: zypp-logic/zypp/CountryCode.cc:329
 msgid "Oman"
-msgstr ""
+msgstr "Omāna"
 
 #. :OMN:512:
 #: zypp-logic/zypp/CountryCode.cc:330
 msgid "Panama"
-msgstr ""
+msgstr "Panama"
 
 #. :PAN:591:
 #: zypp-logic/zypp/CountryCode.cc:331
 msgid "Peru"
-msgstr ""
+msgstr "Peru"
 
 #. :PER:604:
 #: zypp-logic/zypp/CountryCode.cc:332
 msgid "French Polynesia"
-msgstr ""
+msgstr "Franču Polinēzija"
 
 #. :PYF:258:
 #: zypp-logic/zypp/CountryCode.cc:333
 msgid "Papua New Guinea"
-msgstr ""
+msgstr "Papua-Jaungvineja"
 
 #. :PNG:598:
 #: zypp-logic/zypp/CountryCode.cc:334
 msgid "Philippines"
-msgstr ""
+msgstr "Filipīnas"
 
 #. :PHL:608:
 #: zypp-logic/zypp/CountryCode.cc:335
 msgid "Pakistan"
-msgstr ""
+msgstr "Pakistāna"
 
 #. :PAK:586:
 #: zypp-logic/zypp/CountryCode.cc:336
 msgid "Poland"
-msgstr ""
+msgstr "Polija"
 
 #. :POL:616:
 #: zypp-logic/zypp/CountryCode.cc:337
 msgid "Saint Pierre and Miquelon"
-msgstr ""
+msgstr "Senpjēra un Mikelona"
 
 #. :SPM:666:
 #: zypp-logic/zypp/CountryCode.cc:338
 msgid "Pitcairn"
-msgstr ""
+msgstr "Pitkērna salas"
 
 #. :PCN:612:
 #: zypp-logic/zypp/CountryCode.cc:339
 msgid "Puerto Rico"
-msgstr ""
+msgstr "Puertoriko"
 
 #. :PRI:630:
 #: zypp-logic/zypp/CountryCode.cc:340
 msgid "Palestinian Territory"
-msgstr ""
+msgstr "Palestīnas teritorija"
 
 #. :PSE:275:
 #: zypp-logic/zypp/CountryCode.cc:341
 msgid "Portugal"
-msgstr ""
+msgstr "Portugāle"
 
 #. :PRT:620:
 #: zypp-logic/zypp/CountryCode.cc:342
 msgid "Palau"
-msgstr ""
+msgstr "Palau"
 
 #. :PLW:585:
 #: zypp-logic/zypp/CountryCode.cc:343
 msgid "Paraguay"
-msgstr ""
+msgstr "Paragvaja"
 
 #. :PRY:600:
 #: zypp-logic/zypp/CountryCode.cc:344
 msgid "Qatar"
-msgstr ""
+msgstr "Katara"
 
 #. :QAT:634:
 #: zypp-logic/zypp/CountryCode.cc:345
 msgid "Reunion"
-msgstr ""
+msgstr "Reinjona"
 
 #. :REU:638:
 #: zypp-logic/zypp/CountryCode.cc:346
 msgid "Romania"
-msgstr ""
+msgstr "Rumānija"
 
 #. :ROU:642:
 #: zypp-logic/zypp/CountryCode.cc:347
 msgid "Serbia"
-msgstr ""
+msgstr "Serbija"
 
 #: zypp-logic/zypp/CountryCode.cc:348
 msgid "Russian Federation"
-msgstr ""
+msgstr "Krievijas Federācija"
 
 #. :RUS:643:
 #: zypp-logic/zypp/CountryCode.cc:349
 msgid "Rwanda"
-msgstr ""
+msgstr "Ruanda"
 
 #. :RWA:646:
 #: zypp-logic/zypp/CountryCode.cc:350
 msgid "Saudi Arabia"
-msgstr ""
+msgstr "Saūda Arābija"
 
 #. :SAU:682:
 #: zypp-logic/zypp/CountryCode.cc:351
 msgid "Solomon Islands"
-msgstr ""
+msgstr "Zālamana salas"
 
 #. :SLB:090:
 #: zypp-logic/zypp/CountryCode.cc:352
 msgid "Seychelles"
-msgstr ""
+msgstr "Seišelas"
 
 #. :SYC:690:
 #: zypp-logic/zypp/CountryCode.cc:353
 msgid "Sudan"
-msgstr ""
+msgstr "Sudāna"
 
 #. :SDN:736:
 #: zypp-logic/zypp/CountryCode.cc:354
 msgid "Sweden"
-msgstr ""
+msgstr "Zviedrija"
 
 #. :SWE:752:
 #: zypp-logic/zypp/CountryCode.cc:355
 msgid "Singapore"
-msgstr ""
+msgstr "Singapūra"
 
 #. :SGP:702:
 #: zypp-logic/zypp/CountryCode.cc:356
 msgid "Saint Helena"
-msgstr ""
+msgstr "Svētās Helēnas sala"
 
 #. :SHN:654:
 #: zypp-logic/zypp/CountryCode.cc:357
 msgid "Slovenia"
-msgstr ""
+msgstr "Slovēnija"
 
 #. :SVN:705:
 #: zypp-logic/zypp/CountryCode.cc:358
 msgid "Svalbard and Jan Mayen"
-msgstr ""
+msgstr "Svalbāra un Jana Majena sala"
 
 #. :SJM:744:
 #: zypp-logic/zypp/CountryCode.cc:359
 msgid "Slovakia"
-msgstr ""
+msgstr "Slovākija"
 
 #. :SVK:703:
 #: zypp-logic/zypp/CountryCode.cc:360
 msgid "Sierra Leone"
-msgstr ""
+msgstr "Sjerraleone"
 
 #. :SLE:694:
 #: zypp-logic/zypp/CountryCode.cc:361
 msgid "San Marino"
-msgstr ""
+msgstr "Sanmarīno"
 
 #. :SMR:674:
 #: zypp-logic/zypp/CountryCode.cc:362
 msgid "Senegal"
-msgstr ""
+msgstr "Senegāla"
 
 #. :SEN:686:
 #: zypp-logic/zypp/CountryCode.cc:363
 msgid "Somalia"
-msgstr ""
+msgstr "Somālija"
 
 #. :SOM:706:
 #: zypp-logic/zypp/CountryCode.cc:364
 msgid "Suriname"
-msgstr ""
+msgstr "Surinama"
 
 #. :SUR:740:
 #: zypp-logic/zypp/CountryCode.cc:365
 msgid "Sao Tome and Principe"
-msgstr ""
+msgstr "Santome un Prinsipi"
 
 #. :STP:678:
 #: zypp-logic/zypp/CountryCode.cc:366
 msgid "El Salvador"
-msgstr ""
+msgstr "Salvadora"
 
 #. :SLV:222:
 #: zypp-logic/zypp/CountryCode.cc:367
 msgid "Syria"
-msgstr ""
+msgstr "Sīrija"
 
 #. :SYR:760:
 #: zypp-logic/zypp/CountryCode.cc:368
 msgid "Swaziland"
-msgstr ""
+msgstr "Svazilenda"
 
 #. :SWZ:748:
 #: zypp-logic/zypp/CountryCode.cc:369
 msgid "Turks and Caicos Islands"
-msgstr ""
+msgstr "Tērksu un Kaikosu salas"
 
 #. :TCA:796:
 #: zypp-logic/zypp/CountryCode.cc:370
 msgid "Chad"
-msgstr ""
+msgstr "Čada"
 
 #. :TCD:148:
 #: zypp-logic/zypp/CountryCode.cc:371
 msgid "French Southern Territories"
-msgstr ""
+msgstr "Francijas Dienvidjūru Zemes"
 
 #. :ATF:260:
 #: zypp-logic/zypp/CountryCode.cc:372
 msgid "Togo"
-msgstr ""
+msgstr "Togo"
 
 #. :TGO:768:
 #: zypp-logic/zypp/CountryCode.cc:373
 msgid "Thailand"
-msgstr ""
+msgstr "Taizeme"
 
 #. :THA:764:
 #: zypp-logic/zypp/CountryCode.cc:374
 msgid "Tajikistan"
-msgstr ""
+msgstr "Tadžikistāna"
 
 #. :TJK:762:
 #. language code: tkl
 #: zypp-logic/zypp/CountryCode.cc:375 zypp-logic/zypp/LanguageCode.cc:1046
 msgid "Tokelau"
-msgstr ""
+msgstr "Tokelau"
 
 #. :TKL:772:
 #: zypp-logic/zypp/CountryCode.cc:376
 msgid "Turkmenistan"
-msgstr ""
+msgstr "Turkmenistāna"
 
 #. :TKM:795:
 #: zypp-logic/zypp/CountryCode.cc:377
 msgid "Tunisia"
-msgstr ""
+msgstr "Tunisija"
 
 #. :TUN:788:
 #: zypp-logic/zypp/CountryCode.cc:378
 msgid "Tonga"
-msgstr ""
+msgstr "Tonga"
 
 #. :TON:776:
 #: zypp-logic/zypp/CountryCode.cc:379
 msgid "East Timor"
-msgstr ""
+msgstr "Austrumtimora"
 
 #. :TLS:626:
 #: zypp-logic/zypp/CountryCode.cc:380
 msgid "Turkey"
-msgstr ""
+msgstr "Turcija"
 
 #. :TUR:792:
 #: zypp-logic/zypp/CountryCode.cc:381
 msgid "Trinidad and Tobago"
-msgstr ""
+msgstr "Trinidāda un Tobāgo"
 
 #. :TTO:780:
 #. language code: tvl
 #: zypp-logic/zypp/CountryCode.cc:382 zypp-logic/zypp/LanguageCode.cc:1076
 msgid "Tuvalu"
-msgstr ""
+msgstr "Tuvalu"
 
 #. :TUV:798:
 #: zypp-logic/zypp/CountryCode.cc:383
 msgid "Taiwan"
-msgstr ""
+msgstr "Taivāna"
 
 #. :TWN:158:
 #: zypp-logic/zypp/CountryCode.cc:384
 msgid "Tanzania"
-msgstr ""
+msgstr "Tanzānija"
 
 #. :TZA:834:
 #: zypp-logic/zypp/CountryCode.cc:385
 msgid "Ukraine"
-msgstr ""
+msgstr "Ukraina"
 
 #. :UKR:804:
 #: zypp-logic/zypp/CountryCode.cc:386
 msgid "Uganda"
-msgstr ""
+msgstr "Uganda"
 
 #. :UGA:800:
 #: zypp-logic/zypp/CountryCode.cc:387
 msgid "United States Minor Outlying Islands"
-msgstr ""
+msgstr "ASV Mazās Aizjūras Salas"
 
 #. :UMI:581:
 #: zypp-logic/zypp/CountryCode.cc:388
 msgid "United States"
-msgstr ""
+msgstr "Amerikas Savienotās Valstis"
 
 #. :USA:840:
 #: zypp-logic/zypp/CountryCode.cc:389
 msgid "Uruguay"
-msgstr ""
+msgstr "Urugvaja"
 
 #. :URY:858:
 #: zypp-logic/zypp/CountryCode.cc:390
 msgid "Uzbekistan"
-msgstr ""
+msgstr "Uzbekistāna"
 
 #. :UZB:860:
 #: zypp-logic/zypp/CountryCode.cc:391
 msgid "Holy See (Vatican City State)"
-msgstr ""
+msgstr "Svētais Krēsls (Vatikāna Pilsētvalsts)"
 
 #. :VAT:336:
 #: zypp-logic/zypp/CountryCode.cc:392
 msgid "Saint Vincent and the Grenadines"
-msgstr ""
+msgstr "Sentvinsenta un Grenadīnas"
 
 #. :VCT:670:
 #: zypp-logic/zypp/CountryCode.cc:393
 msgid "Venezuela"
-msgstr ""
+msgstr "Venecuēla"
 
 #. :VEN:862:
 #: zypp-logic/zypp/CountryCode.cc:394
 msgid "British Virgin Islands"
-msgstr ""
+msgstr "Britu Virdžīnu salas"
 
 #. :VGB:092:
 #: zypp-logic/zypp/CountryCode.cc:395
 msgid "Virgin Islands, U.S."
-msgstr ""
+msgstr "Virdžīnu salas, ASV"
 
 #. :VIR:850:
 #: zypp-logic/zypp/CountryCode.cc:396
 msgid "Vietnam"
-msgstr ""
+msgstr "Vjetnama"
 
 #. :VNM:704:
 #: zypp-logic/zypp/CountryCode.cc:397
 msgid "Vanuatu"
-msgstr ""
+msgstr "Vanuatu"
 
 #. :VUT:548:
 #: zypp-logic/zypp/CountryCode.cc:398
 msgid "Wallis and Futuna"
-msgstr ""
+msgstr "Volisa un Futuna"
 
 #. :WLF:876:
 #: zypp-logic/zypp/CountryCode.cc:399
 msgid "Samoa"
-msgstr ""
+msgstr "Samoa"
 
 #. :WSM:882:
 #: zypp-logic/zypp/CountryCode.cc:400
 msgid "Yemen"
-msgstr ""
+msgstr "Jemena"
 
 #. :YEM:887:
 #: zypp-logic/zypp/CountryCode.cc:401
 msgid "Mayotte"
-msgstr ""
+msgstr "Majota"
 
 #. :MYT:175:
 #: zypp-logic/zypp/CountryCode.cc:402
 msgid "South Africa"
-msgstr ""
+msgstr "Dienvidāfrika"
 
 #. :ZAF:710:
 #: zypp-logic/zypp/CountryCode.cc:403
 msgid "Zambia"
-msgstr ""
+msgstr "Zambija"
 
 #. :ZMB:894:
 #: zypp-logic/zypp/CountryCode.cc:404
 msgid "Zimbabwe"
-msgstr ""
+msgstr "Zimbabve"
 
 #: zypp-logic/zypp/Dep.cc:96
 msgid "Provides"
-msgstr ""
+msgstr "Nodrošina"
 
 #: zypp-logic/zypp/Dep.cc:97
 msgid "Prerequires"
-msgstr ""
+msgstr "Iepriekš pieprasa"
 
 #: zypp-logic/zypp/Dep.cc:98
 msgid "Requires"
-msgstr ""
+msgstr "Pieprasa"
 
 #: zypp-logic/zypp/Dep.cc:99
 msgid "Conflicts"
-msgstr ""
+msgstr "Konfliktē ar"
 
 #: zypp-logic/zypp/Dep.cc:100
 msgid "Obsoletes"
-msgstr ""
+msgstr "Aizstāj"
 
 #: zypp-logic/zypp/Dep.cc:101
 msgid "Recommends"
-msgstr ""
+msgstr "Rekomendē"
 
 #: zypp-logic/zypp/Dep.cc:102
 msgid "Suggests"
-msgstr ""
+msgstr "Iesaka"
 
 #: zypp-logic/zypp/Dep.cc:103
 msgid "Enhances"
-msgstr ""
+msgstr "Uzlabo"
 
 #: zypp-logic/zypp/Dep.cc:104
 msgid "Supplements"
-msgstr ""
+msgstr "Papildina"
 
 #: zypp-logic/zypp/LanguageCode.cc:50
 msgid "Unknown language: "
-msgstr ""
+msgstr "Nezināma valoda: "
 
 #. language code: aar aa
 #: zypp-logic/zypp/LanguageCode.cc:162
 msgid "Afar"
-msgstr ""
+msgstr "Afāru"
 
 #. language code: abk ab
 #: zypp-logic/zypp/LanguageCode.cc:164
 msgid "Abkhazian"
-msgstr ""
+msgstr "Abhāzu"
 
 #. language code: ace
 #: zypp-logic/zypp/LanguageCode.cc:166
 msgid "Achinese"
-msgstr ""
+msgstr "Ačinu"
 
 #. language code: ach
 #: zypp-logic/zypp/LanguageCode.cc:168
 msgid "Acoli"
-msgstr ""
+msgstr "Ačolu"
 
 #. language code: ada
 #: zypp-logic/zypp/LanguageCode.cc:170
 msgid "Adangme"
-msgstr ""
+msgstr "Adangmu"
 
 #. language code: ady
 #: zypp-logic/zypp/LanguageCode.cc:172
 msgid "Adyghe"
-msgstr ""
+msgstr "Adigu"
 
 #. language code: afa
 #: zypp-logic/zypp/LanguageCode.cc:174
 msgid "Afro-Asiatic (Other)"
-msgstr ""
+msgstr "Afroaziātu (citas)"
 
 #. language code: afh
 #: zypp-logic/zypp/LanguageCode.cc:176
 msgid "Afrihili"
-msgstr ""
+msgstr "Afrihili"
 
 #. language code: afr af
 #: zypp-logic/zypp/LanguageCode.cc:178
 msgid "Afrikaans"
-msgstr ""
+msgstr "Afrikandu"
 
 #. language code: ain
 #: zypp-logic/zypp/LanguageCode.cc:180
 msgid "Ainu"
-msgstr ""
+msgstr "Ainu"
 
 #. language code: aka ak
 #: zypp-logic/zypp/LanguageCode.cc:182
 msgid "Akan"
-msgstr ""
+msgstr "Akanu"
 
 #. language code: akk
 #: zypp-logic/zypp/LanguageCode.cc:184
 msgid "Akkadian"
-msgstr ""
+msgstr "Akadiešu"
 
 #. language code: alb sqi sq
 #: zypp-logic/zypp/LanguageCode.cc:186 zypp-logic/zypp/LanguageCode.cc:188
 msgid "Albanian"
-msgstr ""
+msgstr "Albāņu"
 
 #. language code: ale
 #: zypp-logic/zypp/LanguageCode.cc:190
 msgid "Aleut"
-msgstr ""
+msgstr "Aleutu"
 
 #. language code: alg
 #: zypp-logic/zypp/LanguageCode.cc:192
 msgid "Algonquian Languages"
-msgstr ""
+msgstr "Algonkinu valodas"
 
 #. language code: alt
 #: zypp-logic/zypp/LanguageCode.cc:194
 msgid "Southern Altai"
-msgstr ""
+msgstr "Dienvidaltajiešu"
 
 #. language code: amh am
 #: zypp-logic/zypp/LanguageCode.cc:196
 msgid "Amharic"
-msgstr ""
+msgstr "Amharu"
 
 #. language code: ang
 #: zypp-logic/zypp/LanguageCode.cc:198
 msgid "English, Old (ca.450-1100)"
-msgstr ""
+msgstr "Senangļu (ap 450-1100)"
 
 #. language code: apa
 #: zypp-logic/zypp/LanguageCode.cc:200
 msgid "Apache Languages"
-msgstr ""
+msgstr "Apaču valodas"
 
 #. language code: ara ar
 #: zypp-logic/zypp/LanguageCode.cc:202
 msgid "Arabic"
-msgstr ""
+msgstr "Arābu"
 
 #. language code: arc
 #: zypp-logic/zypp/LanguageCode.cc:204
 msgid "Aramaic"
-msgstr ""
+msgstr "Aramiešu"
 
 #. language code: arg an
 #: zypp-logic/zypp/LanguageCode.cc:206
 msgid "Aragonese"
-msgstr ""
+msgstr "Aragoniešu"
 
 #. language code: arm hye hy
 #: zypp-logic/zypp/LanguageCode.cc:208 zypp-logic/zypp/LanguageCode.cc:210
 msgid "Armenian"
-msgstr ""
+msgstr "Armēņu"
 
 #. language code: arn
 #: zypp-logic/zypp/LanguageCode.cc:212
 msgid "Araucanian"
-msgstr ""
+msgstr "Araukāņu"
 
 #. language code: arp
 #: zypp-logic/zypp/LanguageCode.cc:214
 msgid "Arapaho"
-msgstr ""
+msgstr "Arapahu"
 
 #. language code: art
 #: zypp-logic/zypp/LanguageCode.cc:216
 msgid "Artificial (Other)"
-msgstr ""
+msgstr "Mākslīgās (citas)"
 
 #. language code: arw
 #: zypp-logic/zypp/LanguageCode.cc:218
 msgid "Arawak"
-msgstr ""
+msgstr "Aravaku"
 
 #. language code: asm as
 #: zypp-logic/zypp/LanguageCode.cc:220
 msgid "Assamese"
-msgstr ""
+msgstr "Asamiešu"
 
 #. language code: ast
 #: zypp-logic/zypp/LanguageCode.cc:222
 msgid "Asturian"
-msgstr ""
+msgstr "Astūriešu"
 
 #. language code: ath
 #: zypp-logic/zypp/LanguageCode.cc:224
 msgid "Athapascan Languages"
-msgstr ""
+msgstr "Atapasku valodas"
 
 #. language code: aus
 #: zypp-logic/zypp/LanguageCode.cc:226
 msgid "Australian Languages"
-msgstr ""
+msgstr "Austrāliešu valodas"
 
 #. language code: ava av
 #: zypp-logic/zypp/LanguageCode.cc:228
 msgid "Avaric"
-msgstr ""
+msgstr "Avāru"
 
 #. language code: ave ae
 #: zypp-logic/zypp/LanguageCode.cc:230
 msgid "Avestan"
-msgstr ""
+msgstr "Avesta"
 
 #. language code: awa
 #: zypp-logic/zypp/LanguageCode.cc:232
 msgid "Awadhi"
-msgstr ""
+msgstr "Avadhu"
 
 #. language code: aym ay
 #: zypp-logic/zypp/LanguageCode.cc:234
 msgid "Aymara"
-msgstr ""
+msgstr "Aimaru"
 
 #. language code: aze az
 #: zypp-logic/zypp/LanguageCode.cc:236
 msgid "Azerbaijani"
-msgstr ""
+msgstr "Azerbaidžāņu"
 
 #. language code: bad
 #: zypp-logic/zypp/LanguageCode.cc:238
 msgid "Banda"
-msgstr ""
+msgstr "Bandu"
 
 #. language code: bai
 #: zypp-logic/zypp/LanguageCode.cc:240
 msgid "Bamileke Languages"
-msgstr ""
+msgstr "Bamileku valodas"
 
 #. language code: bak ba
 #: zypp-logic/zypp/LanguageCode.cc:242
 msgid "Bashkir"
-msgstr ""
+msgstr "Baškīru"
 
 #. language code: bal
 #: zypp-logic/zypp/LanguageCode.cc:244
 msgid "Baluchi"
-msgstr ""
+msgstr "Beludžu"
 
 #. language code: bam bm
 #: zypp-logic/zypp/LanguageCode.cc:246
 msgid "Bambara"
-msgstr ""
+msgstr "Bambaru"
 
 #. language code: ban
 #: zypp-logic/zypp/LanguageCode.cc:248
 msgid "Balinese"
-msgstr ""
+msgstr "Baliešu"
 
 #. language code: baq eus eu
 #: zypp-logic/zypp/LanguageCode.cc:250 zypp-logic/zypp/LanguageCode.cc:252
 msgid "Basque"
-msgstr ""
+msgstr "Basku"
 
 #. language code: bas
 #: zypp-logic/zypp/LanguageCode.cc:254
 msgid "Basa"
-msgstr ""
+msgstr "Basu"
 
 #. language code: bat
 #: zypp-logic/zypp/LanguageCode.cc:256
 msgid "Baltic (Other)"
-msgstr ""
+msgstr "Baltu (citas)"
 
 #. language code: bej
 #: zypp-logic/zypp/LanguageCode.cc:258
 msgid "Beja"
-msgstr ""
+msgstr "Bedžu"
 
 #. language code: bel be
 #: zypp-logic/zypp/LanguageCode.cc:260
 msgid "Belarusian"
-msgstr ""
+msgstr "Baltkrievu"
 
 #. language code: bem
 #: zypp-logic/zypp/LanguageCode.cc:262
 msgid "Bemba"
-msgstr ""
+msgstr "Bembu"
 
 #. language code: ben bn
 #: zypp-logic/zypp/LanguageCode.cc:264
 msgid "Bengali"
-msgstr ""
+msgstr "Bengāļu"
 
 #. language code: ber
 #: zypp-logic/zypp/LanguageCode.cc:266
 msgid "Berber (Other)"
-msgstr ""
+msgstr "Berberu (citas)"
 
 #. language code: bho
 #: zypp-logic/zypp/LanguageCode.cc:268
 msgid "Bhojpuri"
-msgstr ""
+msgstr "Bhodžpūru"
 
 #. language code: bih bh
 #: zypp-logic/zypp/LanguageCode.cc:270
 msgid "Bihari"
-msgstr ""
+msgstr "Biharu"
 
 #. language code: bik
 #: zypp-logic/zypp/LanguageCode.cc:272
 msgid "Bikol"
-msgstr ""
+msgstr "Bikolu"
 
 #. language code: bin
 #: zypp-logic/zypp/LanguageCode.cc:274
 msgid "Bini"
-msgstr ""
+msgstr "Bini"
 
 #. language code: bis bi
 #: zypp-logic/zypp/LanguageCode.cc:276
 msgid "Bislama"
-msgstr ""
+msgstr "Bislama"
 
 #. language code: bla
 #: zypp-logic/zypp/LanguageCode.cc:278
 msgid "Siksika"
-msgstr ""
+msgstr "Siksiku"
 
 #. language code: bnt
 #: zypp-logic/zypp/LanguageCode.cc:280
 msgid "Bantu (Other)"
-msgstr ""
+msgstr "Bantu (citas)"
 
 #. language code: bos bs
 #: zypp-logic/zypp/LanguageCode.cc:282
 msgid "Bosnian"
-msgstr ""
+msgstr "Bosniešu"
 
 #. language code: bra
 #: zypp-logic/zypp/LanguageCode.cc:284
 msgid "Braj"
-msgstr ""
+msgstr "Bradžiešu"
 
 #. language code: bre br
 #: zypp-logic/zypp/LanguageCode.cc:286
 msgid "Breton"
-msgstr ""
+msgstr "Bretoņu"
 
 #. language code: btk
 #: zypp-logic/zypp/LanguageCode.cc:288
 msgid "Batak (Indonesia)"
-msgstr ""
+msgstr "Bataku (Indonēzija)"
 
 #. language code: bua
 #: zypp-logic/zypp/LanguageCode.cc:290
 msgid "Buriat"
-msgstr ""
+msgstr "Burjatu"
 
 #. language code: bug
 #: zypp-logic/zypp/LanguageCode.cc:292
 msgid "Buginese"
-msgstr ""
+msgstr "Bugu"
 
 #. language code: bul bg
 #: zypp-logic/zypp/LanguageCode.cc:294
 msgid "Bulgarian"
-msgstr ""
+msgstr "Bulgāru"
 
 #. language code: bur mya my
 #: zypp-logic/zypp/LanguageCode.cc:296 zypp-logic/zypp/LanguageCode.cc:298
 msgid "Burmese"
-msgstr ""
+msgstr "Birmiešu"
 
 #. language code: byn
 #: zypp-logic/zypp/LanguageCode.cc:300
 msgid "Blin"
-msgstr ""
+msgstr "Bilinu"
 
 #. language code: cad
 #: zypp-logic/zypp/LanguageCode.cc:302
 msgid "Caddo"
-msgstr ""
+msgstr "Kadu"
 
 #. language code: cai
 #: zypp-logic/zypp/LanguageCode.cc:304
 msgid "Central American Indian (Other)"
-msgstr ""
+msgstr "Centrālamerikas indiāņu (citas)"
 
 #. language code: car
 #: zypp-logic/zypp/LanguageCode.cc:306
 msgid "Carib"
-msgstr ""
+msgstr "Karību"
 
 #. language code: cat ca
 #: zypp-logic/zypp/LanguageCode.cc:308
 msgid "Catalan"
-msgstr ""
+msgstr "Katalāņu"
 
 #. language code: cau
 #: zypp-logic/zypp/LanguageCode.cc:310
 msgid "Caucasian (Other)"
-msgstr ""
+msgstr "Kaukāziešu (citas)"
 
 #. language code: ceb
 #: zypp-logic/zypp/LanguageCode.cc:312
 msgid "Cebuano"
-msgstr ""
+msgstr "Sebuāņu"
 
 #. language code: cel
 #: zypp-logic/zypp/LanguageCode.cc:314
 msgid "Celtic (Other)"
-msgstr ""
+msgstr "Ķeltu (citas)"
 
 #. language code: cha ch
 #: zypp-logic/zypp/LanguageCode.cc:316
 msgid "Chamorro"
-msgstr ""
+msgstr "Čamorru"
 
 #. language code: chb
 #: zypp-logic/zypp/LanguageCode.cc:318
 msgid "Chibcha"
-msgstr ""
+msgstr "Čibču"
 
 #. language code: che ce
 #: zypp-logic/zypp/LanguageCode.cc:320
 msgid "Chechen"
-msgstr ""
+msgstr "Čečenu"
 
 #. language code: chg
 #: zypp-logic/zypp/LanguageCode.cc:322
 msgid "Chagatai"
-msgstr ""
+msgstr "Čagataju"
 
 #. language code: chi zho zh
 #: zypp-logic/zypp/LanguageCode.cc:324 zypp-logic/zypp/LanguageCode.cc:326
 msgid "Chinese"
-msgstr ""
+msgstr "Ķīniešu"
 
 #. language code: chk
 #: zypp-logic/zypp/LanguageCode.cc:328
 msgid "Chuukese"
-msgstr ""
+msgstr "Čūku"
 
 #. language code: chm
 #: zypp-logic/zypp/LanguageCode.cc:330
 msgid "Mari"
-msgstr ""
+msgstr "Mariešu"
 
 #. language code: chn
 #: zypp-logic/zypp/LanguageCode.cc:332
 msgid "Chinook Jargon"
-msgstr ""
+msgstr "Činuku žargons"
 
 #. language code: cho
 #: zypp-logic/zypp/LanguageCode.cc:334
 msgid "Choctaw"
-msgstr ""
+msgstr "Čoktavu"
 
 #. language code: chp
 #: zypp-logic/zypp/LanguageCode.cc:336
 msgid "Chipewyan"
-msgstr ""
+msgstr "Čipevaianu"
 
 #. language code: chr
 #: zypp-logic/zypp/LanguageCode.cc:338
 msgid "Cherokee"
-msgstr ""
+msgstr "Čeroku"
 
 #. language code: chu cu
 #: zypp-logic/zypp/LanguageCode.cc:340
 msgid "Church Slavic"
-msgstr ""
+msgstr "Baznīcslāvu"
 
 #. language code: chv cv
 #: zypp-logic/zypp/LanguageCode.cc:342
 msgid "Chuvash"
-msgstr ""
+msgstr "Čuvašu"
 
 #. language code: chy
 #: zypp-logic/zypp/LanguageCode.cc:344
 msgid "Cheyenne"
-msgstr ""
+msgstr "Šejenu"
 
 #. language code: cmc
 #: zypp-logic/zypp/LanguageCode.cc:346
 msgid "Chamic Languages"
-msgstr ""
+msgstr "Čamu valodas"
 
 #. language code: cop
 #: zypp-logic/zypp/LanguageCode.cc:348
 msgid "Coptic"
-msgstr ""
+msgstr "Koptu"
 
 #. language code: cor kw
 #: zypp-logic/zypp/LanguageCode.cc:350
 msgid "Cornish"
-msgstr ""
+msgstr "Korniešu"
 
 #. language code: cos co
 #: zypp-logic/zypp/LanguageCode.cc:352
 msgid "Corsican"
-msgstr ""
+msgstr "Korsikāņu"
 
 #. language code: cpe
 #: zypp-logic/zypp/LanguageCode.cc:354
 msgid "Creoles and Pidgins, English-Based (Other)"
-msgstr ""
+msgstr "Kreolu un pidžinvalodas uz angļu bāzes (citas)"
 
 #. language code: cpf
 #: zypp-logic/zypp/LanguageCode.cc:356
 msgid "Creoles and Pidgins, French-Based (Other)"
-msgstr ""
+msgstr "Kreolu un pidžinvalodas uz franču bāzes (citas)"
 
 #. language code: cpp
 #: zypp-logic/zypp/LanguageCode.cc:358
 msgid "Creoles and Pidgins, Portuguese-Based (Other)"
-msgstr ""
+msgstr "Kreolu un pidžinvalodas uz portugāļu bāzes (citas)"
 
 #. language code: cre cr
 #: zypp-logic/zypp/LanguageCode.cc:360
 msgid "Cree"
-msgstr ""
+msgstr "Krī"
 
 #. language code: crh
 #: zypp-logic/zypp/LanguageCode.cc:362
 msgid "Crimean Tatar"
-msgstr ""
+msgstr "Krimas tatāru"
 
 #. language code: crp
 #: zypp-logic/zypp/LanguageCode.cc:364
 msgid "Creoles and Pidgins (Other)"
-msgstr ""
+msgstr "Kreolu un pidžinvalodas (citas)"
 
 #. language code: csb
 #: zypp-logic/zypp/LanguageCode.cc:366
 msgid "Kashubian"
-msgstr ""
+msgstr "Kašubu"
 
 #. language code: cus
 #: zypp-logic/zypp/LanguageCode.cc:368
 msgid "Cushitic (Other)"
-msgstr ""
+msgstr "Kušītu (citas)"
 
 #. language code: cze ces cs
 #: zypp-logic/zypp/LanguageCode.cc:370 zypp-logic/zypp/LanguageCode.cc:372
 msgid "Czech"
-msgstr ""
+msgstr "Čehu"
 
 #. language code: dak
 #: zypp-logic/zypp/LanguageCode.cc:374
 msgid "Dakota"
-msgstr ""
+msgstr "Dakotu"
 
 #. language code: dan da
 #: zypp-logic/zypp/LanguageCode.cc:376
 msgid "Danish"
-msgstr ""
+msgstr "Dāņu"
 
 #. language code: dar
 #: zypp-logic/zypp/LanguageCode.cc:378
 msgid "Dargwa"
-msgstr ""
+msgstr "Dargu"
 
 #. language code: day
 #: zypp-logic/zypp/LanguageCode.cc:380
 msgid "Dayak"
-msgstr ""
+msgstr "Dajaku"
 
 #. language code: del
 #: zypp-logic/zypp/LanguageCode.cc:382
 msgid "Delaware"
-msgstr ""
+msgstr "Delavēru"
 
 #. language code: den
 #: zypp-logic/zypp/LanguageCode.cc:384
 msgid "Slave (Athapascan)"
-msgstr ""
+msgstr "Sleivu"
 
 #. language code: dgr
 #: zypp-logic/zypp/LanguageCode.cc:386
 msgid "Dogrib"
-msgstr ""
+msgstr "Dogribu"
 
 #. language code: din
 #: zypp-logic/zypp/LanguageCode.cc:388
 msgid "Dinka"
-msgstr ""
+msgstr "Dinku"
 
 #. language code: div dv
 #: zypp-logic/zypp/LanguageCode.cc:390
 msgid "Divehi"
-msgstr ""
+msgstr "Maldīviešu"
 
 #. language code: doi
 #: zypp-logic/zypp/LanguageCode.cc:392
 msgid "Dogri"
-msgstr ""
+msgstr "Dogru"
 
 #. language code: dra
 #: zypp-logic/zypp/LanguageCode.cc:394
 msgid "Dravidian (Other)"
-msgstr ""
+msgstr "Dravīdu (citas)"
 
 #. language code: dsb
 #: zypp-logic/zypp/LanguageCode.cc:396
 msgid "Lower Sorbian"
-msgstr ""
+msgstr "Lejassorbu"
 
 #. language code: dua
 #: zypp-logic/zypp/LanguageCode.cc:398
 msgid "Duala"
-msgstr ""
+msgstr "Dualu"
 
 #. language code: dum
 #: zypp-logic/zypp/LanguageCode.cc:400
 msgid "Dutch, Middle (ca.1050-1350)"
-msgstr ""
+msgstr "Vidusholandiešu (ap 1050-1350)"
 
 #. language code: dut nld nl
 #: zypp-logic/zypp/LanguageCode.cc:402 zypp-logic/zypp/LanguageCode.cc:404
 msgid "Dutch"
-msgstr ""
+msgstr "Holandiešu"
 
 #. language code: dyu
 #: zypp-logic/zypp/LanguageCode.cc:406
 msgid "Dyula"
-msgstr ""
+msgstr "Diūlu"
 
 #. language code: dzo dz
 #: zypp-logic/zypp/LanguageCode.cc:408
 msgid "Dzongkha"
-msgstr ""
+msgstr "Dzongke"
 
 #. language code: efi
 #: zypp-logic/zypp/LanguageCode.cc:410
 msgid "Efik"
-msgstr ""
+msgstr "Efiku"
 
 #. language code: egy
 #: zypp-logic/zypp/LanguageCode.cc:412
 msgid "Egyptian (Ancient)"
-msgstr ""
+msgstr "Ēģiptiešu (senā)"
 
 #. language code: eka
 #: zypp-logic/zypp/LanguageCode.cc:414
 msgid "Ekajuk"
-msgstr ""
+msgstr "Ekadžuku"
 
 #. language code: elx
 #: zypp-logic/zypp/LanguageCode.cc:416
 msgid "Elamite"
-msgstr ""
+msgstr "Elamiešu"
 
 #. language code: eng en
 #: zypp-logic/zypp/LanguageCode.cc:418
 msgid "English"
-msgstr ""
+msgstr "Angļu"
 
 #. language code: enm
 #: zypp-logic/zypp/LanguageCode.cc:420
 msgid "English, Middle (1100-1500)"
-msgstr ""
+msgstr "Vidusangļu (1100-1500)"
 
 #. language code: epo eo
 #: zypp-logic/zypp/LanguageCode.cc:422
 msgid "Esperanto"
-msgstr ""
+msgstr "Esperanto"
 
 #. language code: est et
 #: zypp-logic/zypp/LanguageCode.cc:424
 msgid "Estonian"
-msgstr ""
+msgstr "Igauņu"
 
 #. language code: ewe ee
 #: zypp-logic/zypp/LanguageCode.cc:426
 msgid "Ewe"
-msgstr ""
+msgstr "Evu"
 
 #. language code: ewo
 #: zypp-logic/zypp/LanguageCode.cc:428
 msgid "Ewondo"
-msgstr ""
+msgstr "Evondu"
 
 #. language code: fan
 #: zypp-logic/zypp/LanguageCode.cc:430
 msgid "Fang"
-msgstr ""
+msgstr "Fangu"
 
 #. language code: fao fo
 #: zypp-logic/zypp/LanguageCode.cc:432
 msgid "Faroese"
-msgstr ""
+msgstr "Fēru"
 
 #. language code: fat
 #: zypp-logic/zypp/LanguageCode.cc:434
 msgid "Fanti"
-msgstr ""
+msgstr "Fantu"
 
 #. language code: fij fj
 #: zypp-logic/zypp/LanguageCode.cc:436
 msgid "Fijian"
-msgstr ""
+msgstr "Fidžiešu"
 
 #. language code: fil
 #: zypp-logic/zypp/LanguageCode.cc:438
 msgid "Filipino"
-msgstr ""
+msgstr "Filipīniešu"
 
 #. language code: fin fi
 #: zypp-logic/zypp/LanguageCode.cc:440
 msgid "Finnish"
-msgstr ""
+msgstr "Somu"
 
 #. language code: fiu
 #: zypp-logic/zypp/LanguageCode.cc:442
 msgid "Finno-Ugrian (Other)"
-msgstr ""
+msgstr "Somugru (citas)"
 
 #. language code: fon
 #: zypp-logic/zypp/LanguageCode.cc:444
 msgid "Fon"
-msgstr ""
+msgstr "Fonu"
 
 #. language code: fre fra fr
 #: zypp-logic/zypp/LanguageCode.cc:446 zypp-logic/zypp/LanguageCode.cc:448
 msgid "French"
-msgstr ""
+msgstr "Franču"
 
 #. language code: frm
 #: zypp-logic/zypp/LanguageCode.cc:450
 msgid "French, Middle (ca.1400-1600)"
-msgstr ""
+msgstr "Vidusfranču (ap 1400-1600)"
 
 #. language code: fro
 #: zypp-logic/zypp/LanguageCode.cc:452
 msgid "French, Old (842-ca.1400)"
-msgstr ""
+msgstr "Senfranču (842-ap 1400)"
 
 #. language code: fry fy
 #: zypp-logic/zypp/LanguageCode.cc:454
 msgid "Frisian"
-msgstr ""
+msgstr "Frīzu"
 
 #. language code: ful ff
 #: zypp-logic/zypp/LanguageCode.cc:456
 msgid "Fulah"
-msgstr ""
+msgstr "Fulu"
 
 #. language code: fur
 #: zypp-logic/zypp/LanguageCode.cc:458
 msgid "Friulian"
-msgstr ""
+msgstr "Friūlu"
 
 #. language code: gaa
 #: zypp-logic/zypp/LanguageCode.cc:460
 msgid "Ga"
-msgstr ""
+msgstr "Ga"
 
 #. language code: gay
 #: zypp-logic/zypp/LanguageCode.cc:462
 msgid "Gayo"
-msgstr ""
+msgstr "Gajo"
 
 #. language code: gba
 #: zypp-logic/zypp/LanguageCode.cc:464
 msgid "Gbaya"
-msgstr ""
+msgstr "Gbaju"
 
 #. language code: gem
 #: zypp-logic/zypp/LanguageCode.cc:466
 msgid "Germanic (Other)"
-msgstr ""
+msgstr "Ģermāņu (citas)"
 
 #. language code: geo kat ka
 #: zypp-logic/zypp/LanguageCode.cc:468 zypp-logic/zypp/LanguageCode.cc:470
 msgid "Georgian"
-msgstr ""
+msgstr "Gruzīnu"
 
 #. language code: ger deu de
 #: zypp-logic/zypp/LanguageCode.cc:472 zypp-logic/zypp/LanguageCode.cc:474
 msgid "German"
-msgstr ""
+msgstr "Vācu"
 
 #. language code: gez
 #: zypp-logic/zypp/LanguageCode.cc:476
 msgid "Geez"
-msgstr ""
+msgstr "Gēzu"
 
 #. language code: gil
 #: zypp-logic/zypp/LanguageCode.cc:478
 msgid "Gilbertese"
-msgstr ""
+msgstr "Kiribatiešu"
 
 #. language code: gla gd
 #: zypp-logic/zypp/LanguageCode.cc:480
 msgid "Gaelic"
-msgstr ""
+msgstr "Gēlu"
 
 #. language code: gle ga
 #: zypp-logic/zypp/LanguageCode.cc:482
 msgid "Irish"
-msgstr ""
+msgstr "Īru"
 
 #. language code: glg gl
 #: zypp-logic/zypp/LanguageCode.cc:484
 msgid "Galician"
-msgstr ""
+msgstr "Galisiešu"
 
 #. language code: glv gv
 #: zypp-logic/zypp/LanguageCode.cc:486
 msgid "Manx"
-msgstr ""
+msgstr "Meniešu"
 
 #. language code: gmh
 #: zypp-logic/zypp/LanguageCode.cc:488
 msgid "German, Middle High (ca.1050-1500)"
-msgstr ""
+msgstr "Vidusaugšvācu (ap 1050-1500)"
 
 #. language code: goh
 #: zypp-logic/zypp/LanguageCode.cc:490
 msgid "German, Old High (ca.750-1050)"
-msgstr ""
+msgstr "Senaugšvācu (ap 750-1050)"
 
 #. language code: gon
 #: zypp-logic/zypp/LanguageCode.cc:492
 msgid "Gondi"
-msgstr ""
+msgstr "Gondu"
 
 #. language code: gor
 #: zypp-logic/zypp/LanguageCode.cc:494
 msgid "Gorontalo"
-msgstr ""
+msgstr "Gorontalu"
 
 #. language code: got
 #: zypp-logic/zypp/LanguageCode.cc:496
 msgid "Gothic"
-msgstr ""
+msgstr "Gotu"
 
 #. language code: grb
 #: zypp-logic/zypp/LanguageCode.cc:498
 msgid "Grebo"
-msgstr ""
+msgstr "Grebo"
 
 #. language code: grc
 #: zypp-logic/zypp/LanguageCode.cc:500
 msgid "Greek, Ancient (to 1453)"
-msgstr ""
+msgstr "Sengrieķu (līdz 1453)"
 
 #. language code: gre ell el
 #: zypp-logic/zypp/LanguageCode.cc:502 zypp-logic/zypp/LanguageCode.cc:504
 msgid "Greek, Modern (1453-)"
-msgstr ""
+msgstr "Grieķu (1453-)"
 
 #. language code: grn gn
 #: zypp-logic/zypp/LanguageCode.cc:506
 msgid "Guarani"
-msgstr ""
+msgstr "Gvaranu"
 
 #. language code: guj gu
 #: zypp-logic/zypp/LanguageCode.cc:508
 msgid "Gujarati"
-msgstr ""
+msgstr "Gudžaratu"
 
 #. language code: gwi
 #: zypp-logic/zypp/LanguageCode.cc:510
 msgid "Gwich'in"
-msgstr ""
+msgstr "Kučinu"
 
 #. language code: hai
 #: zypp-logic/zypp/LanguageCode.cc:512
 msgid "Haida"
-msgstr ""
+msgstr "Haidu"
 
 #. language code: hat ht
 #: zypp-logic/zypp/LanguageCode.cc:514
 msgid "Haitian"
-msgstr ""
+msgstr "Haitiešu"
 
 #. language code: hau ha
 #: zypp-logic/zypp/LanguageCode.cc:516
 msgid "Hausa"
-msgstr ""
+msgstr "Hausu"
 
 #. language code: haw
 #: zypp-logic/zypp/LanguageCode.cc:518
 msgid "Hawaiian"
-msgstr ""
+msgstr "Havajiešu"
 
 #. language code: heb he
 #: zypp-logic/zypp/LanguageCode.cc:520
 msgid "Hebrew"
-msgstr ""
+msgstr "Ebreju"
 
 #. language code: her hz
 #: zypp-logic/zypp/LanguageCode.cc:522
 msgid "Herero"
-msgstr ""
+msgstr "Hereru"
 
 #. language code: hil
 #: zypp-logic/zypp/LanguageCode.cc:524
 msgid "Hiligaynon"
-msgstr ""
+msgstr "Hiligainonu"
 
 #. language code: him
 #: zypp-logic/zypp/LanguageCode.cc:526
 msgid "Himachali"
-msgstr ""
+msgstr "Himačalu"
 
 #. language code: hin hi
 #: zypp-logic/zypp/LanguageCode.cc:528
 msgid "Hindi"
-msgstr ""
+msgstr "Hindi"
 
 #. language code: hit
 #: zypp-logic/zypp/LanguageCode.cc:530
 msgid "Hittite"
-msgstr ""
+msgstr "Hetu"
 
 #. language code: hmn
 #: zypp-logic/zypp/LanguageCode.cc:532
 msgid "Hmong"
-msgstr ""
+msgstr "Hmongu"
 
 #. language code: hmo ho
 #: zypp-logic/zypp/LanguageCode.cc:534
 msgid "Hiri Motu"
-msgstr ""
+msgstr "Hirimotu"
 
 #. language code: hsb
 #: zypp-logic/zypp/LanguageCode.cc:536
 msgid "Upper Sorbian"
-msgstr ""
+msgstr "Augšsorbu"
 
 #. language code: hun hu
 #: zypp-logic/zypp/LanguageCode.cc:538
 msgid "Hungarian"
-msgstr ""
+msgstr "Ungāru"
 
 #. language code: hup
 #: zypp-logic/zypp/LanguageCode.cc:540
 msgid "Hupa"
-msgstr ""
+msgstr "Hupu"
 
 #. language code: iba
 #: zypp-logic/zypp/LanguageCode.cc:542
 msgid "Iban"
-msgstr ""
+msgstr "Ibanu"
 
 #. language code: ibo ig
 #: zypp-logic/zypp/LanguageCode.cc:544
 msgid "Igbo"
-msgstr ""
+msgstr "Igbo"
 
 #. language code: ice isl is
 #: zypp-logic/zypp/LanguageCode.cc:546 zypp-logic/zypp/LanguageCode.cc:548
 msgid "Icelandic"
-msgstr ""
+msgstr "Islandiešu"
 
 #. language code: ido io
 #: zypp-logic/zypp/LanguageCode.cc:550
 msgid "Ido"
-msgstr ""
+msgstr "Ido"
 
 #. language code: iii ii
 #: zypp-logic/zypp/LanguageCode.cc:552
 msgid "Sichuan Yi"
-msgstr ""
+msgstr "Sičuaņas ji"
 
 #. language code: ijo
 #: zypp-logic/zypp/LanguageCode.cc:554
 msgid "Ijo"
-msgstr ""
+msgstr "Idžu"
 
 #. language code: iku iu
 #: zypp-logic/zypp/LanguageCode.cc:556
 msgid "Inuktitut"
-msgstr ""
+msgstr "Inuītu"
 
 #. language code: ile ie
 #: zypp-logic/zypp/LanguageCode.cc:558
 msgid "Interlingue"
-msgstr ""
+msgstr "Interlingve"
 
 #. language code: ilo
 #: zypp-logic/zypp/LanguageCode.cc:560
 msgid "Iloko"
-msgstr ""
+msgstr "Iloku"
 
 #. language code: ina ia
 #: zypp-logic/zypp/LanguageCode.cc:562
 msgid "Interlingua (International Auxiliary Language Association)"
-msgstr ""
+msgstr "Interlingva"
 
 #. language code: inc
 #: zypp-logic/zypp/LanguageCode.cc:564
 msgid "Indic (Other)"
-msgstr ""
+msgstr "Indoāriešu (citas)"
 
 #. language code: ind id
 #: zypp-logic/zypp/LanguageCode.cc:566
 msgid "Indonesian"
-msgstr ""
+msgstr "Indonēziešu"
 
 #. language code: ine
 #: zypp-logic/zypp/LanguageCode.cc:568
 msgid "Indo-European (Other)"
-msgstr ""
+msgstr "Indoeiropiešu (citas)"
 
 #. language code: inh
 #: zypp-logic/zypp/LanguageCode.cc:570
 msgid "Ingush"
-msgstr ""
+msgstr "Ingušu"
 
 #. language code: ipk ik
 #: zypp-logic/zypp/LanguageCode.cc:572
 msgid "Inupiaq"
-msgstr ""
+msgstr "Inupiaku"
 
 #. language code: ira
 #: zypp-logic/zypp/LanguageCode.cc:574
 msgid "Iranian (Other)"
-msgstr ""
+msgstr "Irāņu (citas)"
 
 #. language code: iro
 #: zypp-logic/zypp/LanguageCode.cc:576
 msgid "Iroquoian Languages"
-msgstr ""
+msgstr "Irokēzu valodas"
 
 #. language code: ita it
 #: zypp-logic/zypp/LanguageCode.cc:578
 msgid "Italian"
-msgstr ""
+msgstr "Itāliešu"
 
 #. language code: jav jv
 #: zypp-logic/zypp/LanguageCode.cc:580
 msgid "Javanese"
-msgstr ""
+msgstr "Javiešu"
 
 #. language code: jbo
 #: zypp-logic/zypp/LanguageCode.cc:582
 msgid "Lojban"
-msgstr ""
+msgstr "Ložbans"
 
 #. language code: jpn ja
 #: zypp-logic/zypp/LanguageCode.cc:584
 msgid "Japanese"
-msgstr ""
+msgstr "Japāņu"
 
 #. language code: jpr
 #: zypp-logic/zypp/LanguageCode.cc:586
 msgid "Judeo-Persian"
-msgstr ""
+msgstr "Jūdpersiešu"
 
 #. language code: jrb
 #: zypp-logic/zypp/LanguageCode.cc:588
 msgid "Judeo-Arabic"
-msgstr ""
+msgstr "Jūdarābu"
 
 #. language code: kaa
 #: zypp-logic/zypp/LanguageCode.cc:590
 msgid "Kara-Kalpak"
-msgstr ""
+msgstr "Karakalpaku"
 
 #. language code: kab
 #: zypp-logic/zypp/LanguageCode.cc:592
 msgid "Kabyle"
-msgstr ""
+msgstr "Kabilu"
 
 #. language code: kac
 #: zypp-logic/zypp/LanguageCode.cc:594
 msgid "Kachin"
-msgstr ""
+msgstr "Kačinu"
 
 #. language code: kal kl
 #: zypp-logic/zypp/LanguageCode.cc:596
 msgid "Kalaallisut"
-msgstr ""
+msgstr "Grenlandiešu"
 
 #. language code: kam
 #: zypp-logic/zypp/LanguageCode.cc:598
 msgid "Kamba"
-msgstr ""
+msgstr "Kambu"
 
 #. language code: kan kn
 #: zypp-logic/zypp/LanguageCode.cc:600
 msgid "Kannada"
-msgstr ""
+msgstr "Kannadu"
 
 #. language code: kar
 #: zypp-logic/zypp/LanguageCode.cc:602
 msgid "Karen"
-msgstr ""
+msgstr "Karenu"
 
 #. language code: kas ks
 #: zypp-logic/zypp/LanguageCode.cc:604
 msgid "Kashmiri"
-msgstr ""
+msgstr "Kašmiriešu"
 
 #. language code: kau kr
 #: zypp-logic/zypp/LanguageCode.cc:606
 msgid "Kanuri"
-msgstr ""
+msgstr "Kanuru"
 
 #. language code: kaw
 #: zypp-logic/zypp/LanguageCode.cc:608
 msgid "Kawi"
-msgstr ""
+msgstr "Kāvi"
 
 #. language code: kaz kk
 #: zypp-logic/zypp/LanguageCode.cc:610
 msgid "Kazakh"
-msgstr ""
+msgstr "Kazahu"
 
 #. language code: kbd
 #: zypp-logic/zypp/LanguageCode.cc:612
 msgid "Kabardian"
-msgstr ""
+msgstr "Kabardiešu"
 
 #. language code: kha
 #: zypp-logic/zypp/LanguageCode.cc:614
 msgid "Khasi"
-msgstr ""
+msgstr "Khasu"
 
 #. language code: khi
 #: zypp-logic/zypp/LanguageCode.cc:616
 msgid "Khoisan (Other)"
-msgstr ""
+msgstr "Hoisanu (citas)"
 
 #. language code: khm km
 #: zypp-logic/zypp/LanguageCode.cc:618
 msgid "Khmer"
-msgstr ""
+msgstr "Khmeru"
 
 #. language code: kho
 #: zypp-logic/zypp/LanguageCode.cc:620
 msgid "Khotanese"
-msgstr ""
+msgstr "Hotaniešu"
 
 #. language code: kik ki
 #: zypp-logic/zypp/LanguageCode.cc:622
 msgid "Kikuyu"
-msgstr ""
+msgstr "Kikuju"
 
 #. language code: kin rw
 #: zypp-logic/zypp/LanguageCode.cc:624
 msgid "Kinyarwanda"
-msgstr ""
+msgstr "Kiņaruanda"
 
 #. language code: kir ky
 #: zypp-logic/zypp/LanguageCode.cc:626
 msgid "Kirghiz"
-msgstr ""
+msgstr "Kirgīzu"
 
 #. language code: kmb
 #: zypp-logic/zypp/LanguageCode.cc:628
 msgid "Kimbundu"
-msgstr ""
+msgstr "Kimbundu"
 
 #. language code: kok
 #: zypp-logic/zypp/LanguageCode.cc:630
 msgid "Konkani"
-msgstr ""
+msgstr "Konkanu"
 
 #. language code: kom kv
 #: zypp-logic/zypp/LanguageCode.cc:632
 msgid "Komi"
-msgstr ""
+msgstr "Komiešu"
 
 #. language code: kon kg
 #: zypp-logic/zypp/LanguageCode.cc:634
 msgid "Kongo"
-msgstr ""
+msgstr "Kongu"
 
 #. language code: kor ko
 #: zypp-logic/zypp/LanguageCode.cc:636
 msgid "Korean"
-msgstr ""
+msgstr "Korejiešu"
 
 #. language code: kos
 #: zypp-logic/zypp/LanguageCode.cc:638
 msgid "Kosraean"
-msgstr ""
+msgstr "Kosrājiešu"
 
 #. language code: kpe
 #: zypp-logic/zypp/LanguageCode.cc:640
 msgid "Kpelle"
-msgstr ""
+msgstr "Kpellu"
 
 #. language code: krc
 #: zypp-logic/zypp/LanguageCode.cc:642
 msgid "Karachay-Balkar"
-msgstr ""
+msgstr "Karačaju un balkāru"
 
 #. language code: kro
 #: zypp-logic/zypp/LanguageCode.cc:644
 msgid "Kru"
-msgstr ""
+msgstr "Kru"
 
 #. language code: kru
 #: zypp-logic/zypp/LanguageCode.cc:646
 msgid "Kurukh"
-msgstr ""
+msgstr "Kuruhu"
 
 #. language code: kua kj
 #: zypp-logic/zypp/LanguageCode.cc:648
 msgid "Kuanyama"
-msgstr ""
+msgstr "Kvaņamu"
 
 #. language code: kum
 #: zypp-logic/zypp/LanguageCode.cc:650
 msgid "Kumyk"
-msgstr ""
+msgstr "Kumiku"
 
 #. language code: kur ku
 #: zypp-logic/zypp/LanguageCode.cc:652
 msgid "Kurdish"
-msgstr ""
+msgstr "Kurdu"
 
 #. language code: kut
 #: zypp-logic/zypp/LanguageCode.cc:654
 msgid "Kutenai"
-msgstr ""
+msgstr "Kutenaju"
 
 #. language code: lad
 #: zypp-logic/zypp/LanguageCode.cc:656
 msgid "Ladino"
-msgstr ""
+msgstr "Ladino"
 
 #. language code: lah
 #: zypp-logic/zypp/LanguageCode.cc:658
 msgid "Lahnda"
-msgstr ""
+msgstr "Landu"
 
 #. language code: lam
 #: zypp-logic/zypp/LanguageCode.cc:660
 msgid "Lamba"
-msgstr ""
+msgstr "Lambu"
 
 #. language code: lao lo
 #: zypp-logic/zypp/LanguageCode.cc:662
 msgid "Lao"
-msgstr ""
+msgstr "Laosiešu"
 
 #. language code: lat la
 #: zypp-logic/zypp/LanguageCode.cc:664
 msgid "Latin"
-msgstr ""
+msgstr "Latīņu"
 
 #. language code: lav lv
 #: zypp-logic/zypp/LanguageCode.cc:666
 msgid "Latvian"
-msgstr ""
+msgstr "Latviešu"
 
 #. language code: lez
 #: zypp-logic/zypp/LanguageCode.cc:668
 msgid "Lezghian"
-msgstr ""
+msgstr "Lezgīnu"
 
 #. language code: lim li
 #: zypp-logic/zypp/LanguageCode.cc:670
 msgid "Limburgan"
-msgstr ""
+msgstr "Limburgiešu"
 
 #. language code: lin ln
 #: zypp-logic/zypp/LanguageCode.cc:672
 msgid "Lingala"
-msgstr ""
+msgstr "Lingala"
 
 #. language code: lit lt
 #: zypp-logic/zypp/LanguageCode.cc:674
 msgid "Lithuanian"
-msgstr ""
+msgstr "Lietuviešu"
 
 #. language code: lol
 #: zypp-logic/zypp/LanguageCode.cc:676
 msgid "Mongo"
-msgstr ""
+msgstr "Mongu"
 
 #. language code: loz
 #: zypp-logic/zypp/LanguageCode.cc:678
 msgid "Lozi"
-msgstr ""
+msgstr "Lozu"
 
 #. language code: ltz lb
 #: zypp-logic/zypp/LanguageCode.cc:680
 msgid "Luxembourgish"
-msgstr ""
+msgstr "Luksemburgiešu"
 
 #. language code: lua
 #: zypp-logic/zypp/LanguageCode.cc:682
 msgid "Luba-Lulua"
-msgstr ""
+msgstr "Lubalulva"
 
 #. language code: lub lu
 #: zypp-logic/zypp/LanguageCode.cc:684
 msgid "Luba-Katanga"
-msgstr ""
+msgstr "Lubakatanga"
 
 #. language code: lug lg
 #: zypp-logic/zypp/LanguageCode.cc:686
 msgid "Ganda"
-msgstr ""
+msgstr "Gandu"
 
 #. language code: lui
 #: zypp-logic/zypp/LanguageCode.cc:688
 msgid "Luiseno"
-msgstr ""
+msgstr "Luisenu"
 
 #. language code: lun
 #: zypp-logic/zypp/LanguageCode.cc:690
 msgid "Lunda"
-msgstr ""
+msgstr "Lundu"
 
 #. language code: luo
 #: zypp-logic/zypp/LanguageCode.cc:692
 msgid "Luo (Kenya and Tanzania)"
-msgstr ""
+msgstr "Luo"
 
 #. language code: lus
 #: zypp-logic/zypp/LanguageCode.cc:694
 msgid "Lushai"
-msgstr ""
+msgstr "Lušeju"
 
 #. language code: mac mkd mk
 #: zypp-logic/zypp/LanguageCode.cc:696 zypp-logic/zypp/LanguageCode.cc:698
 msgid "Macedonian"
-msgstr ""
+msgstr "Maķedoniešu"
 
 #. language code: mad
 #: zypp-logic/zypp/LanguageCode.cc:700
 msgid "Madurese"
-msgstr ""
+msgstr "Maduriešu"
 
 #. language code: mag
 #: zypp-logic/zypp/LanguageCode.cc:702
 msgid "Magahi"
-msgstr ""
+msgstr "Magahiešu"
 
 #. language code: mah mh
 #: zypp-logic/zypp/LanguageCode.cc:704
 msgid "Marshallese"
-msgstr ""
+msgstr "Māršaliešu"
 
 #. language code: mai
 #: zypp-logic/zypp/LanguageCode.cc:706
 msgid "Maithili"
-msgstr ""
+msgstr "Maithili"
 
 #. language code: mak
 #: zypp-logic/zypp/LanguageCode.cc:708
 msgid "Makasar"
-msgstr ""
+msgstr "Makasaru"
 
 #. language code: mal ml
 #: zypp-logic/zypp/LanguageCode.cc:710
 msgid "Malayalam"
-msgstr ""
+msgstr "Malajalu"
 
 #. language code: man
 #: zypp-logic/zypp/LanguageCode.cc:712
 msgid "Mandingo"
-msgstr ""
+msgstr "Mandingu"
 
 #. language code: mao mri mi
 #: zypp-logic/zypp/LanguageCode.cc:714 zypp-logic/zypp/LanguageCode.cc:716
 msgid "Maori"
-msgstr ""
+msgstr "Maoru"
 
 #. language code: map
 #: zypp-logic/zypp/LanguageCode.cc:718
 msgid "Austronesian (Other)"
-msgstr ""
+msgstr "Austronēziešu (citas)"
 
 #. language code: mar mr
 #: zypp-logic/zypp/LanguageCode.cc:720
 msgid "Marathi"
-msgstr ""
+msgstr "Maratu"
 
 #. language code: mas
 #: zypp-logic/zypp/LanguageCode.cc:722
 msgid "Masai"
-msgstr ""
+msgstr "Masaju"
 
 #. language code: may msa ms
 #: zypp-logic/zypp/LanguageCode.cc:724 zypp-logic/zypp/LanguageCode.cc:726
 msgid "Malay"
-msgstr ""
+msgstr "Malajiešu"
 
 #. language code: mdf
 #: zypp-logic/zypp/LanguageCode.cc:728
 msgid "Moksha"
-msgstr ""
+msgstr "Mokšu"
 
 #. language code: mdr
 #: zypp-logic/zypp/LanguageCode.cc:730
 msgid "Mandar"
-msgstr ""
+msgstr "Mandaru"
 
 #. language code: men
 #: zypp-logic/zypp/LanguageCode.cc:732
 msgid "Mende"
-msgstr ""
+msgstr "Mendu"
 
 #. language code: mga
 #: zypp-logic/zypp/LanguageCode.cc:734
 msgid "Irish, Middle (900-1200)"
-msgstr ""
+msgstr "Vidusīru (900-1200)"
 
 #. language code: mic
 #: zypp-logic/zypp/LanguageCode.cc:736
 msgid "Mi'kmaq"
-msgstr ""
+msgstr "Mikmaku"
 
 #. language code: min
 #: zypp-logic/zypp/LanguageCode.cc:738
 msgid "Minangkabau"
-msgstr ""
+msgstr "Minangkabavu"
 
 #. language code: mis
 #: zypp-logic/zypp/LanguageCode.cc:740
 msgid "Miscellaneous Languages"
-msgstr ""
+msgstr "Dažādas valodas"
 
 #. language code: mkh
 #: zypp-logic/zypp/LanguageCode.cc:742
 msgid "Mon-Khmer (Other)"
-msgstr ""
+msgstr "Monkhmeru (citas)"
 
 #. language code: mlg mg
 #: zypp-logic/zypp/LanguageCode.cc:744
 msgid "Malagasy"
-msgstr ""
+msgstr "Malagasu"
 
 #. language code: mlt mt
 #: zypp-logic/zypp/LanguageCode.cc:746
 msgid "Maltese"
-msgstr ""
+msgstr "Maltiešu"
 
 #. language code: mnc
 #: zypp-logic/zypp/LanguageCode.cc:748
 msgid "Manchu"
-msgstr ""
+msgstr "Mandžūru"
 
 #. language code: mni
 #: zypp-logic/zypp/LanguageCode.cc:750
 msgid "Manipuri"
-msgstr ""
+msgstr "Manipūru"
 
 #. language code: mno
 #: zypp-logic/zypp/LanguageCode.cc:752
 msgid "Manobo Languages"
-msgstr ""
+msgstr "Manobu valodas"
 
 #. language code: moh
 #: zypp-logic/zypp/LanguageCode.cc:754
 msgid "Mohawk"
-msgstr ""
+msgstr "Mohauku"
 
 #. language code: mol mo
 #: zypp-logic/zypp/LanguageCode.cc:756
 msgid "Moldavian"
-msgstr ""
+msgstr "Moldāvu"
 
 #. language code: mon mn
 #: zypp-logic/zypp/LanguageCode.cc:758
 msgid "Mongolian"
-msgstr ""
+msgstr "Mongoļu"
 
 #. language code: mos
 #: zypp-logic/zypp/LanguageCode.cc:760
 msgid "Mossi"
-msgstr ""
+msgstr "Mosu"
 
 #. language code: mul
 #: zypp-logic/zypp/LanguageCode.cc:762
 msgid "Multiple Languages"
-msgstr ""
+msgstr "Vairākas valodas"
 
 #. language code: mun
 #: zypp-logic/zypp/LanguageCode.cc:764
 msgid "Munda languages"
-msgstr ""
+msgstr "Mundu valodas"
 
 #. language code: mus
 #: zypp-logic/zypp/LanguageCode.cc:766
 msgid "Creek"
-msgstr ""
+msgstr "Krīku"
 
 #. language code: mwl
 #: zypp-logic/zypp/LanguageCode.cc:768
 msgid "Mirandese"
-msgstr ""
+msgstr "Mirandiešu"
 
 #. language code: mwr
 #: zypp-logic/zypp/LanguageCode.cc:770
 msgid "Marwari"
-msgstr ""
+msgstr "Marvaru"
 
 #. language code: myn
 #: zypp-logic/zypp/LanguageCode.cc:772
 msgid "Mayan Languages"
-msgstr ""
+msgstr "Maiju valodas"
 
 #. language code: myv
 #: zypp-logic/zypp/LanguageCode.cc:774
 msgid "Erzya"
-msgstr ""
+msgstr "Erzju"
 
 #. language code: nah
 #: zypp-logic/zypp/LanguageCode.cc:776
 msgid "Nahuatl"
-msgstr ""
+msgstr "Navatlu"
 
 #. language code: nai
 #: zypp-logic/zypp/LanguageCode.cc:778
 msgid "North American Indian"
-msgstr ""
+msgstr "Ziemeļamerikas indiāņu"
 
 #. language code: nap
 #: zypp-logic/zypp/LanguageCode.cc:780
 msgid "Neapolitan"
-msgstr ""
+msgstr "Neapoliešu"
 
 #. language code: nav nv
 #: zypp-logic/zypp/LanguageCode.cc:784
 msgid "Navajo"
-msgstr ""
+msgstr "Navahu"
 
 #. language code: nbl nr
 #: zypp-logic/zypp/LanguageCode.cc:786
 msgid "Ndebele, South"
-msgstr ""
+msgstr "Dienvidndebelu"
 
 #. language code: nde nd
 #: zypp-logic/zypp/LanguageCode.cc:788
 msgid "Ndebele, North"
-msgstr ""
+msgstr "Ziemeļndebelu"
 
 #. language code: ndo ng
 #: zypp-logic/zypp/LanguageCode.cc:790
 msgid "Ndonga"
-msgstr ""
+msgstr "Ndongu"
 
 #. language code: nds
 #: zypp-logic/zypp/LanguageCode.cc:792
 msgid "Low German"
-msgstr ""
+msgstr "Lejasvācu"
 
 #. language code: nep ne
 #: zypp-logic/zypp/LanguageCode.cc:794
 msgid "Nepali"
-msgstr ""
+msgstr "Nepāliešu"
 
 #. language code: new
 #: zypp-logic/zypp/LanguageCode.cc:796
 msgid "Nepal Bhasa"
-msgstr ""
+msgstr "Nevaru"
 
 #. language code: nia
 #: zypp-logic/zypp/LanguageCode.cc:798
 msgid "Nias"
-msgstr ""
+msgstr "Njasu"
 
 #. language code: nic
 #: zypp-logic/zypp/LanguageCode.cc:800
 msgid "Niger-Kordofanian (Other)"
-msgstr ""
+msgstr "Nigēras-Kordofanas (citas)"
 
 #. language code: niu
 #: zypp-logic/zypp/LanguageCode.cc:802
 msgid "Niuean"
-msgstr ""
+msgstr "Niuāņu"
 
 #. language code: nno nn
 #: zypp-logic/zypp/LanguageCode.cc:804
 msgid "Norwegian Nynorsk"
-msgstr ""
+msgstr "Norvēģu (nīnoršks)"
 
 #. language code: nob nb
 #: zypp-logic/zypp/LanguageCode.cc:806
 msgid "Norwegian Bokmal"
-msgstr ""
+msgstr "Norvēģu būkmols"
 
 #. language code: nog
 #: zypp-logic/zypp/LanguageCode.cc:808
 msgid "Nogai"
-msgstr ""
+msgstr "Nogaju"
 
 #. language code: non
 #: zypp-logic/zypp/LanguageCode.cc:810
 msgid "Norse, Old"
-msgstr ""
+msgstr "Sennorvēģu"
 
 #. language code: nor no
 #: zypp-logic/zypp/LanguageCode.cc:812
 msgid "Norwegian"
-msgstr ""
+msgstr "Norvēģu"
 
 #. language code: nso
 #: zypp-logic/zypp/LanguageCode.cc:814
 msgid "Northern Sotho"
-msgstr ""
+msgstr "Ziemeļsotu"
 
 #. language code: nub
 #: zypp-logic/zypp/LanguageCode.cc:816
 msgid "Nubian Languages"
-msgstr ""
+msgstr "Nūbiešu valodas"
 
 #. language code: nwc
 #: zypp-logic/zypp/LanguageCode.cc:818
 msgid "Classical Newari"
-msgstr ""
+msgstr "Klasiskā nevaru"
 
 #. language code: nya ny
 #: zypp-logic/zypp/LanguageCode.cc:820
 msgid "Chichewa"
-msgstr ""
+msgstr "Čičeva"
 
 #. language code: nym
 #: zypp-logic/zypp/LanguageCode.cc:822
 msgid "Nyamwezi"
-msgstr ""
+msgstr "Ņamvezu"
 
 #. language code: nyn
 #: zypp-logic/zypp/LanguageCode.cc:824
 msgid "Nyankole"
-msgstr ""
+msgstr "Ņankolu"
 
 #. language code: nyo
 #: zypp-logic/zypp/LanguageCode.cc:826
 msgid "Nyoro"
-msgstr ""
+msgstr "Ņoru"
 
 #. language code: nzi
 #: zypp-logic/zypp/LanguageCode.cc:828
 msgid "Nzima"
-msgstr ""
+msgstr "Nzemu"
 
 #. language code: oci oc
 #: zypp-logic/zypp/LanguageCode.cc:830
 msgid "Occitan (post 1500)"
-msgstr ""
+msgstr "Oksitāņu (pēc 1500)"
 
 #. language code: oji oj
 #: zypp-logic/zypp/LanguageCode.cc:832
 msgid "Ojibwa"
-msgstr ""
+msgstr "Odžibvu"
 
 #. language code: ori or
 #: zypp-logic/zypp/LanguageCode.cc:834
 msgid "Oriya"
-msgstr ""
+msgstr "Oriju"
 
 #. language code: orm om
 #: zypp-logic/zypp/LanguageCode.cc:836
 msgid "Oromo"
-msgstr ""
+msgstr "Oromu"
 
 #. language code: osa
 #: zypp-logic/zypp/LanguageCode.cc:838
 msgid "Osage"
-msgstr ""
+msgstr "Važāžu"
 
 #. language code: oss os
 #: zypp-logic/zypp/LanguageCode.cc:840
 msgid "Ossetian"
-msgstr ""
+msgstr "Osetīnu"
 
 #. language code: ota
 #: zypp-logic/zypp/LanguageCode.cc:842
 msgid "Turkish, Ottoman (1500-1928)"
-msgstr ""
+msgstr "Turku osmaņu (1500-1928)"
 
 #. language code: oto
 #: zypp-logic/zypp/LanguageCode.cc:844
 msgid "Otomian Languages"
-msgstr ""
+msgstr "Otomu valodas"
 
 #. language code: paa
 #: zypp-logic/zypp/LanguageCode.cc:846
 msgid "Papuan (Other)"
-msgstr ""
+msgstr "Papuasu (citas)"
 
 #. language code: pag
 #: zypp-logic/zypp/LanguageCode.cc:848
 msgid "Pangasinan"
-msgstr ""
+msgstr "Pangasinanu"
 
 #. language code: pal
 #: zypp-logic/zypp/LanguageCode.cc:850
 msgid "Pahlavi"
-msgstr ""
+msgstr "Pehlevi"
 
 #. language code: pam
 #: zypp-logic/zypp/LanguageCode.cc:852
 msgid "Pampanga"
-msgstr ""
+msgstr "Pampanganu"
 
 #. language code: pan pa
 #: zypp-logic/zypp/LanguageCode.cc:854
 msgid "Panjabi"
-msgstr ""
+msgstr "Pandžabu"
 
 #. language code: pap
 #: zypp-logic/zypp/LanguageCode.cc:856
 msgid "Papiamento"
-msgstr ""
+msgstr "Papjamento"
 
 #. language code: pau
 #: zypp-logic/zypp/LanguageCode.cc:858
 msgid "Palauan"
-msgstr ""
+msgstr "Palaviešu"
 
 #. language code: peo
 #: zypp-logic/zypp/LanguageCode.cc:860
 msgid "Persian, Old (ca.600-400 B.C.)"
-msgstr ""
+msgstr "Senpersiešu (ap 600-400 p.m.ē.)"
 
 #. language code: per fas fa
 #: zypp-logic/zypp/LanguageCode.cc:862 zypp-logic/zypp/LanguageCode.cc:864
 msgid "Persian"
-msgstr ""
+msgstr "Persiešu"
 
 #. language code: phi
 #: zypp-logic/zypp/LanguageCode.cc:866
 msgid "Philippine (Other)"
-msgstr ""
+msgstr "Filipīniešu (citas)"
 
 #. language code: phn
 #: zypp-logic/zypp/LanguageCode.cc:868
 msgid "Phoenician"
-msgstr ""
+msgstr "Feniķiešu"
 
 #. language code: pli pi
 #: zypp-logic/zypp/LanguageCode.cc:870
 msgid "Pali"
-msgstr ""
+msgstr "Pāli"
 
 #. language code: pol pl
 #: zypp-logic/zypp/LanguageCode.cc:872
 msgid "Polish"
-msgstr ""
+msgstr "Poļu"
 
 #. language code: pon
 #: zypp-logic/zypp/LanguageCode.cc:874
 msgid "Pohnpeian"
-msgstr ""
+msgstr "Ponapiešu"
 
 #. language code: por pt
 #: zypp-logic/zypp/LanguageCode.cc:876
 msgid "Portuguese"
-msgstr ""
+msgstr "Portugāļu"
 
 #. language code: pra
 #: zypp-logic/zypp/LanguageCode.cc:878
 msgid "Prakrit Languages"
-msgstr ""
+msgstr "Prakrita valodas"
 
 #. language code: pro
 #: zypp-logic/zypp/LanguageCode.cc:880
 msgid "Provencal, Old (to 1500)"
-msgstr ""
+msgstr "Senprovansiešu (līdz 1500)"
 
 #. language code: pus ps
 #: zypp-logic/zypp/LanguageCode.cc:882
 msgid "Pushto"
-msgstr ""
+msgstr "Puštu"
 
 #. language code: que qu
 #: zypp-logic/zypp/LanguageCode.cc:884
 msgid "Quechua"
-msgstr ""
+msgstr "Kečvu"
 
 #. language code: raj
 #: zypp-logic/zypp/LanguageCode.cc:886
 msgid "Rajasthani"
-msgstr ""
+msgstr "Radžastāņu"
 
 #. language code: rap
 #: zypp-logic/zypp/LanguageCode.cc:888
 msgid "Rapanui"
-msgstr ""
+msgstr "Rapanuju"
 
 #. language code: rar
 #: zypp-logic/zypp/LanguageCode.cc:890
 msgid "Rarotongan"
-msgstr ""
+msgstr "Rarotongiešu"
 
 #. language code: roa
 #: zypp-logic/zypp/LanguageCode.cc:892
 msgid "Romance (Other)"
-msgstr ""
+msgstr "Romāņu (citas)"
 
 #. language code: roh rm
 #: zypp-logic/zypp/LanguageCode.cc:894
 msgid "Raeto-Romance"
-msgstr ""
+msgstr "Retoromāņu"
 
 #. language code: rom
 #: zypp-logic/zypp/LanguageCode.cc:896
 msgid "Romany"
-msgstr ""
+msgstr "Čigānu"
 
 #. language code: rum ron ro
 #: zypp-logic/zypp/LanguageCode.cc:898 zypp-logic/zypp/LanguageCode.cc:900
 msgid "Romanian"
-msgstr ""
+msgstr "Rumāņu"
 
 #. language code: run rn
 #: zypp-logic/zypp/LanguageCode.cc:902
 msgid "Rundi"
-msgstr ""
+msgstr "Rundu"
 
 #. language code: rus ru
 #: zypp-logic/zypp/LanguageCode.cc:904
 msgid "Russian"
-msgstr ""
+msgstr "Krievu"
 
 #. language code: sad
 #: zypp-logic/zypp/LanguageCode.cc:906
 msgid "Sandawe"
-msgstr ""
+msgstr "Sandavu"
 
 #. language code: sag sg
 #: zypp-logic/zypp/LanguageCode.cc:908
 msgid "Sango"
-msgstr ""
+msgstr "Sangu"
 
 #. language code: sah
 #: zypp-logic/zypp/LanguageCode.cc:910
 msgid "Yakut"
-msgstr ""
+msgstr "Jakutu"
 
 #. language code: sai
 #: zypp-logic/zypp/LanguageCode.cc:912
 msgid "South American Indian (Other)"
-msgstr ""
+msgstr "Dienvidamerikas indiāņu (citas)"
 
 #. language code: sal
 #: zypp-logic/zypp/LanguageCode.cc:914
 msgid "Salishan Languages"
-msgstr ""
+msgstr "Sališu valodas"
 
 #. language code: sam
 #: zypp-logic/zypp/LanguageCode.cc:916
 msgid "Samaritan Aramaic"
-msgstr ""
+msgstr "Samārijas aramiešu"
 
 #. language code: san sa
 #: zypp-logic/zypp/LanguageCode.cc:918
 msgid "Sanskrit"
-msgstr ""
+msgstr "Sanskrits"
 
 #. language code: sas
 #: zypp-logic/zypp/LanguageCode.cc:920
 msgid "Sasak"
-msgstr ""
+msgstr "Sasaku"
 
 #. language code: sat
 #: zypp-logic/zypp/LanguageCode.cc:922
 msgid "Santali"
-msgstr ""
+msgstr "Santalu"
 
 #. language code: scc srp sr
 #: zypp-logic/zypp/LanguageCode.cc:924 zypp-logic/zypp/LanguageCode.cc:926
 msgid "Serbian"
-msgstr ""
+msgstr "Serbu"
 
 #. language code: scn
 #: zypp-logic/zypp/LanguageCode.cc:928
 msgid "Sicilian"
-msgstr ""
+msgstr "Sicīliešu"
 
 #. language code: sco
 #: zypp-logic/zypp/LanguageCode.cc:930
 msgid "Scots"
-msgstr ""
+msgstr "Skotu"
 
 #. language code: scr hrv hr
 #: zypp-logic/zypp/LanguageCode.cc:932 zypp-logic/zypp/LanguageCode.cc:934
 msgid "Croatian"
-msgstr ""
+msgstr "Horvātu"
 
 #. language code: sel
 #: zypp-logic/zypp/LanguageCode.cc:936
 msgid "Selkup"
-msgstr ""
+msgstr "Selkupu"
 
 #. language code: sem
 #: zypp-logic/zypp/LanguageCode.cc:938
 msgid "Semitic (Other)"
-msgstr ""
+msgstr "Semītu (citas)"
 
 #. language code: sga
 #: zypp-logic/zypp/LanguageCode.cc:940
 msgid "Irish, Old (to 900)"
-msgstr ""
+msgstr "Senīru"
 
 #. language code: sgn
 #: zypp-logic/zypp/LanguageCode.cc:942
 msgid "Sign Languages"
-msgstr ""
+msgstr "Zīmju valodas"
 
 #. language code: shn
 #: zypp-logic/zypp/LanguageCode.cc:944
 msgid "Shan"
-msgstr ""
+msgstr "Šanu"
 
 #. language code: sid
 #: zypp-logic/zypp/LanguageCode.cc:946
 msgid "Sidamo"
-msgstr ""
+msgstr "Sidamu"
 
 #. language code: sin si
 #: zypp-logic/zypp/LanguageCode.cc:948
 msgid "Sinhala"
-msgstr ""
+msgstr "Singāļu"
 
 #. language code: sio
 #: zypp-logic/zypp/LanguageCode.cc:950
 msgid "Siouan Languages"
-msgstr ""
+msgstr "Sū valodas"
 
 #. language code: sit
 #: zypp-logic/zypp/LanguageCode.cc:952
 msgid "Sino-Tibetan (Other)"
-msgstr ""
+msgstr "Sinotibetiešu (citas)"
 
 #. language code: sla
 #: zypp-logic/zypp/LanguageCode.cc:954
 msgid "Slavic (Other)"
-msgstr ""
+msgstr "Slāvu (citas)"
 
 #. language code: slo slk sk
 #: zypp-logic/zypp/LanguageCode.cc:956 zypp-logic/zypp/LanguageCode.cc:958
 msgid "Slovak"
-msgstr ""
+msgstr "Slovāku"
 
 #. language code: slv sl
 #: zypp-logic/zypp/LanguageCode.cc:960
 msgid "Slovenian"
-msgstr ""
+msgstr "Slovēņu"
 
 #. language code: sma
 #: zypp-logic/zypp/LanguageCode.cc:962
 msgid "Southern Sami"
-msgstr ""
+msgstr "Dienvidsāmu"
 
 #. language code: sme se
 #: zypp-logic/zypp/LanguageCode.cc:964
 msgid "Northern Sami"
-msgstr ""
+msgstr "Ziemeļsāmu"
 
 #. language code: smi
 #: zypp-logic/zypp/LanguageCode.cc:966
 msgid "Sami Languages (Other)"
-msgstr ""
+msgstr "Sāmu valodas (citas)"
 
 #. language code: smj
 #: zypp-logic/zypp/LanguageCode.cc:968
 msgid "Lule Sami"
-msgstr ""
+msgstr "Luleo sāmu"
 
 #. language code: smn
 #: zypp-logic/zypp/LanguageCode.cc:970
 msgid "Inari Sami"
-msgstr ""
+msgstr "Inari sāmu"
 
 #. language code: smo sm
 #: zypp-logic/zypp/LanguageCode.cc:972
 msgid "Samoan"
-msgstr ""
+msgstr "Samoāņu"
 
 #. language code: sms
 #: zypp-logic/zypp/LanguageCode.cc:974
 msgid "Skolt Sami"
-msgstr ""
+msgstr "Skoltsāmu"
 
 #. language code: sna sn
 #: zypp-logic/zypp/LanguageCode.cc:976
 msgid "Shona"
-msgstr ""
+msgstr "Šonu"
 
 #. language code: snd sd
 #: zypp-logic/zypp/LanguageCode.cc:978
 msgid "Sindhi"
-msgstr ""
+msgstr "Sindhu"
 
 #. language code: snk
 #: zypp-logic/zypp/LanguageCode.cc:980
 msgid "Soninke"
-msgstr ""
+msgstr "Soninku"
 
 #. language code: sog
 #: zypp-logic/zypp/LanguageCode.cc:982
 msgid "Sogdian"
-msgstr ""
+msgstr "Sogdiešu"
 
 #. language code: som so
 #: zypp-logic/zypp/LanguageCode.cc:984
 msgid "Somali"
-msgstr ""
+msgstr "Somāļu"
 
 #. language code: son
 #: zypp-logic/zypp/LanguageCode.cc:986
 msgid "Songhai"
-msgstr ""
+msgstr "Songaju"
 
 #. language code: sot st
 #: zypp-logic/zypp/LanguageCode.cc:988
 msgid "Sotho, Southern"
-msgstr ""
+msgstr "Sesoto"
 
 #. language code: spa es
 #: zypp-logic/zypp/LanguageCode.cc:990
 msgid "Spanish"
-msgstr ""
+msgstr "Spāņu"
 
 #. language code: srd sc
 #: zypp-logic/zypp/LanguageCode.cc:992
 msgid "Sardinian"
-msgstr ""
+msgstr "Sardīniešu"
 
 #. language code: srr
 #: zypp-logic/zypp/LanguageCode.cc:994
 msgid "Serer"
-msgstr ""
+msgstr "Serēru"
 
 #. language code: ssa
 #: zypp-logic/zypp/LanguageCode.cc:996
 msgid "Nilo-Saharan (Other)"
-msgstr ""
+msgstr "Nīlas-Sahāras (citas)"
 
 #. language code: ssw ss
 #: zypp-logic/zypp/LanguageCode.cc:998
 msgid "Swati"
-msgstr ""
+msgstr "Svatu"
 
 #. language code: suk
 #: zypp-logic/zypp/LanguageCode.cc:1000
 msgid "Sukuma"
-msgstr ""
+msgstr "Sukumu"
 
 #. language code: sun su
 #: zypp-logic/zypp/LanguageCode.cc:1002
 msgid "Sundanese"
-msgstr ""
+msgstr "Sundaniešu"
 
 #. language code: sus
 #: zypp-logic/zypp/LanguageCode.cc:1004
 msgid "Susu"
-msgstr ""
+msgstr "Susu"
 
 #. language code: sux
 #: zypp-logic/zypp/LanguageCode.cc:1006
 msgid "Sumerian"
-msgstr ""
+msgstr "Šumeru"
 
 #. language code: swa sw
 #: zypp-logic/zypp/LanguageCode.cc:1008
 msgid "Swahili"
-msgstr ""
+msgstr "Svahili"
 
 #. language code: swe sv
 #: zypp-logic/zypp/LanguageCode.cc:1010
 msgid "Swedish"
-msgstr ""
+msgstr "Zviedru"
 
 #. language code: syr
 #: zypp-logic/zypp/LanguageCode.cc:1012
 msgid "Syriac"
-msgstr ""
+msgstr "Sīriešu"
 
 #. language code: tah ty
 #: zypp-logic/zypp/LanguageCode.cc:1014
 msgid "Tahitian"
-msgstr ""
+msgstr "Taitiešu"
 
 #. language code: tai
 #: zypp-logic/zypp/LanguageCode.cc:1016
 msgid "Tai (Other)"
-msgstr ""
+msgstr "Taju saimes (citas)"
 
 #. language code: tam ta
 #: zypp-logic/zypp/LanguageCode.cc:1018
 msgid "Tamil"
-msgstr ""
+msgstr "Tamilu"
 
 #. language code: tat tt
 #: zypp-logic/zypp/LanguageCode.cc:1020
 msgid "Tatar"
-msgstr ""
+msgstr "Tatāru"
 
 #. language code: tel te
 #: zypp-logic/zypp/LanguageCode.cc:1022
 msgid "Telugu"
-msgstr ""
+msgstr "Telugu"
 
 #. language code: tem
 #: zypp-logic/zypp/LanguageCode.cc:1024
 msgid "Timne"
-msgstr ""
+msgstr "Temnu"
 
 #. language code: ter
 #: zypp-logic/zypp/LanguageCode.cc:1026
 msgid "Tereno"
-msgstr ""
+msgstr "Tereno"
 
 #. language code: tet
 #: zypp-logic/zypp/LanguageCode.cc:1028
 msgid "Tetum"
-msgstr ""
+msgstr "Tetumu"
 
 #. language code: tgk tg
 #: zypp-logic/zypp/LanguageCode.cc:1030
 msgid "Tajik"
-msgstr ""
+msgstr "Tadžiku"
 
 #. language code: tgl tl
 #: zypp-logic/zypp/LanguageCode.cc:1032
 msgid "Tagalog"
-msgstr ""
+msgstr "Tagalu"
 
 #. language code: tha th
 #: zypp-logic/zypp/LanguageCode.cc:1034
 msgid "Thai"
-msgstr ""
+msgstr "Taju"
 
 #. language code: tib bod bo
 #: zypp-logic/zypp/LanguageCode.cc:1036 zypp-logic/zypp/LanguageCode.cc:1038
 msgid "Tibetan"
-msgstr ""
+msgstr "Tibetiešu"
 
 #. language code: tig
 #: zypp-logic/zypp/LanguageCode.cc:1040
 msgid "Tigre"
-msgstr ""
+msgstr "Tigru"
 
 #. language code: tir ti
 #: zypp-logic/zypp/LanguageCode.cc:1042
 msgid "Tigrinya"
-msgstr ""
+msgstr "Tigrinja"
 
 #. language code: tiv
 #: zypp-logic/zypp/LanguageCode.cc:1044
 msgid "Tiv"
-msgstr ""
+msgstr "Tivu"
 
 #. language code: tlh
 #: zypp-logic/zypp/LanguageCode.cc:1048
 msgid "Klingon"
-msgstr ""
+msgstr "Klingoņu"
 
 #. language code: tli
 #: zypp-logic/zypp/LanguageCode.cc:1050
 msgid "Tlingit"
-msgstr ""
+msgstr "Tlinkitu"
 
 #. language code: tmh
 #: zypp-logic/zypp/LanguageCode.cc:1052
 msgid "Tamashek"
-msgstr ""
+msgstr "Tuaregu"
 
 #. language code: tog
 #: zypp-logic/zypp/LanguageCode.cc:1054
 msgid "Tonga (Nyasa)"
-msgstr ""
+msgstr "Tongu (Njasa)"
 
 #. language code: ton to
 #: zypp-logic/zypp/LanguageCode.cc:1056
 msgid "Tonga (Tonga Islands)"
-msgstr ""
+msgstr "Tongu"
 
 #. language code: tpi
 #: zypp-logic/zypp/LanguageCode.cc:1058
 msgid "Tok Pisin"
-msgstr ""
+msgstr "Tokpisins"
 
 #. language code: tsi
 #: zypp-logic/zypp/LanguageCode.cc:1060
 msgid "Tsimshian"
-msgstr ""
+msgstr "Cimšiāņu"
 
 #. language code: tsn tn
 #: zypp-logic/zypp/LanguageCode.cc:1062
 msgid "Tswana"
-msgstr ""
+msgstr "Cvanu"
 
 #. language code: tso ts
 #: zypp-logic/zypp/LanguageCode.cc:1064
 msgid "Tsonga"
-msgstr ""
+msgstr "Congu"
 
 #. language code: tuk tk
 #: zypp-logic/zypp/LanguageCode.cc:1066
 msgid "Turkmen"
-msgstr ""
+msgstr "Turkmēņu"
 
 #. language code: tum
 #: zypp-logic/zypp/LanguageCode.cc:1068
 msgid "Tumbuka"
-msgstr ""
+msgstr "Tumbuku"
 
 #. language code: tup
 #: zypp-logic/zypp/LanguageCode.cc:1070
 msgid "Tupi Languages"
-msgstr ""
+msgstr "Tupi valodas"
 
 #. language code: tur tr
 #: zypp-logic/zypp/LanguageCode.cc:1072
 msgid "Turkish"
-msgstr ""
+msgstr "Turku"
 
 #. language code: tut
 #: zypp-logic/zypp/LanguageCode.cc:1074
 msgid "Altaic (Other)"
-msgstr ""
+msgstr "Altajiešu (citas)"
 
 #. language code: twi tw
 #: zypp-logic/zypp/LanguageCode.cc:1078
 msgid "Twi"
-msgstr ""
+msgstr "Tvī"
 
 #. language code: tyv
 #: zypp-logic/zypp/LanguageCode.cc:1080
 msgid "Tuvinian"
-msgstr ""
+msgstr "Tuviešu"
 
 #. language code: udm
 #: zypp-logic/zypp/LanguageCode.cc:1082
 msgid "Udmurt"
-msgstr ""
+msgstr "Udmurtu"
 
 #. language code: uga
 #: zypp-logic/zypp/LanguageCode.cc:1084
 msgid "Ugaritic"
-msgstr ""
+msgstr "Ugaritiešu"
 
 #. language code: uig ug
 #: zypp-logic/zypp/LanguageCode.cc:1086
 msgid "Uighur"
-msgstr ""
+msgstr "Uiguru"
 
 #. language code: ukr uk
 #: zypp-logic/zypp/LanguageCode.cc:1088
 msgid "Ukrainian"
-msgstr ""
+msgstr "Ukraiņu"
 
 #. language code: umb
 #: zypp-logic/zypp/LanguageCode.cc:1090
 msgid "Umbundu"
-msgstr ""
+msgstr "Umbundu"
 
 #. language code: und
 #: zypp-logic/zypp/LanguageCode.cc:1092
 msgid "Undetermined"
-msgstr ""
+msgstr "Nenoteikta valoda"
 
 #. language code: urd ur
 #: zypp-logic/zypp/LanguageCode.cc:1094
 msgid "Urdu"
-msgstr ""
+msgstr "Urdu"
 
 #. language code: uzb uz
 #: zypp-logic/zypp/LanguageCode.cc:1096
 msgid "Uzbek"
-msgstr ""
+msgstr "Uzbeku"
 
 #. language code: vai
 #: zypp-logic/zypp/LanguageCode.cc:1098
 msgid "Vai"
-msgstr ""
+msgstr "Vaju"
 
 #. language code: ven ve
 #: zypp-logic/zypp/LanguageCode.cc:1100
 msgid "Venda"
-msgstr ""
+msgstr "Vendu"
 
 #. language code: vie vi
 #: zypp-logic/zypp/LanguageCode.cc:1102
 msgid "Vietnamese"
-msgstr ""
+msgstr "Vjetnamiešu"
 
 #. language code: vol vo
 #: zypp-logic/zypp/LanguageCode.cc:1104
 msgid "Volapuk"
-msgstr ""
+msgstr "Volapiks"
 
 #. language code: vot
 #: zypp-logic/zypp/LanguageCode.cc:1106
 msgid "Votic"
-msgstr ""
+msgstr "Votu"
 
 #. language code: wak
 #: zypp-logic/zypp/LanguageCode.cc:1108
 msgid "Wakashan Languages"
-msgstr ""
+msgstr "Vakašu valodas"
 
 #. language code: wal
 #: zypp-logic/zypp/LanguageCode.cc:1110
 msgid "Walamo"
-msgstr ""
+msgstr "Valamu"
 
 #. language code: war
 #: zypp-logic/zypp/LanguageCode.cc:1112
 msgid "Waray"
-msgstr ""
+msgstr "Varaju"
 
 #. language code: was
 #: zypp-logic/zypp/LanguageCode.cc:1114
 msgid "Washo"
-msgstr ""
+msgstr "Vašo"
 
 #. language code: wel cym cy
 #: zypp-logic/zypp/LanguageCode.cc:1116 zypp-logic/zypp/LanguageCode.cc:1118
 msgid "Welsh"
-msgstr ""
+msgstr "Velsiešu"
 
 #. language code: wen
 #: zypp-logic/zypp/LanguageCode.cc:1120
 msgid "Sorbian Languages"
-msgstr ""
+msgstr "Sorbu valodas"
 
 #. language code: wln wa
 #: zypp-logic/zypp/LanguageCode.cc:1122
 msgid "Walloon"
-msgstr ""
+msgstr "Valoņu"
 
 #. language code: wol wo
 #: zypp-logic/zypp/LanguageCode.cc:1124
 msgid "Wolof"
-msgstr ""
+msgstr "Volofu"
 
 #. language code: xal
 #: zypp-logic/zypp/LanguageCode.cc:1126
 msgid "Kalmyk"
-msgstr ""
+msgstr "Kalmiku"
 
 #. language code: xho xh
 #: zypp-logic/zypp/LanguageCode.cc:1128
 msgid "Xhosa"
-msgstr ""
+msgstr "Khosu"
 
 #. language code: yao
 #: zypp-logic/zypp/LanguageCode.cc:1130
 msgid "Yao"
-msgstr ""
+msgstr "Jao"
 
 #. language code: yap
 #: zypp-logic/zypp/LanguageCode.cc:1132
 msgid "Yapese"
-msgstr ""
+msgstr "Japiešu"
 
 #. language code: yid yi
 #: zypp-logic/zypp/LanguageCode.cc:1134
 msgid "Yiddish"
-msgstr ""
+msgstr "Jidišs"
 
 #. language code: yor yo
 #: zypp-logic/zypp/LanguageCode.cc:1136
 msgid "Yoruba"
-msgstr ""
+msgstr "Jorubu"
 
 #. language code: ypk
 #: zypp-logic/zypp/LanguageCode.cc:1138
 msgid "Yupik Languages"
-msgstr ""
+msgstr "Jupiku valodas"
 
 #. language code: zap
 #: zypp-logic/zypp/LanguageCode.cc:1140
 msgid "Zapotec"
-msgstr ""
+msgstr "Sapoteku"
 
 #. language code: zen
 #: zypp-logic/zypp/LanguageCode.cc:1142
 msgid "Zenaga"
-msgstr ""
+msgstr "Zenagu"
 
 #. language code: zha za
 #: zypp-logic/zypp/LanguageCode.cc:1144
 msgid "Zhuang"
-msgstr ""
+msgstr "Džuanu"
 
 #. language code: znd
 #: zypp-logic/zypp/LanguageCode.cc:1146
 msgid "Zande"
-msgstr ""
+msgstr "Zandu"
 
 #. language code: zul zu
 #: zypp-logic/zypp/LanguageCode.cc:1148
 msgid "Zulu"
-msgstr ""
+msgstr "Zulu"
 
 #. language code: zun
 #: zypp-logic/zypp/LanguageCode.cc:1150
 msgid "Zuni"
-msgstr ""
+msgstr "Zunju"
 
 #: zypp-logic/zypp/base/StrMatcher.cc:152
 #, c-format, boost-format
 msgid "Unknown match mode '%s'"
-msgstr ""
+msgstr "Nezināms atbilstības režīms „%s”"
 
 #: zypp-logic/zypp/base/StrMatcher.cc:153
 #, c-format, boost-format
 msgid "Unknown match mode '%s' for pattern '%s'"
-msgstr ""
+msgstr "Nezināms atbilstības režīms „%s” šablonam „%s”"
 
 #: zypp-logic/zypp/base/StrMatcher.cc:157
 #, c-format, boost-format
 msgid "Invalid regular expression '%s': regcomp returned %d"
-msgstr ""
+msgstr "Nederīga regulārā izteiksme „%s”: regcomp atgrieza %d"
 
 #: zypp-logic/zypp/base/StrMatcher.cc:158
 #, c-format, boost-format
 msgid "Invalid regular expression '%s'"
-msgstr ""
+msgstr "Nederīga regulārā izteiksme „%s”"
 
 #: zypp-logic/zypp/ng/sat/stringpool.cc:34
 msgid "Can not create sat-pool."
-msgstr ""
+msgstr "Nevar izveidot sat-pool."
 
 #: zypp/zypp-tui/Table.cc:32
 msgid "Yes"
-msgstr ""
+msgstr "Jā"
 
 #: zypp/zypp-tui/Table.cc:32
 msgid "No"
-msgstr ""
+msgstr "Nē"
 
 #. translator: usually followed by a ' ' and some explanatory text
 #: zypp/zypp-tui/output/Out.cc:26
 msgid "Note:"
-msgstr ""
+msgstr "Piezīme:"
 
 #. translator: usually followed by a ' ' and some explanatory text
 #: zypp/zypp-tui/output/Out.cc:28
 msgid "Warning:"
-msgstr ""
+msgstr "Brīdinājums:"
 
 #. translator: usually followed by a ' ' and some explanatory text
 #: zypp/zypp-tui/output/Out.cc:30
 msgid "Error:"
-msgstr ""
+msgstr "Kļūda:"
 
 #. @TODO use a centralized Continue string!
 #: zypp/zypp-tui/output/Out.cc:32 zypp/zypp/ng/reporthelper.cc:149
 msgid "Continue?"
-msgstr ""
+msgstr "Vai turpināt?"
 
 #. translator: Shown as result tag in a progress bar: ............[done]
 #. Translator: download progress bar result: ".............[done]"
@@ -4222,130 +4240,142 @@ msgstr ""
 #: zypp/zypp-tui/output/OutNormal.cc:344
 #: zypp/zypp/target/commitpackagepreloader.cc:284
 msgid "done"
-msgstr ""
+msgstr "gatavs"
 
 #. translator: Shown as result tag in a progress bar: .......[attention]
 #: zypp/zypp-tui/output/Out.cc:143
 msgid "attention"
-msgstr ""
+msgstr "uzmanību"
 
 #. translator: Shown as result tag in a progress bar: ...........[error]
 #. Translator: download progress bar result: "............[error]"
 #: zypp/zypp-tui/output/Out.cc:145 zypp/zypp-tui/output/OutNormal.cc:338
 #: zypp/zypp-tui/output/OutNormal.cc:344
 msgid "error"
-msgstr ""
+msgstr "kļūda"
 
 #: zypp/zypp-tui/output/OutNormal.cc:90
 msgid "Warning: "
-msgstr ""
+msgstr "Brīdinājums: "
 
 #: zypp/zypp-tui/output/OutNormal.cc:254 zypp/zypp-tui/output/OutNormal.cc:288
 #: zypp/zypp-tui/output/OutNormal.cc:326
 msgid "Retrieving:"
-msgstr ""
+msgstr "Iegūst:"
 
 #: zypp/zypp-tui/output/OutNormal.cc:261
 msgid "starting"
-msgstr ""
+msgstr "sāk"
 
 #. Translator: download progress bar result: "........[not found]"
 #: zypp/zypp-tui/output/OutNormal.cc:335 zypp/zypp-tui/output/OutNormal.cc:344
 msgid "not found"
-msgstr ""
+msgstr "nav atrasts"
 
 #: zypp/zypp-tui/output/OutNormal.cc:421
 msgid "No help available for this prompt."
-msgstr ""
+msgstr "Šai uzvednei nav pieejama palīdzība."
 
 #: zypp/zypp-tui/output/OutNormal.cc:438
 msgid "no help available for this option"
-msgstr ""
+msgstr "šai opcijai nav pieejama palīdzība"
 
 #. translators: Press '?' to see all options embedded in this prompt: "Continue? [y/n/? shows all options] (y):"
 #: zypp/zypp-tui/output/promptoptions.cc:85
 msgid "shows all options"
-msgstr ""
+msgstr "parāda visas opcijas"
 
 #: zypp/zypp-tui/output/promptoptions.cc:194
 msgid "yes"
-msgstr ""
+msgstr "jā"
 
 #: zypp/zypp-tui/output/promptoptions.cc:194
 msgid "no"
-msgstr ""
+msgstr "nē"
 
 #: zypp/zypp/ProblemSolution.cc:134
 msgid "Following actions will be done:"
-msgstr ""
+msgstr "Tiks veiktas šādas darbības:"
 
 #: zypp/zypp/RepoInfo.cc:245
 msgid "Failed to fetch mirrorlist/metalink data."
-msgstr ""
+msgstr "Neizdevās iegūt mirrorlist/metalink datus."
 
 #: zypp/zypp/VendorSupportOptions.cc:14
 msgid "unknown"
-msgstr ""
+msgstr "nezināms"
 
 #: zypp/zypp/VendorSupportOptions.cc:17
 msgid "unsupported"
-msgstr ""
+msgstr "neatbalstīts"
 
 #: zypp/zypp/VendorSupportOptions.cc:20
 msgid "Level 1"
-msgstr ""
+msgstr "1. līmenis"
 
 #: zypp/zypp/VendorSupportOptions.cc:23
 msgid "Level 2"
-msgstr ""
+msgstr "2. līmenis"
 
 #: zypp/zypp/VendorSupportOptions.cc:26
 msgid "Level 3"
-msgstr ""
+msgstr "3. līmenis"
 
 #: zypp/zypp/VendorSupportOptions.cc:29
 msgid "Additional Customer Contract Necessary"
-msgstr ""
+msgstr "Nepieciešams papildu klienta līgums"
 
 #: zypp/zypp/VendorSupportOptions.cc:31
 msgid "Discontinued and superseded by a different package"
-msgstr ""
+msgstr "Vairs netiek uzturēta, aizstāta ar citu pakotni"
 
 #: zypp/zypp/VendorSupportOptions.cc:33
 msgid "invalid"
-msgstr ""
+msgstr "nederīgs"
 
 #: zypp/zypp/VendorSupportOptions.cc:41
 msgid "The level of support is unspecified"
-msgstr ""
+msgstr "Atbalsta līmenis nav norādīts"
 
 #: zypp/zypp/VendorSupportOptions.cc:44
 msgid "The vendor does not provide support."
-msgstr ""
+msgstr "Ražotājs atbalstu nesniedz."
 
 #: zypp/zypp/VendorSupportOptions.cc:47
 msgid "Problem determination, which means technical support designed to provide compatibility information, installation assistance, usage support, on-going maintenance and basic troubleshooting. Level 1 Support is not intended to correct product defect errors."
 msgstr ""
+"Problēmas noteikšana jeb tehniskais atbalsts, kas sniedz informāciju par "
+"saderību, palīdzību instalēšanā, lietošanas atbalstu, pastāvīgu apkopi un "
+"pamata problēmu novēršanu. 1. līmeņa atbalsts nav paredzēts produkta defektu "
+"labošanai."
 
 #: zypp/zypp/VendorSupportOptions.cc:50
 msgid "Problem isolation, which means technical support designed to duplicate customer problems, isolate problem area and provide resolution for problems not resolved by Level 1 Support."
 msgstr ""
+"Problēmas izolēšana jeb tehniskais atbalsts, kas atkārto klienta problēmas, "
+"nosaka problēmas vietu un sniedz risinājumu problēmām, ko neatrisināja 1. "
+"līmeņa atbalsts."
 
 #: zypp/zypp/VendorSupportOptions.cc:53
 msgid "Problem resolution, which means technical support designed to resolve complex problems by engaging engineering in resolution of product defects which have been identified by Level 2 Support."
 msgstr ""
+"Problēmas atrisināšana jeb tehniskais atbalsts, kas risina sarežģītas "
+"problēmas, iesaistot izstrādātājus 2. līmeņa atbalsta konstatēto produkta "
+"defektu novēršanā."
 
 #: zypp/zypp/VendorSupportOptions.cc:56
 msgid "An additional customer contract is necessary for getting support."
-msgstr ""
+msgstr "Lai saņemtu atbalstu, ir nepieciešams papildu klienta līgums."
 
 #: zypp/zypp/VendorSupportOptions.cc:58
 msgid "The package was discontinued and has been superseded by a new package with a different name."
 msgstr ""
+"Pakotne vairs netiek uzturēta, un to ir aizstājusi jauna pakotne ar citu "
+"nosaukumu."
 
 #: zypp/zypp/VendorSupportOptions.cc:60
 msgid "Unknown support option. Description not available"
-msgstr ""
+msgstr "Nezināma atbalsta opcija. Apraksts nav pieejams"
 
 #: zypp/zypp/ZYppFactory.cc:380
 #, c-format, boost-format
@@ -4353,99 +4383,105 @@ msgid ""
 "System management is locked by the application with pid %d (%s).\n"
 "Close this application before trying again."
 msgstr ""
+"Sistēmas pārvaldību ir slēgusi lietotne ar pid %d (%s).\n"
+"Pirms mēģināt vēlreiz, aizveriet šo lietotni."
 
 #. !\todo add comma to the message for the next release
 #: zypp/zypp/media/MediaCIFS.cc:427
 #: zypp/zypp/media/MediaNetworkCommonHandler.cc:373
 #, c-format, boost-format
 msgid "Authentication required for '%s'"
-msgstr ""
+msgstr "„%s” ir nepieciešama autentifikācija"
 
 #. just report (NO_ERROR); no interactive request to the user
 #: zypp/zypp/media/MediaCurl.cc:821
 msgid "Will try again..."
-msgstr ""
+msgstr "Mēģinās vēlreiz..."
 
 #: zypp/zypp/media/MediaCurl.cc:824
 #, boost-format
 msgid "Giving up after %1% attempts."
-msgstr ""
+msgstr "Padodas pēc %1% mēģinājumiem."
 
 #: zypp/zypp/media/MediaHandler.cc:339
 msgid "Create attach point: Can't find a writable directory to create an attach point"
 msgstr ""
+"Pievienošanas punkta izveide: nevar atrast rakstāmu direktoriju, kurā "
+"izveidot pievienošanas punktu"
 
 #: zypp/zypp/misc/CheckAccessDeleted.cc:458
 msgid "Please install package 'lsof' first."
-msgstr ""
+msgstr "Vispirms instalējiet pakotni „lsof”."
 
 #: zypp/zypp/ng/repo/refresh.cc:45
 msgid "Can't create metadata cache directory."
-msgstr ""
+msgstr "Nevar izveidot metadatu kešatmiņas direktoriju."
 
 #. when dealing with mirrors we notify the user to use gpgKeyUrl instead of
 #. fetching the gpg key from any mirror
 #: zypp/zypp/ng/repo/workflows/repodownloaderwf.cc:108
 msgid "Downloading signature key via mirrors, consider explicitly setting gpgKeyUrl via the repository configuration instead."
 msgstr ""
+"Paraksta atslēga tiek lejupielādēta no spoguļiem; ieteicams repozitorija "
+"konfigurācijā tieši iestatīt gpgKeyUrl."
 
 #. TranslatorExplanation '%s' is an URL
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:97
 #: zypp/zypp/ng/repo/workflows/serviceswf.cc:249
 #, c-format, boost-format
 msgid "Error trying to read from '%s'"
-msgstr ""
+msgstr "Mēģinot lasīt no „%s”, radās kļūda"
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:412
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:639
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:721
 #, c-format, boost-format
 msgid "Can't create %s"
-msgstr ""
+msgstr "Nevar izveidot %s"
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:459
 msgid "Failed to retrieve new repository metadata."
-msgstr ""
+msgstr "Neizdevās iegūt jaunus repozitorija metadatus."
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:553
 msgid "Failed to cache repo ( unable to start repo2solv )."
-msgstr ""
+msgstr "Neizdevās saglabāt repozitoriju kešatmiņā (nevar palaist repo2solv)."
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:570
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:609
 #, c-format, boost-format
 msgid "Failed to cache repo (%d)."
-msgstr ""
+msgstr "Neizdevās saglabāt repozitoriju kešatmiņā (%d)."
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:627
 #, c-format, boost-format
 msgid "Building repository '%s' cache"
-msgstr ""
+msgstr "Veido repozitorija „%s” kešatmiņu"
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:727
 #, c-format, boost-format
 msgid "Can't create cache at %s - no writing permissions."
-msgstr ""
+msgstr "Nevar izveidot kešatmiņu vietā %s — nav rakstīšanas atļauju."
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:782
 #, boost-format
 msgid "Failed to cache repo %1%"
-msgstr ""
+msgstr "Neizdevās saglabāt kešatmiņā repozitoriju %1%"
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:799
 msgid "Unhandled repository type"
-msgstr ""
+msgstr "Neapstrādājams repozitorija tips"
 
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:867
 #, c-format, boost-format
 msgid "Adding repository '%s'"
-msgstr ""
+msgstr "Pievieno repozitoriju „%s”"
 
 #. TranslatorExplanation '%s' is an URL
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:954
 #, c-format, boost-format
 msgid "Invalid repo file name at '%s'"
-msgstr ""
+msgstr "Nederīgs repozitorija datnes nosaukums „%s”"
 
 #. TranslatorExplanation '%s' is a filename
 #: zypp/zypp/ng/repo/workflows/repomanagerwf.cc:970
@@ -4454,83 +4490,83 @@ msgstr ""
 #: zypp/zypp/ng/repomanager.cc:1231
 #, c-format, boost-format
 msgid "Can't open file '%s' for writing."
-msgstr ""
+msgstr "Nevar atvērt datni „%s” rakstīšanai."
 
 #. TranslatorExplanation '%s' is an URL
 #: zypp/zypp/ng/repo/workflows/serviceswf.cc:256
 #: zypp/zypp/ng/repo/workflows/serviceswf.cc:262
 #, c-format, boost-format
 msgid "Unknown error reading from '%s'"
-msgstr ""
+msgstr "Nezināma kļūda, lasot no „%s”"
 
 #: zypp/zypp/ng/repomanager.cc:196
 #, boost-format
 msgid "Cannot read repo directory '%1%': Permission denied"
-msgstr ""
+msgstr "Nevar lasīt repozitoriju direktoriju „%1%”: atļauja liegta"
 
 #. TranslatorExplanation '%s' is a pathname
 #: zypp/zypp/ng/repomanager.cc:204 zypp/zypp/ng/repomanager.cc:466
 #: zypp/zypp/ng/repomanager.cc:1335 zypp/zypp/repo/PluginServices.cc:49
 #, c-format, boost-format
 msgid "Failed to read directory '%s'"
-msgstr ""
+msgstr "Neizdevās nolasīt direktoriju „%s”"
 
 #: zypp/zypp/ng/repomanager.cc:214
 #, boost-format
 msgid "Cannot read repo file '%1%': Permission denied"
-msgstr ""
+msgstr "Nevar lasīt repozitorija datni „%1%”: atļauja liegta"
 
 #: zypp/zypp/ng/repomanager.cc:381
 msgid "Cleaning metadata"
-msgstr ""
+msgstr "Tīra metadatus"
 
 #: zypp/zypp/ng/repomanager.cc:399
 msgid "Cleaning packages"
-msgstr ""
+msgstr "Tīra pakotnes"
 
 #: zypp/zypp/ng/repomanager.cc:451
 msgid "Cleaning up cache dirs"
-msgstr ""
+msgstr "Tīra kešatmiņas direktorijas"
 
 #: zypp/zypp/ng/repomanager.cc:471
 #, boost-format
 msgid "Cleaning up directory: %1%"
-msgstr ""
+msgstr "Tīra direktoriju: %1%"
 
 #: zypp/zypp/ng/repomanager.cc:501
 msgid "Cleaning cache"
-msgstr ""
+msgstr "Tīra kešatmiņu"
 
 #: zypp/zypp/ng/repomanager.cc:522
 msgid "Loading from cache"
-msgstr ""
+msgstr "Ielādē no kešatmiņas"
 
 #: zypp/zypp/ng/repomanager.cc:613
 #, c-format, boost-format
 msgid "Removing repository '%s'"
-msgstr ""
+msgstr "Noņem repozitoriju „%s”"
 
 #: zypp/zypp/ng/repomanager.cc:633 zypp/zypp/ng/repomanager.cc:717
 msgid "Can't figure out where the repo is stored."
-msgstr ""
+msgstr "Nevar noteikt, kur repozitorijs tiek glabāts."
 
 #. TranslatorExplanation '%s' is a filename
 #: zypp/zypp/ng/repomanager.cc:647 zypp/zypp/ng/repomanager.cc:1093
 #, c-format, boost-format
 msgid "Can't delete '%s'"
-msgstr ""
+msgstr "Nevar dzēst „%s”"
 
 #: zypp/zypp/ng/repomanager.cc:703
 msgid "Modifying repository"
-msgstr ""
+msgstr "Maina repozitoriju"
 
 #: zypp/zypp/ng/repomanager.cc:896
 msgid "Refreshing Repository: "
-msgstr ""
+msgstr "Atsvaidzina repozitoriju: "
 
 #: zypp/zypp/ng/repomanager.cc:1081 zypp/zypp/ng/repomanager.cc:1153
 msgid "Can't figure out where the service is stored."
-msgstr ""
+msgstr "Nevar noteikt, kur pakalpojums tiek glabāts."
 
 #. translators: Cleanup a repository previously owned by a meanwhile unknown (deleted) service.
 #. %1% = service name
@@ -4539,87 +4575,93 @@ msgstr ""
 #, boost-format
 msgid "Unknown service '%1%': Removing orphaned service repository '%2%'"
 msgstr ""
+"Nezināms pakalpojums „%1%”: noņem pamesto pakalpojuma repozitoriju „%2%”"
 
 #: zypp/zypp/ng/repomanager.h:60
 msgid "Repository alias cannot start with dot."
-msgstr ""
+msgstr "Repozitorija aizstājvārds nevar sākties ar punktu."
 
 #: zypp/zypp/ng/repomanager.h:72
 msgid "Service alias cannot start with dot."
-msgstr ""
+msgstr "Pakalpojuma aizstājvārds nevar sākties ar punktu."
 
 #: zypp/zypp/ng/reporthelper.cc:26
 #, c-format, boost-format
 msgid "No digest for file %s."
-msgstr ""
+msgstr "Datnei %s nav kontrolsummas."
 
 #: zypp/zypp/ng/reporthelper.cc:38
 #, c-format, boost-format
 msgid "Unknown digest %s for file %s."
-msgstr ""
+msgstr "Nezināma kontrolsumma %s datnei %s."
 
 #: zypp/zypp/ng/reporthelper.cc:51
 #, c-format, boost-format
 msgid "Digest verification failed for file '%s'"
-msgstr ""
+msgstr "Datnes „%s” kontrolsummas pārbaude neizdevās"
 
 #. TranslatorExplanation: speaking of a file
 #: zypp/zypp/ng/reporthelper.cc:68
 #, c-format, boost-format
 msgid "File '%s' is unsigned, continue?"
-msgstr ""
+msgstr "Datne „%s” nav parakstīta. Vai turpināt?"
 
 #. TranslatorExplanation: speaking of a file
 #: zypp/zypp/ng/reporthelper.cc:72
 #, c-format, boost-format
 msgid "File '%s' from repository '%s' is unsigned, continue?"
-msgstr ""
+msgstr "Datne „%s” no repozitorija „%s” nav parakstīta. Vai turpināt?"
 
 #: zypp/zypp/ng/reporthelper.cc:89
 msgid "Do you want to reject the key, trust temporarily, or trust always?"
-msgstr ""
+msgstr "Vai atslēgu noraidīt, uzticēties tai īslaicīgi vai uzticēties vienmēr?"
 
 #: zypp/zypp/ng/reporthelper.cc:115
 #, boost-format
 msgid "Key Name: %1%"
-msgstr ""
+msgstr "Atslēgas nosaukums: %1%"
 
 #: zypp/zypp/ng/reporthelper.cc:127
 #, boost-format
 msgid "Received %1% new package signing key from repository \"%2%\":"
 msgid_plural "Received %1% new package signing keys from repository \"%2%\":"
 msgstr[0] ""
-msgstr[1] ""
+"Saņemtas %1% jaunas pakotņu parakstīšanas atslēgas no repozitorija „%2%”:"
+msgstr[1] "Saņemta %1% jauna pakotņu parakstīšanas atslēga no repozitorija „%2%”:"
+msgstr[2] ""
+"Saņemtas %1% jaunas pakotņu parakstīšanas atslēgas no repozitorija „%2%”:"
 
 #. translator: %1% is a file name
 #: zypp/zypp/ng/reporthelper.cc:143
 #, boost-format
 msgid "Signature verification failed for file '%1%'."
-msgstr ""
+msgstr "Datnes „%1%” paraksta pārbaude neizdevās."
 
 #. translator: %1% is a file name, %2% a repositories na  me
 #: zypp/zypp/ng/reporthelper.cc:146
 #, boost-format
 msgid "Signature verification failed for file '%1%' from repository '%2%'."
-msgstr ""
+msgstr "Paraksta pārbaude datnei „%1%” no repozitorija „%2%” neizdevās."
 
 #. translators: the last %s is gpg key ID
 #: zypp/zypp/ng/reporthelper.cc:167
 #, c-format, boost-format
 msgid "File '%s' is signed with an unknown key '%s'. Continue?"
-msgstr ""
+msgstr "Datne „%s” ir parakstīta ar nezināmu atslēgu „%s”. Vai turpināt?"
 
 #. translators: the last %s is gpg key ID
 #: zypp/zypp/ng/reporthelper.cc:171
 #, c-format, boost-format
 msgid "File '%s' from repository '%s' is signed with an unknown key '%s'. Continue?"
 msgstr ""
+"Datne „%s” no repozitorija „%s” ir parakstīta ar nezināmu atslēgu „%s”. Vai "
+"turpināt?"
 
 #. translator: %1% is a repositories name
 #: zypp/zypp/ng/workflows/keyringwf.cc:59
 #, boost-format
 msgid "Repository %1% does not define 'gpgkey=' URLs."
-msgstr ""
+msgstr "Repozitorijā %1% nav definēti „gpgkey=” URL."
 
 #. no key in the cache is what we are looking for, lets download
 #. all keys specified in gpgkey= entries
@@ -4627,12 +4669,12 @@ msgstr ""
 #: zypp/zypp/ng/workflows/repoinfowf.cc:91
 #, boost-format
 msgid "Looking for gpg keys in repository %1%."
-msgstr ""
+msgstr "Meklē gpg atslēgas repozitorijā %1%."
 
 #: zypp/zypp/parser/RepoindexFileReader.cc:227
 #, c-format, boost-format
 msgid "Required attribute '%s' is missing."
-msgstr ""
+msgstr "Trūkst obligātā atribūta „%s”."
 
 #. TODO: In fact we'd like to pass and check for url or mirrorlist at the end (check below).
 #. But there is legacy code in serviceswf.cc where an empty baseurl is replaced by
@@ -4641,64 +4683,67 @@ msgstr ""
 #: zypp/zypp/parser/RepoindexFileReader.cc:243
 #, c-format, boost-format
 msgid "One or both of '%s' or '%s' attributes is required."
-msgstr ""
+msgstr "Ir nepieciešams atribūts „%s” vai „%s”, vai abi."
 
 #: zypp/zypp/parser/RepoindexFileReader.cc:311
 #, c-format, boost-format
 msgid "Neither '%s' nor '%s' nor '%s' attribute is defined for service repo '%s'."
 msgstr ""
+"Ne atribūts „%s”, ne „%s”, ne „%s” nav definēts pakalpojuma repozitorijam „%s"
+"”."
 
 #: zypp/zypp/repo/PackageProvider.cc:344
 msgid "Signature verification failed"
-msgstr ""
+msgstr "Paraksta pārbaude neizdevās"
 
 #. TranslatorExplanation %s = package being checked for integrity
 #: zypp/zypp/repo/PackageProvider.cc:474
 #, c-format, boost-format
 msgid "Package %s seems to be corrupted during transfer. Do you want to retry retrieval?"
 msgstr ""
+"Šķiet, pakotne %s pārsūtīšanas laikā ir bojāta. Vai mēģināt to iegūt vēlreiz?"
 
 #. TranslatorExplanation %s = name of the package being processed.
 #: zypp/zypp/repo/PackageProvider.cc:498
 #, c-format, boost-format
 msgid "Failed to provide Package %s. Do you want to retry retrieval?"
-msgstr ""
+msgstr "Neizdevās nodrošināt pakotni %s. Vai mēģināt to iegūt vēlreiz?"
 
 #: zypp/zypp/repo/PackageProvider.cc:615
 msgid "download deltarpm: not found"
-msgstr ""
+msgstr "deltarpm lejupielāde: nav atrasts"
 
 #: zypp/zypp/repo/PackageProvider.cc:629
 msgid "applydeltarpm check failed."
-msgstr ""
+msgstr "applydeltarpm pārbaude neizdevās."
 
 #: zypp/zypp/repo/PackageProvider.cc:640
 msgid "applydeltarpm failed."
-msgstr ""
+msgstr "applydeltarpm neizdevās."
 
 #: zypp/zypp/repo/RepoException.cc:73
 msgid "No permission to write repository cache."
-msgstr ""
+msgstr "Nav atļaujas rakstīt repozitorija kešatmiņā."
 
 #: zypp/zypp/repo/RepoException.cc:130
 msgid "Service plugin does not support changing an attribute."
-msgstr ""
+msgstr "Pakalpojuma spraudnis neatbalsta atribūta maiņu."
 
 #: zypp/zypp/repo/RepoProvideFile.cc:279
 #, c-format, boost-format
 msgid "Can't provide file '%s' from repository '%s'"
-msgstr ""
+msgstr "Nevar nodrošināt datni „%s” no repozitorija „%s”"
 
 #: zypp/zypp/repo/RepoProvideFile.cc:286
 msgid "No url in repository."
-msgstr ""
+msgstr "Repozitorijā nav url."
 
 #. Translator: %1% the expected medium number; %2% the total number of media in the set; %3% the ident file on the medium.
 #: zypp/zypp/repo/SUSEMediaVerifier.cc:104
 #: zyppng/lib/zypp-media/ng/mediaverifier.cc:109
 #, boost-format
 msgid "Expected medium %1%/%2% identified by file '%3%' with content:"
-msgstr ""
+msgstr "Gaidīts datu nesējs %1%/%2%, ko identificē datne „%3%” ar saturu:"
 
 #. [lhs][rhs] 0 = installed; 1 = to be installed
 #. TranslatorExplanation %1%(filename) %2%(package1) %3%(package2)
@@ -4711,6 +4756,11 @@ msgid ""
 "  conflicts with file from package\n"
 "     %3%"
 msgstr ""
+"Datne %1%\n"
+"  no pakotnes\n"
+"     %2%\n"
+"  konfliktē ar datni no pakotnes\n"
+"     %3%"
 
 #. TranslatorExplanation %1%(filename) %2%(package1) %3%(package2)
 #: zypp/zypp/sat/FileConflicts.cc:40
@@ -4722,6 +4772,11 @@ msgid ""
 "  conflicts with file from install of\n"
 "     %3%"
 msgstr ""
+"Datne %1%\n"
+"  no pakotnes\n"
+"     %2%\n"
+"  konfliktē ar datni no instalējamās pakotnes\n"
+"     %3%"
 
 #. TranslatorExplanation %1%(filename) %2%(package1) %3%(package2)
 #: zypp/zypp/sat/FileConflicts.cc:47
@@ -4733,6 +4788,11 @@ msgid ""
 "  conflicts with file from package\n"
 "     %3%"
 msgstr ""
+"Datne %1%\n"
+"  no instalējamās pakotnes\n"
+"     %2%\n"
+"  konfliktē ar datni no pakotnes\n"
+"     %3%"
 
 #. TranslatorExplanation %1%(filename) %2%(package1) %3%(package2)
 #: zypp/zypp/sat/FileConflicts.cc:53
@@ -4744,6 +4804,11 @@ msgid ""
 "  conflicts with file from install of\n"
 "     %3%"
 msgstr ""
+"Datne %1%\n"
+"  no instalējamās pakotnes\n"
+"     %2%\n"
+"  konfliktē ar datni no instalējamās pakotnes\n"
+"     %3%"
 
 #. [lhs][rhs] 0 = installed; 1 = to be installed
 #. TranslatorExplanation %1%(filename1) %2%(package1) %%3%(filename2) 4%(package2)
@@ -4758,6 +4823,13 @@ msgid ""
 "  from package\n"
 "     %4%"
 msgstr ""
+"Datne %1%\n"
+"  no pakotnes\n"
+"     %2%\n"
+"  konfliktē ar datni\n"
+"     %3%\n"
+"  no pakotnes\n"
+"     %4%"
 
 #. TranslatorExplanation %1%(filename1) %2%(package1) %3%(filename2) %4%(package2)
 #: zypp/zypp/sat/FileConflicts.cc:76
@@ -4771,6 +4843,13 @@ msgid ""
 "  from install of\n"
 "     %4%"
 msgstr ""
+"Datne %1%\n"
+"  no pakotnes\n"
+"     %2%\n"
+"  konfliktē ar datni\n"
+"     %3%\n"
+"  no instalējamās pakotnes\n"
+"     %4%"
 
 #. TranslatorExplanation %1%(filename1) %2%(package1) %3%(filename2) %4%(package2)
 #: zypp/zypp/sat/FileConflicts.cc:85
@@ -4784,6 +4863,13 @@ msgid ""
 "  from package\n"
 "     %4%"
 msgstr ""
+"Datne %1%\n"
+"  no instalējamās pakotnes\n"
+"     %2%\n"
+"  konfliktē ar datni\n"
+"     %3%\n"
+"  no pakotnes\n"
+"     %4%"
 
 #. TranslatorExplanation %1%(filename1) %2%(package1) %3%(filename2) %4%(package2)
 #: zypp/zypp/sat/FileConflicts.cc:93
@@ -4797,298 +4883,313 @@ msgid ""
 "  from install of\n"
 "     %4%"
 msgstr ""
+"Datne %1%\n"
+"  no instalējamās pakotnes\n"
+"     %2%\n"
+"  konfliktē ar datni\n"
+"     %3%\n"
+"  no instalējamās pakotnes\n"
+"     %4%"
 
 #. TranslatorExplanation %s = name of package, patch, selection ...
 #: zypp/zypp/solver/detail/ProblemSolutionIgnore.cc:42
 #, c-format, boost-format
 msgid "break %s by ignoring some of its dependencies"
-msgstr ""
+msgstr "sabojāt %s, ignorējot dažas tās atkarības"
 
 #: zypp/zypp/solver/detail/ProblemSolutionIgnore.cc:48
 msgid "generally ignore of some dependencies"
-msgstr ""
+msgstr "vispārīgi ignorēt dažas atkarības"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1162
 #, boost-format
 msgid "the installed %1% does not belong to a distupgrade repository and must be replaced"
 msgstr ""
+"instalētais %1% nepieder distributīva jaunināšanas repozitorijam un ir "
+"jāaizstāj"
 
 #. just in case
 #: zypp/zypp/solver/detail/SATResolver.cc:1164
 #, boost-format
 msgid "the to be installed %1% does not belong to a distupgrade repository"
-msgstr ""
+msgstr "instalējamais %1% nepieder distributīva jaunināšanas repozitorijam"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1168
 #, boost-format
 msgid "the installed %1% has inferior architecture"
-msgstr ""
+msgstr "instalētajam %1% ir zemākas pakāpes arhitektūra"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1170
 #, boost-format
 msgid "the to be installed %1% has inferior architecture"
-msgstr ""
+msgstr "instalējamajam %1% ir zemākas pakāpes arhitektūra"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1173
 #, boost-format
 msgid "problem with the installed %1%"
-msgstr ""
+msgstr "problēma ar instalēto %1%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1176
 msgid "conflicting requests"
-msgstr ""
+msgstr "konfliktējoši pieprasījumi"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1179
 msgid "some dependency problem"
-msgstr ""
+msgstr "kāda atkarību problēma"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1182
 #, boost-format
 msgid "nothing provides the requested '%1%'"
-msgstr ""
+msgstr "nekas nenodrošina pieprasīto „%1%”"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1183
 #: zypp/zypp/solver/detail/SATResolver.cc:1187
 msgid "Have you enabled all the required repositories?"
-msgstr ""
+msgstr "Vai esat iespējojis visus nepieciešamos repozitorijus?"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1186
 #, boost-format
 msgid "the requested package %1% does not exist"
-msgstr ""
+msgstr "pieprasītā pakotne %1% neeksistē"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1190
 msgid "unsupported request"
-msgstr ""
+msgstr "neatbalstīts pieprasījums"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1193
 #, boost-format
 msgid "'%1%' is provided by the system and cannot be erased"
-msgstr ""
+msgstr "„%1%” nodrošina sistēma, un to nevar izdzēst"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1196
 #, boost-format
 msgid "%1% is not installable"
-msgstr ""
+msgstr "%1% nav instalējams"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1201
 #, boost-format
 msgid "nothing provides '%1%' needed by the installed %2%"
-msgstr ""
+msgstr "nekas nenodrošina „%1%”, kas nepieciešams instalētajam %2%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1203
 #, boost-format
 msgid "nothing provides '%1%' needed by the to be installed %2%"
-msgstr ""
+msgstr "nekas nenodrošina „%1%”, kas nepieciešams instalējamajam %2%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1206
 #, boost-format
 msgid "cannot install both %1% and %2%"
-msgstr ""
+msgstr "nevar instalēt gan %1%, gan %2%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1211
 #, boost-format
 msgid "the installed %1% conflicts with '%2%' provided by the installed %3%"
-msgstr ""
+msgstr "instalētais %1% konfliktē ar „%2%”, ko nodrošina instalētais %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1213
 #, boost-format
 msgid "the installed %1% conflicts with '%2%' provided by the to be installed %3%"
-msgstr ""
+msgstr "instalētais %1% konfliktē ar „%2%”, ko nodrošina instalējamais %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1217
 #, boost-format
 msgid "the to be installed %1% conflicts with '%2%' provided by the installed %3%"
-msgstr ""
+msgstr "instalējamais %1% konfliktē ar „%2%”, ko nodrošina instalētais %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1219
 #, boost-format
 msgid "the to be installed %1% conflicts with '%2%' provided by the to be installed %3%"
-msgstr ""
+msgstr "instalējamais %1% konfliktē ar „%2%”, ko nodrošina instalējamais %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1226
 #, boost-format
 msgid "the installed %1% obsoletes '%2%' provided by the installed %3%"
-msgstr ""
+msgstr "instalētais %1% aizstāj „%2%”, ko nodrošina instalētais %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1228
 #, boost-format
 msgid "the installed %1% obsoletes '%2%' provided by the to be installed %3%"
-msgstr ""
+msgstr "instalētais %1% aizstāj „%2%”, ko nodrošina instalējamais %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1232
 #, boost-format
 msgid "the to be installed %1% obsoletes '%2%' provided by the installed %3%"
-msgstr ""
+msgstr "instalējamais %1% aizstāj „%2%”, ko nodrošina instalētais %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1234
 #, boost-format
 msgid "the to be installed %1% obsoletes '%2%' provided by the to be installed %3%"
-msgstr ""
+msgstr "instalējamais %1% aizstāj „%2%”, ko nodrošina instalējamais %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1239
 #, boost-format
 msgid "the installed %1% conflicts with '%2%' provided by itself"
-msgstr ""
+msgstr "instalētais %1% konfliktē ar „%2%”, ko nodrošina tas pats"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1241
 #, boost-format
 msgid "the to be installed %1% conflicts with '%2%' provided by itself"
-msgstr ""
+msgstr "instalējamais %1% konfliktē ar „%2%”, ko nodrošina tas pats"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1273
 #, boost-format
 msgid "the installed %1% requires '%2%', but this requirement cannot be provided"
-msgstr ""
+msgstr "instalētais %1% pieprasa „%2%”, bet šo prasību nevar nodrošināt"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1275
 #, boost-format
 msgid "the to be installed %1% requires '%2%', but this requirement cannot be provided"
-msgstr ""
+msgstr "instalējamais %1% pieprasa „%2%”, bet šo prasību nevar nodrošināt"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1277
 msgid "deleted providers: "
-msgstr ""
+msgstr "dzēstie nodrošinātāji: "
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1287
 msgid ""
 "\n"
 "not installable providers: "
 msgstr ""
+"\n"
+"neinstalējamie nodrošinātāji: "
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1289
 msgid "not installable providers: "
-msgstr ""
+msgstr "neinstalējamie nodrošinātāji: "
 
 #. translator: %1% is the name of a PTF, %2% the name of a patch.
 #: zypp/zypp/solver/detail/SATResolver.cc:1326
 #, boost-format
 msgid "%1% is not yet fully integrated into %2%."
-msgstr ""
+msgstr "%1% vēl nav pilnībā integrēts %2%."
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1327
 msgid "Typically you want to keep the PTF and choose to not install the maintenance patches."
-msgstr ""
+msgstr "Parasti PTF ir vēlams paturēt un uzturēšanas ielāpus neinstalēt."
 
 #. translator: %1% is the name of a PTF.
 #: zypp/zypp/solver/detail/SATResolver.cc:1335
 #, boost-format
 msgid "Removing the installed %1% in this context will remove (not replace!) the included PTF-packages too."
 msgstr ""
+"Noņemot instalēto %1% šajā kontekstā, tiks noņemtas (nevis aizstātas!) arī "
+"iekļautās PTF pakotnes."
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1336
 #, boost-format
 msgid "The PTF should be removed by calling '%1%'. This will update the included PTF-packages rather than removing them."
 msgstr ""
+"PTF jānoņem, izsaucot „%1%”. Tas atjauninās iekļautās PTF pakotnes, nevis "
+"tās noņems."
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1337
 msgid "Typically you want to keep the PTF or choose to cancel the action."
-msgstr ""
+msgstr "Parasti PTF ir vēlams paturēt vai arī atcelt darbību."
 
 #. translator: %1% is the name of a PTF.
 #: zypp/zypp/solver/detail/SATResolver.cc:1342
 #, boost-format
 msgid "The installed %1% blocks the desired action."
-msgstr ""
+msgstr "Instalētais %1% bloķē vēlamo darbību."
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1343
 msgid "Typically you want to keep the PTF and choose to cancel the action."
-msgstr ""
+msgstr "Parasti PTF ir vēlams paturēt un darbību atcelt."
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1405
 #, boost-format
 msgid "remove lock to allow removal of %1%"
-msgstr ""
+msgstr "noņemt slēgumu, lai atļautu noņemt %1%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1412
 #: zypp/zypp/solver/detail/SATResolver.cc:1450
 #, boost-format
 msgid "do not install %1%"
-msgstr ""
+msgstr "neinstalēt %1%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1429
 #: zypp/zypp/solver/detail/SATResolver.cc:1471
 #, boost-format
 msgid "keep %1%"
-msgstr ""
+msgstr "paturēt %1%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1434
 #, boost-format
 msgid "remove lock to allow installation of %1%"
-msgstr ""
+msgstr "noņemt slēgumu, lai atļautu instalēt %1%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1485
 #: zypp/zypp/solver/detail/SATResolver.cc:1506
 msgid "This request will break your system!"
-msgstr ""
+msgstr "Šis pieprasījums sabojās sistēmu!"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1486
 #: zypp/zypp/solver/detail/SATResolver.cc:1507
 msgid "ignore the warning of a broken system"
-msgstr ""
+msgstr "ignorēt brīdinājumu par sabojātu sistēmu"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1491
 #, boost-format
 msgid "do not ask to install a solvable providing %1%"
-msgstr ""
+msgstr "neprasīt instalēt vienumu, kas nodrošina %1%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1513
 #, boost-format
 msgid "do not ask to delete all solvables providing %1%"
-msgstr ""
+msgstr "neprasīt dzēst visus vienumus, kas nodrošina %1%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1526
 #, boost-format
 msgid "do not install most recent version of %1%"
-msgstr ""
+msgstr "neinstalēt jaunāko %1% versiju"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1547
 #, boost-format
 msgid "keep %1% despite the inferior architecture"
-msgstr ""
+msgstr "paturēt %1%, neraugoties uz zemākas pakāpes arhitektūru"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1552
 #, boost-format
 msgid "install %1% despite the inferior architecture"
-msgstr ""
+msgstr "instalēt %1%, neraugoties uz zemākas pakāpes arhitektūru"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1561
 #, boost-format
 msgid "keep obsolete %1%"
-msgstr ""
+msgstr "paturēt novecojušo %1%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1566
 #, boost-format
 msgid "install %1% from excluded repository"
-msgstr ""
+msgstr "instalēt %1% no izslēgta repozitorija"
 
 #. translator: %1% is a package name
 #: zypp/zypp/solver/detail/SATResolver.cc:1580
 #, boost-format
 msgid "install %1% although it has been retracted"
-msgstr ""
+msgstr "instalēt %1%, lai gan tas ir atsaukts"
 
 #. translator: %1% is a package name
 #: zypp/zypp/solver/detail/SATResolver.cc:1583
 #, boost-format
 msgid "allow installing the PTF %1%"
-msgstr ""
+msgstr "atļaut instalēt PTF %1%"
 
 #. translator: %1% is a package name
 #: zypp/zypp/solver/detail/SATResolver.cc:1586
 #, boost-format
 msgid "install %1% although it is blacklisted"
-msgstr ""
+msgstr "instalēt %1%, lai gan tas ir bloķēto sarakstā"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1606
 #, boost-format
 msgid "downgrade of %1% to %2%"
-msgstr ""
+msgstr "%1% versijas pazemināšana uz %2%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1613
 #, boost-format
 msgid "architecture change of %1% to %2%"
-msgstr ""
+msgstr "%1% arhitektūras maiņa uz %2%"
 
 #. FIXME? Actually .ident() must be eq. But the more verbose 'else' isn't bad either.
 #: zypp/zypp/solver/detail/SATResolver.cc:1624
@@ -5097,6 +5198,8 @@ msgid ""
 "install %1% (with vendor change)\n"
 "  %2%  -->  %3%"
 msgstr ""
+"instalēt %1% (ar ražotāja maiņu)\n"
+"  %2%  -->  %3%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1629
 #, boost-format
@@ -5104,45 +5207,47 @@ msgid ""
 "install %1% from vendor %2%\n"
 "  replacing %3% from vendor %4%"
 msgstr ""
+"instalēt %1% no ražotāja %2%,\n"
+"  aizstājot %3% no ražotāja %4%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1638
 #, boost-format
 msgid "replacement of %1% with %2%"
-msgstr ""
+msgstr "%1% aizstāšana ar %2%"
 
 #: zypp/zypp/solver/detail/SATResolver.cc:1649
 #, boost-format
 msgid "deinstallation of %1%"
-msgstr ""
+msgstr "%1% atinstalēšana"
 
 #. Translator: progress bar label
 #: zypp/zypp/target/RpmPostTransCollector.cc:201
 msgid "Running post-transaction scripts"
-msgstr ""
+msgstr "Izpilda pēctransakcijas skriptus"
 
 #. Translator: progress bar label; %1% is a script identifier like '%posttrans(mypackage-2-0.noarch)'
 #: zypp/zypp/target/RpmPostTransCollector.cc:203
 #, boost-format
 msgid "Running %1% script"
-msgstr ""
+msgstr "Izpilda %1% skriptu"
 
 #. Translator: headline; %1% is a script identifier like '%posttrans(mypackage-2-0.noarch)'
 #: zypp/zypp/target/RpmPostTransCollector.cc:205
 #, boost-format
 msgid "%1% script output:"
-msgstr ""
+msgstr "%1% skripta izvade:"
 
 #: zypp/zypp/target/TargetException.cc:27
 msgid "Installation has been aborted as directed."
-msgstr ""
+msgstr "Instalēšana ir pārtraukta, kā norādīts."
 
 #: zypp/zypp/target/TargetImpl.cc:564
 msgid " executed"
-msgstr ""
+msgstr " izpildīts"
 
 #: zypp/zypp/target/TargetImpl.cc:586
 msgid " execution failed"
-msgstr ""
+msgstr " izpilde neizdevās"
 
 #. translators: We may find the same script content in files with different names.
 #. Only the first occurence is executed, subsequent ones are skipped. It's a one-line
@@ -5150,103 +5255,105 @@ msgstr ""
 #: zypp/zypp/target/TargetImpl.cc:703
 #, c-format, boost-format
 msgid "%s already executed as %s)"
-msgstr ""
+msgstr "%s jau izpildīts kā %s)"
 
 #: zypp/zypp/target/TargetImpl.cc:713
 msgid " execution skipped while aborting"
-msgstr ""
+msgstr " izpilde pārtraukšanas laikā izlaista"
 
 #: zypp/zypp/target/TargetImpl.cc:768 zypp/zypp/target/TargetImpl.cc:788
 #: zypp/zypp/target/TargetImpl.cc:816 zypp/zypp/target/TargetImpl.cc:853
 #: zypp/zypp/target/TargetImpl.cc:861
 msgid "Error sending update message notification."
-msgstr ""
+msgstr "Nosūtot paziņojumu par atjauninājuma ziņojumu, radās kļūda."
 
 #: zypp/zypp/target/TargetImpl.cc:912
 msgid "New update message"
-msgstr ""
+msgstr "Jauns atjauninājuma ziņojums"
 
 #. translator: %1% is the received unix signal name, %2% is the numerical value of the received signal
 #: zypp/zypp/target/TargetImpl.cc:2248
 #, boost-format
 msgid "Received signal :\"%1% (%2%)\", to ensure the consistency of the system it is not possible to cancel a running rpm transaction."
 msgstr ""
+"Saņemts signāls „%1% (%2%)”; lai nodrošinātu sistēmas konsekvenci, notiekošu "
+"rpm transakciju atcelt nevar."
 
 #: zypp/zypp/target/TargetImpl.cc:2856
 msgid "Executing the transaction failed because of the following problems:"
-msgstr ""
+msgstr "Transakcijas izpilde neizdevās šādu problēmu dēļ:"
 
 #: zypp/zypp/target/commitpackagepreloader.cc:105
 msgid "no mirror found"
-msgstr ""
+msgstr "spogulis nav atrasts"
 
 #: zypp/zypp/target/commitpackagepreloader.cc:111
 msgid "could not create target file"
-msgstr ""
+msgstr "neizdevās izveidot mērķa datni"
 
 #: zypp/zypp/target/commitpackagepreloader.cc:123
 #, boost-format
 msgid "Error: Failed to initialize transfer settings (%1%)."
-msgstr ""
+msgstr "Kļūda: neizdevās inicializēt pārsūtīšanas iestatījumus (%1%)."
 
 #. if we have the file already, no need to download again
 #: zypp/zypp/target/commitpackagepreloader.cc:140
 msgid "already in cache"
-msgstr ""
+msgstr "jau ir kešatmiņā"
 
 #. error
 #: zypp/zypp/target/commitpackagepreloader.cc:287
 msgid "failed to rename temporary file."
-msgstr ""
+msgstr "neizdevās pārdēvēt pagaidu datni."
 
 #: zypp/zypp/target/commitpackagepreloader.cc:315
 #, boost-format
 msgid "Error: \"%1%\", trying next mirror."
-msgstr ""
+msgstr "Kļūda: „%1%”, mēģina nākamo spoguli."
 
 #: zypp/zypp/target/commitpackagepreloader.cc:652
 msgid "Cancelled by user."
-msgstr ""
+msgstr "Lietotājs atcēla."
 
 #. TranslatorExplanation after semicolon is error message
 #. TranslatorExplanation the colon is followed by an error message
 #: zypp/zypp/target/rpm/RpmDb.cc:456 zypp/zypp/target/rpm/RpmDb.cc:1827
 #: zypp/zypp/target/rpm/RpmDb.cc:1996
 msgid "RPM failed: "
-msgstr ""
+msgstr "RPM neizdevās: "
 
 #. Translator: %1% is a gpg public key
 #: zypp/zypp/target/rpm/RpmDb.cc:781
 #, boost-format
 msgid "Failed to import public key %1%"
-msgstr ""
+msgstr "Neizdevās importēt publisko atslēgu %1%"
 
 #. Translator: %1% is a gpg public key
 #: zypp/zypp/target/rpm/RpmDb.cc:848
 #, boost-format
 msgid "Failed to remove public key %1%"
-msgstr ""
+msgstr "Neizdevās noņemt publisko atslēgu %1%"
 
 #: zypp/zypp/target/rpm/RpmDb.cc:1268
 msgid "Package header is not signed!"
-msgstr ""
+msgstr "Pakotnes galvene nav parakstīta!"
 
 #: zypp/zypp/target/rpm/RpmDb.cc:1270
 msgid "Package payload is not signed!"
-msgstr ""
+msgstr "Pakotnes saturs nav parakstīts!"
 
 #. Translator: %s = name of an rpm package. A list of diffs follows
 #. this message.
 #: zypp/zypp/target/rpm/RpmDb.cc:1609
 #, c-format, boost-format
 msgid "Changed configuration files for %s:"
-msgstr ""
+msgstr "Mainītās %s konfigurācijas datnes:"
 
 #. %s = filenames
 #: zypp/zypp/target/rpm/RpmDb.cc:1808
 #, c-format, boost-format
 msgid "rpm saved %s as %s, but it was impossible to determine the difference"
-msgstr ""
+msgstr "rpm saglabāja %s kā %s, bet atšķirības nebija iespējams noteikt"
 
 #. %s = filenames
 #: zypp/zypp/target/rpm/RpmDb.cc:1810
@@ -5255,12 +5362,14 @@ msgid ""
 "rpm saved %s as %s.\n"
 "Here are the first 25 lines of difference:\n"
 msgstr ""
+"rpm saglabāja %s kā %s.\n"
+"Šeit ir pirmās 25 atšķirību rindas:\n"
 
 #. %s = filenames
 #: zypp/zypp/target/rpm/RpmDb.cc:1813
 #, c-format, boost-format
 msgid "rpm created %s as %s, but it was impossible to determine the difference"
-msgstr ""
+msgstr "rpm izveidoja %s kā %s, bet atšķirības nebija iespējams noteikt"
 
 #. %s = filenames
 #: zypp/zypp/target/rpm/RpmDb.cc:1815
@@ -5269,6 +5378,8 @@ msgid ""
 "rpm created %s as %s.\n"
 "Here are the first 25 lines of difference:\n"
 msgstr ""
+"rpm izveidoja %s kā %s.\n"
+"Šeit ir pirmās 25 atšķirību rindas:\n"
 
 #. report additional rpm output in finish (LEGACY! Lines are immediately reported as InstallResolvableReport::contentRpmout)
 #. TranslatorExplanation Text is followed by a ':'  and the actual output.
@@ -5276,44 +5387,44 @@ msgstr ""
 #. TranslatorExplanation Text is followed by a ':'  and the actual output.
 #: zypp/zypp/target/rpm/RpmDb.cc:1843 zypp/zypp/target/rpm/RpmDb.cc:2012
 msgid "Additional rpm output"
-msgstr ""
+msgstr "Rpm papildu izvade"
 
 #: zypp/zypp/target/rpm/RpmDb.cc:2229
 #, c-format, boost-format
 msgid "created backup %s"
-msgstr ""
+msgstr "izveidots dublējums %s"
 
 #. translators: possible rpm package signature check result [brief]
 #: zypp/zypp/target/rpm/RpmDb.cc:2250
 msgid "Signature is OK"
-msgstr ""
+msgstr "Paraksts ir pareizs"
 
 #. translators: possible rpm package signature check result [brief]
 #: zypp/zypp/target/rpm/RpmDb.cc:2252
 msgid "Unknown type of signature"
-msgstr ""
+msgstr "Nezināms paraksta tips"
 
 #. translators: possible rpm package signature check result [brief]
 #: zypp/zypp/target/rpm/RpmDb.cc:2254
 msgid "Signature does not verify"
-msgstr ""
+msgstr "Paraksta pārbaude neizdevās"
 
 #. translators: possible rpm package signature check result [brief]
 #: zypp/zypp/target/rpm/RpmDb.cc:2256
 msgid "Signature is OK, but key is not trusted"
-msgstr ""
+msgstr "Paraksts ir pareizs, bet atslēga nav uzticama"
 
 #. translators: possible rpm package signature check result [brief]
 #: zypp/zypp/target/rpm/RpmDb.cc:2258
 msgid "Signatures public key is not available"
-msgstr ""
+msgstr "Paraksta publiskā atslēga nav pieejama"
 
 #. translators: possible rpm package signature check result [brief]
 #: zypp/zypp/target/rpm/RpmDb.cc:2260
 msgid "File does not exist or signature can't be checked"
-msgstr ""
+msgstr "Datne neeksistē, vai parakstu nevar pārbaudīt"
 
 #. translators: possible rpm package signature check result [brief]
 #: zypp/zypp/target/rpm/RpmDb.cc:2262
 msgid "File is unsigned"
-msgstr ""
+msgstr "Datne nav parakstīta"
